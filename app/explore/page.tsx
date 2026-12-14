@@ -68,8 +68,8 @@ export default function ExplorePage() {
       <h1 className="page-title">探索新股</h1>
       <p className="page-subtitle">
         输入一只你感兴趣的股票，系统先从 SEC EDGAR 取结构化财务数据，再用
-        Gemini 联网深度研究，给出八维度结构化定性分析——每条结论带来源、
-        区分事实/推断/未知，不给买卖建议。满意可一键订阅，报告直接转为论文档案。
+        Gemini 联网深度研究，给出简洁深度报告（结论先行、表格优先，5 分钟读完）——含竞争矩阵与估值对比，
+        关键结论带来源，不给买卖建议。满意可一键订阅，报告直接转为论文档案。
       </p>
 
       <section className="card explore-card">
@@ -117,8 +117,8 @@ export default function ExplorePage() {
 
         <ol className="steps">
           <li>从 SEC EDGAR 取财报与结构化财务数据（数字不许 LLM 编）</li>
-          <li>Gemini 联网检索：护城河、竞争、管理层与诚信、文化与客户价值、红旗清单</li>
-          <li>结构化提取为八维度报告，每条结论带来源，区分事实、推断与未知</li>
+          <li>Gemini 联网检索：股价与估值、市场规模与竞争矩阵、护城河、管理层与诚信</li>
+          <li>结构化提取为八节简洁报告：核心结论先行，能用表格不用段落</li>
         </ol>
       </section>
 
@@ -190,7 +190,13 @@ function ReportView({
         {report.sections.map((section) => (
           <section className="card thesis-section" key={section.dimension}>
             <h2>{section.dimension}</h2>
-            <p>{section.summary}</p>
+            <p><strong>{section.summary}</strong></p>
+            {section.table && (
+              <div className="table-wrap"><table className="report-table">
+                <thead><tr>{section.table.headers.map((h) => <th key={h}>{h}</th>)}</tr></thead>
+                <tbody>{section.table.rows.map((row, i) => (<tr key={i}>{row.map((cell, j) => <td key={j}>{cell}</td>)}</tr>))}</tbody>
+              </table></div>
+            )}
             <ul className="claim-list">
               {section.claims.map((claim, i) => (
                 <li key={i}>

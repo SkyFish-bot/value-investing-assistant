@@ -55,7 +55,13 @@ export default function StockDetailPage({
           {report.sections.map((section) => (
             <section className="card thesis-section" key={section.dimension}>
               <h2>{section.dimension}</h2>
-              <p>{section.summary}</p>
+              <p><strong>{section.summary}</strong></p>
+            {section.table && (
+              <div className="table-wrap"><table className="report-table">
+                <thead><tr>{section.table.headers.map((h) => <th key={h}>{h}</th>)}</tr></thead>
+                <tbody>{section.table.rows.map((row, i) => (<tr key={i}>{row.map((cell, j) => <td key={j}>{cell}</td>)}</tr>))}</tbody>
+              </table></div>
+            )}
               <ul className="claim-list">
                 {section.claims.map((claim, i) => (
                   <li key={i}>

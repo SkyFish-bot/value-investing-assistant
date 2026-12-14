@@ -15,7 +15,7 @@
   - **NUTX**（Nutex Health）— 微型医院，论文动摇（同院营收下滑、依赖仲裁规则）
   - **ENSG**（Ensign Group）— 专业护理 + 老年生活，论文强化（$10.6 亿 Cantex 并购监控中）
 - ✅ 股票详情页 `/stocks/[ticker]`：论文档案结构；已生成深度研究报告时以报告为准，覆盖种子占位
-- ✅ 探索页 `/explore`：输入代码 → 深度研究 → 八维度结构化报告 → 一键订阅
+- ✅ 探索页 `/explore`：输入代码 → 深度研究 → 八节简洁报告（结论先行、竞争矩阵、估值对比） → 一键订阅
 - ✅ 深度研究 pipeline：SEC EDGAR 结构化财务数据（代码取数）+ Gemini 强模型
   （默认 `gemini-4-neon`）Google Search Grounding 联网检索成文 + 快模型
   （默认 `gemini-3.8-flash`）结构化提取为 JSON；每条结论带来源、

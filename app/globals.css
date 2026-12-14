@@ -489,3 +489,7 @@ main {
 .kind-推断 { background: rgba(217,119,6,.16); color: #d97706; }
 .kind-未知 { background: rgba(107,114,128,.18); color: #6b7280; }
 .source-link { margin-left: 6px; font-size: 12px; color: var(--accent); white-space: nowrap; }
+.table-wrap { overflow-x: auto; margin-top: 10px; }
+.report-table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.report-table th, .report-table td { border: 1px solid var(--border); padding: 6px 8px; text-align: left; vertical-align: top; }
+.report-table th { background: var(--surface-2); font-weight: 650; }
