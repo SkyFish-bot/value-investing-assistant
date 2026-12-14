@@ -8,16 +8,20 @@
 
 完整设计见 [DESIGN.md](./DESIGN.md)。
 
-## 当前状态：M1 骨架
+## 当前状态：M2 深度研究 pipeline
 
 - ✅ 主页：订阅列表，种子数据为首批三只 healthcare 股票
   - **PACS**（PACS Group）— 专业护理设施，论文中性（内控整改待关闭）
   - **NUTX**（Nutex Health）— 微型医院，论文动摇（同院营收下滑、依赖仲裁规则）
   - **ENSG**（Ensign Group）— 专业护理 + 老年生活，论文强化（$10.6 亿 Cantex 并购监控中）
-- ✅ 股票详情页 `/stocks/[ticker]`：论文档案结构，未核查项标注「待深度研究」
-- ✅ 探索页 `/explore`：输入代码的界面与流程说明（深度研究 M2 接入，当前为占位状态，不编造数据）
-- ✅ 订阅添加/移除：M1 用 localStorage 持久化，M2 起换 Neon Postgres
-- ⏳ M2：SEC EDGAR + 深度研究 pipeline、结构化报告、一键订阅
+- ✅ 股票详情页 `/stocks/[ticker]`：论文档案结构；已生成深度研究报告时以报告为准，覆盖种子占位
+- ✅ 探索页 `/explore`：输入代码 → 深度研究 → 八维度结构化报告 → 一键订阅
+- ✅ 深度研究 pipeline：SEC EDGAR 结构化财务数据（代码取数）+ Gemini 强模型
+  （默认 `gemini-4-neon`）Google Search Grounding 联网检索成文 + 快模型
+  （默认 `gemini-3.8-flash`）结构化提取为 JSON；每条结论带来源、
+  区分事实/推断/未知；报告附 token 用量与估算成本
+  （Grounding 与 JSON 结构化输出不能同一次调用，故分两步，见 `lib/research.ts` 注释）
+- ✅ 订阅与报告存档：当前用 localStorage，后续换 Neon Postgres
 - ⏳ M3：每日扫描、变化检测、站内提醒
 - ⏳ M4：healthcare 行业采集器（CMS Care Compare 星级/缺陷、入住率/skilled mix、政策监控）
 - ⏳ M5：PWA 打磨、成本仪表、部署 Google Cloud Run
@@ -37,6 +41,18 @@ npm run dev
 ```
 
 打开 http://localhost:3000 即可。手机上试用可把电脑与手机连同一 Wi-Fi 后访问电脑的局域网地址（`npm run dev -- -H 0.0.0.0`）。
+
+### 配置深度研究（M2）
+
+深度研究需要 Gemini API key。未配置时探索页会明确提示「尚未启用」，不会生成任何数据。
+
+1. 在 [Google AI Studio](https://aistudio.google.com/apikey) 申请 API key
+2. 复制 `.env.example` 为 `.env.local`，填入 `GEMINI_API_KEY=你的key`
+   （可选：`GEMINI_DEEP_MODEL` / `GEMINI_FAST_MODEL` 覆盖模型；
+   `SEC_USER_AGENT` 填你的联系邮箱，SEC 合规要求）
+3. 重启 `npm run dev`，去探索页输入代码即可
+
+单次深度研究估算成本约 $0.1–1.4（取决于检索量），报告页会显示实际 token 用量与估算花费。
 
 生产构建：
 

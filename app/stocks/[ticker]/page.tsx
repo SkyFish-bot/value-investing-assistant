@@ -1,16 +1,93 @@
+"use client";
+
 import Link from "next/link";
-import { getSeedStock, placeholderStock, SEED_STOCKS } from "@/lib/data";
+import { use, useEffect, useState } from "react";
+import { getSeedStock, placeholderStock } from "@/lib/data";
+import type { ResearchReport } from "@/lib/report";
+import { loadReport } from "@/lib/subscriptions";
 
-export function generateStaticParams() {
-  return SEED_STOCKS.map((s) => ({ ticker: s.ticker }));
-}
-
-export default async function StockDetailPage({
+export default function StockDetailPage({
   params,
 }: {
   params: Promise<{ ticker: string }>;
 }) {
-  const { ticker } = await params;
+  const { ticker } = use(params);
+  const [report, setReport] = useState<ResearchReport | null>(null);
+  const [loaded, setLoaded] = useState(false);
+
+  useEffect(() => {
+    setReport(loadReport(ticker));
+    setLoaded(true);
+  }, [ticker]);
+
+  // 已生成深度研究报告时，论文档案以报告为准，覆盖种子占位
+  if (loaded && report) {
+    return (
+      <>
+        <Link href="/" className="back-link">
+          ← 返回我的订阅
+        </Link>
+        <section className="card detail-head">
+          <div className="stock-head">
+            <span className="ticker">{report.ticker}</span>
+            <span className="company">{report.companyName}</span>
+            <span className="badge badge-中性">深度研究报告</span>
+          </div>
+          <p className="one-liner">{report.oneLiner}</p>
+          <p className="health-reason">
+            生成于 {new Date(report.generatedAt).toLocaleString("zh-CN")} ·
+            本次估算成本 ${report.totalEstimatedCostUsd.toFixed(3)}
+          </p>
+          {report.financials.length > 0 && (
+            <div className="metrics">
+              {report.financials.map((f) => (
+                <div className="metric" key={f.label}>
+                  <div className="metric-label">
+                    {f.label}（{f.basis}）
+                  </div>
+                  <div className="metric-value">{f.value}</div>
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+        <div className="thesis-grid">
+          {report.sections.map((section) => (
+            <section className="card thesis-section" key={section.dimension}>
+              <h2>{section.dimension}</h2>
+              <p>{section.summary}</p>
+              <ul className="claim-list">
+                {section.claims.map((claim, i) => (
+                  <li key={i}>
+                    <span className={`kind-tag kind-${claim.kind}`}>
+                      {claim.kind}
+                    </span>
+                    {claim.text}
+                    {claim.sources.map((url) => (
+                      <a
+                        key={url}
+                        href={url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="source-link"
+                      >
+                        来源
+                      </a>
+                    ))}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
+        <p className="source-note">
+          {report.financialsNote}
+          报告由 Gemini 联网研究生成，结论带来源并区分事实/推断/未知；信息工具，非投资建议。
+        </p>
+      </>
+    );
+  }
+
   const stock = getSeedStock(ticker) ?? placeholderStock(ticker);
   const isSeed = Boolean(getSeedStock(ticker));
 
@@ -73,8 +150,8 @@ export default async function StockDetailPage({
 
       <p className="source-note">
         {isSeed
-          ? "档案内容来自 2026-12-13 初步核查（DESIGN.md §11 速写），正式论文档案待 M2 深度研究 pipeline 生成；所有数字均带口径，未核查项标注「待深度研究」。"
-          : "这只股票还没有论文档案。M2 深度研究接入后，这里会生成带来源引用的结构化定性分析。"}
+          ? "档案内容来自 2026-12-13 初步核查（DESIGN.md §11 速写）；在「探索新股」对这只股票跑一次深度研究并订阅后，这里会换成带来源引用的正式报告。"
+          : "这只股票还没有论文档案。去「探索新股」跑一次深度研究并订阅，这里就会生成带来源引用的结构化定性分析。"}
       </p>
     </>
   );

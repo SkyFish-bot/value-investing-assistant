@@ -33,3 +33,37 @@ export function saveSubscriptions(tickers: string[]): void {
     // localStorage 不可用（隐私模式等）时静默降级为仅内存状态
   }
 }
+
+/**
+ * 深度研究报告存档（M2）：一键订阅时把报告一并存 localStorage，
+ * 详情页优先读生成的论文档案，覆盖种子占位。
+ * 后续换 Neon Postgres 的 research_reports / theses 表（DESIGN.md §7）。
+ */
+import type { ResearchReport } from "./report";
+
+const REPORT_KEY_PREFIX = "via:report:v1:";
+
+export function saveReport(report: ResearchReport): void {
+  try {
+    window.localStorage.setItem(
+      REPORT_KEY_PREFIX + report.ticker.toUpperCase(),
+      JSON.stringify(report),
+    );
+  } catch {
+    // 存储失败时静默降级（报告仍在探索页可见）
+  }
+}
+
+export function loadReport(ticker: string): ResearchReport | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = window.localStorage.getItem(
+      REPORT_KEY_PREFIX + ticker.toUpperCase(),
+    );
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as ResearchReport;
+    return parsed && Array.isArray(parsed.sections) ? parsed : null;
+  } catch {
+    return null;
+  }
+}

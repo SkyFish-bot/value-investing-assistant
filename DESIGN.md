@@ -163,6 +163,7 @@
 - **Cloud Run**：不用时缩到零，个人用量基本在免费额度内
 - **Neon Postgres**：serverless、scale to zero、免费档够个人用；论文档案是结构化 + JSONB 混合，Postgres 合适
 - **异步任务**：深度研究耗时分钟级，必须异步 + 进度提示，不能让页面干等
+- **Gemini Search Grounding**（2026-12-13 采纳 Haofeng 与 Gemini 讨论的建议）：深度研究与新闻巡检用 Gemini API 自带 Google Search Grounding 做联网检索，省去自写爬虫；定向深爬（Reddit/Glassdoor 等）按需用 Firecrawl/Jina Reader 转 Markdown。数据库备选 Supabase/Firestore 与 Neon 同级考虑，M2 定版时三选一
 
 ### 数据库核心表（草案）
 

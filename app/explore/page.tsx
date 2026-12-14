@@ -2,33 +2,74 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { getSeedStock } from "@/lib/data";
+import type { ResearchApiResponse, ResearchReport } from "@/lib/report";
+import {
+  loadSubscriptions,
+  saveReport,
+  saveSubscriptions,
+} from "@/lib/subscriptions";
+
+type Phase =
+  | { kind: "idle" }
+  | { kind: "loading"; ticker: string }
+  | { kind: "not_configured"; message: string }
+  | { kind: "error"; message: string }
+  | { kind: "done"; report: ResearchReport; subscribed: boolean };
 
 export default function ExplorePage() {
   const [draft, setDraft] = useState("");
-  const [submitted, setSubmitted] = useState<string | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  const [phase, setPhase] = useState<Phase>({ kind: "idle" });
 
-  function handleSubmit(e: React.FormEvent) {
+  async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     const ticker = draft.trim().toUpperCase();
     if (!/^[A-Z][A-Z0-9.\-]{0,9}$/.test(ticker)) {
-      setError("代码格式不对，请检查后重试。");
-      setSubmitted(null);
+      setPhase({ kind: "error", message: "代码格式不对，请检查后重试。" });
       return;
     }
-    setError(null);
-    setSubmitted(ticker);
+    setPhase({ kind: "loading", ticker });
+    try {
+      const res = await fetch("/api/research", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ticker }),
+      });
+      const data = (await res.json()) as ResearchApiResponse;
+      if (data.status === "ok") {
+        setPhase({
+          kind: "done",
+          report: data.report,
+          subscribed: loadSubscriptions().includes(data.report.ticker),
+        });
+      } else if (data.status === "not_configured") {
+        setPhase({ kind: "not_configured", message: data.message });
+      } else {
+        setPhase({ kind: "error", message: data.message });
+      }
+    } catch {
+      setPhase({
+        kind: "error",
+        message: "请求失败，网络或服务异常，请稍后重试。",
+      });
+    }
   }
 
-  const known = submitted ? getSeedStock(submitted) : undefined;
+  function handleSubscribe(report: ResearchReport) {
+    const subs = loadSubscriptions();
+    if (!subs.includes(report.ticker)) {
+      saveSubscriptions([...subs, report.ticker]);
+    }
+    saveReport(report);
+    setPhase({ kind: "done", report, subscribed: true });
+  }
 
   return (
     <>
       <h1 className="page-title">探索新股</h1>
       <p className="page-subtitle">
-        输入一只你感兴趣的股票，系统将深度搜索财报、竞争格局、管理层与行业一手信号，
-        给出结构化定性分析——护城河、诚信、负债与现金流、红旗清单逐项交代，不给买卖建议。
+        输入一只你感兴趣的股票，系统先从 SEC EDGAR 取结构化财务数据，再用
+        Gemini 联网深度研究，给出八维度结构化定性分析——每条结论带来源、
+        区分事实/推断/未知，不给买卖建议。满意可一键订阅，报告直接转为论文档案。
       </p>
 
       <section className="card explore-card">
@@ -41,51 +82,154 @@ export default function ExplorePage() {
             aria-label="股票代码"
             autoCapitalize="characters"
             autoCorrect="off"
+            disabled={phase.kind === "loading"}
           />
-          <button type="submit" className="btn btn-primary">
-            深度研究
+          <button
+            type="submit"
+            className="btn btn-primary"
+            disabled={phase.kind === "loading"}
+          >
+            {phase.kind === "loading" ? "研究中…" : "深度研究"}
           </button>
         </form>
 
-        {error && (
-          <p role="alert" style={{ marginTop: 12 }}>
-            {error}
-          </p>
+        {phase.kind === "loading" && (
+          <div className="queued" role="status">
+            <strong>正在深度研究 {phase.ticker}</strong>
+            <br />
+            正在取 EDGAR 财报数据并联网检索，通常需要 1–3 分钟，请勿关闭页面。
+          </div>
         )}
 
-        {submitted && (
+        {phase.kind === "not_configured" && (
           <div className="queued" role="status">
-            <strong>
-              {submitted} 的深度研究即将接入（M2）
-            </strong>
-            {known ? (
-              <>
-                这只股票已在首批订阅中，现有速写档案可以直接看：
-                <Link
-                  href={`/stocks/${known.ticker}`}
-                  style={{ color: "var(--accent)", fontWeight: 650 }}
-                >
-                  {" "}
-                  打开 {known.ticker} 论文档案 →
-                </Link>
-              </>
-            ) : (
-              <>
-                M1 阶段还不会真的跑研究，也不会编造数据。M2 接入 SEC EDGAR
-                与深度研究 pipeline 后，这里会生成带来源引用的结构化报告，
-                满意可一键订阅，报告直接转为论文档案初稿。
-              </>
-            )}
+            <strong>深度研究尚未启用</strong>
+            <br />
+            {phase.message}
           </div>
+        )}
+
+        {phase.kind === "error" && (
+          <p role="alert" style={{ marginTop: 12 }}>
+            {phase.message}
+          </p>
         )}
 
         <ol className="steps">
           <li>从 SEC EDGAR 取财报与结构化财务数据（数字不许 LLM 编）</li>
-          <li>按论文框架分工研究：护城河、竞争、管理层与诚信、财务体质、红旗清单</li>
-          <li>行业一手信号验证文化（如 healthcare 的 CMS 星级与检查缺陷）</li>
-          <li>每条结论带来源，区分事实、推断与未知</li>
+          <li>Gemini 联网检索：护城河、竞争、管理层与诚信、文化与客户价值、红旗清单</li>
+          <li>结构化提取为八维度报告，每条结论带来源，区分事实、推断与未知</li>
         </ol>
       </section>
+
+      {phase.kind === "done" && (
+        <ReportView
+          report={phase.report}
+          subscribed={phase.subscribed}
+          onSubscribe={() => handleSubscribe(phase.report)}
+        />
+      )}
+    </>
+  );
+}
+
+function ReportView({
+  report,
+  subscribed,
+  onSubscribe,
+}: {
+  report: ResearchReport;
+  subscribed: boolean;
+  onSubscribe: () => void;
+}) {
+  return (
+    <>
+      <section className="card detail-head" style={{ marginTop: 16 }}>
+        <div className="stock-head">
+          <span className="ticker">{report.ticker}</span>
+          <span className="company">{report.companyName}</span>
+          <span className="spacer" />
+          {subscribed ? (
+            <Link href={`/stocks/${report.ticker}`} className="btn btn-primary">
+              已订阅，打开论文档案 →
+            </Link>
+          ) : (
+            <button type="button" className="btn btn-primary" onClick={onSubscribe}>
+              一键订阅
+            </button>
+          )}
+        </div>
+        <p className="one-liner">{report.oneLiner}</p>
+        <p className="health-reason">
+          生成于 {new Date(report.generatedAt).toLocaleString("zh-CN")} ·
+          本次估算成本 ${report.totalEstimatedCostUsd.toFixed(3)}（
+          {report.usage
+            .map(
+              (u) =>
+                `${u.step} ${u.model} 输入 ${u.promptTokens.toLocaleString()} / 输出 ${u.outputTokens.toLocaleString()} token，$${u.estimatedCostUsd.toFixed(3)}`,
+            )
+            .join("；")}
+          ）
+        </p>
+        {report.financials.length > 0 && (
+          <div className="metrics">
+            {report.financials.map((f) => (
+              <div className="metric" key={f.label}>
+                <div className="metric-label">
+                  {f.label}（{f.basis}）
+                </div>
+                <div className="metric-value">{f.value}</div>
+              </div>
+            ))}
+          </div>
+        )}
+        <p className="source-note">{report.financialsNote}</p>
+      </section>
+
+      <div className="thesis-grid">
+        {report.sections.map((section) => (
+          <section className="card thesis-section" key={section.dimension}>
+            <h2>{section.dimension}</h2>
+            <p>{section.summary}</p>
+            <ul className="claim-list">
+              {section.claims.map((claim, i) => (
+                <li key={i}>
+                  <span className={`kind-tag kind-${claim.kind}`}>
+                    {claim.kind}
+                  </span>
+                  {claim.text}
+                  {claim.sources.map((url) => (
+                    <a
+                      key={url}
+                      href={url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="source-link"
+                    >
+                      来源
+                    </a>
+                  ))}
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+
+      {report.sources.length > 0 && (
+        <section className="card" style={{ marginTop: 16 }}>
+          <h2 style={{ marginTop: 0 }}>全部来源</h2>
+          <ul className="claim-list">
+            {report.sources.map((s) => (
+              <li key={s.url}>
+                <a href={s.url} target="_blank" rel="noreferrer">
+                  {s.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </>
   );
 }
