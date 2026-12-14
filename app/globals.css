@@ -732,15 +732,24 @@ a.ticker:hover {
   line-height: 1.45;
 }
 
+/* 深度研究/论文档案：单列阅读流（2026-12-13 Haofeng 反馈双列难读） */
 .thesis-grid {
   display: grid;
+  grid-template-columns: 1fr;
   gap: 14px;
   align-items: start;
+  max-width: 840px;
+  margin: 0 auto;
+  width: 100%;
 }
 
 @media (min-width: 760px) {
-  .thesis-grid {
-    grid-template-columns: 1fr 1fr;
+  .thesis-grid .thesis-section {
+    padding: 24px 28px;
+  }
+  .thesis-grid .thesis-section p {
+    font-size: 15px;
+    line-height: 1.78;
   }
 }
 
