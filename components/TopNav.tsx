@@ -70,6 +70,7 @@ export default function TopNav() {
   const [theme, setTheme] = useState<Theme>("dark");
 
   const isHome = pathname === "/" || pathname.startsWith("/stocks");
+  const isScreen = pathname.startsWith("/screen");
   const isExplore = pathname.startsWith("/explore");
 
   useEffect(() => {
@@ -107,6 +108,9 @@ export default function TopNav() {
         <nav className="nav">
           <Link href="/" className={isHome ? "active" : undefined}>
             {t.navSubscriptions}
+          </Link>
+          <Link href="/screen" className={isScreen ? "active" : undefined}>
+            {t.navScreen}
           </Link>
           <Link href="/explore" className={isExplore ? "active" : undefined}>
             {t.navExplore}

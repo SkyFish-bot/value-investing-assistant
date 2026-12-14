@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { Suspense, useEffect, useState } from "react";
 import ReportSections from "@/components/ReportSections";
 import { useI18n } from "@/lib/i18n";
 import type { ResearchApiResponse, ResearchReport } from "@/lib/report";
@@ -24,9 +25,24 @@ type Phase =
     };
 
 export default function ExplorePage() {
+  return (
+    <Suspense>
+      <ExploreInner />
+    </Suspense>
+  );
+}
+
+function ExploreInner() {
   const { lang, t } = useI18n();
+  const searchParams = useSearchParams();
   const [draft, setDraft] = useState("");
   const [phase, setPhase] = useState<Phase>({ kind: "idle" });
+
+  // 从筛选页点「深度研究」跳过来时预填代码（不自动开跑，避免误花钱）
+  useEffect(() => {
+    const preset = searchParams.get("ticker");
+    if (preset) setDraft(preset.toUpperCase());
+  }, [searchParams]);
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();

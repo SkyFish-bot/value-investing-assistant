@@ -1050,3 +1050,76 @@ a.ticker:hover {
   font-weight: 600;
   color: var(--text);
 }
+
+/* 选股筛选页 */
+.screen-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  align-items: end;
+  margin-top: 16px;
+}
+.screen-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12.5px;
+  color: var(--text-2);
+  font-weight: 600;
+}
+.screen-filter input[type="number"] {
+  width: 92px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.screen-check {
+  flex-direction: row;
+  align-items: center;
+  gap: 7px;
+  padding-bottom: 9px;
+  font-weight: 500;
+}
+.screen-table td {
+  white-space: nowrap;
+}
+.screen-table td:nth-child(2) {
+  white-space: normal;
+  min-width: 180px;
+}
+.screen-industry {
+  font-size: 11.5px;
+  color: var(--faint);
+}
+.screen-sort {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+.screen-actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.screen-btn {
+  padding: 5px 10px;
+  font-size: 12.5px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.screen-btn[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.screen-interested {
+  background: var(--accent-soft) !important;
+}
