@@ -1,0 +1,237 @@
+"use client";
+
+/**
+ * 轻量 i18n：中/英字典 + React context，localStorage 持久化，默认中文。
+ * 只翻译 UI 框架文案；LLM 生成的报告内容不翻译，语言随生成时为准。
+ */
+
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useState,
+  type ReactNode,
+} from "react";
+
+export type Lang = "zh" | "en";
+
+const STORAGE_KEY = "via-lang";
+
+const zh = {
+  brand: "价值投资助手",
+  brandSub: "活的投资论文",
+  navSubscriptions: "我的订阅",
+  navExplore: "探索新股",
+  footer:
+    "价值投资助手 · 信息获取与整合工具，非投资建议。投资决策始终在人。",
+  themeToLight: "切换到浅色",
+  themeToDark: "切换到深色",
+
+  // 主页
+  homeTitle: "我的订阅",
+  homeSubtitle:
+    "只盯你选的少数股票。只有基本面变化动摇或强化投资论文时才提醒，没变化就沉默。",
+  homeEmpty: "还没有订阅。在下方添加股票代码，或去「探索新股」看看。",
+  thesisPrefix: "论文",
+  healthStrengthening: "强化",
+  healthNeutral: "中性",
+  healthWeakening: "动摇",
+  unsubscribe: "取消订阅",
+  latestChange: "最近重要变化",
+  affects: "影响",
+  calmText: "近期无重要变化，论文平静。没有值得打扰你的事。",
+  addTitle: "添加订阅",
+  addDesc:
+    "输入股票代码即可。订阅保存在本机浏览器；跑过深度研究的新股票会自动生成论文档案。",
+  addPlaceholder: "如 BRK.B",
+  tickerLabel: "股票代码",
+  subscribe: "订阅",
+  noticeUnsubscribed: (t: string) => `已取消订阅 ${t}。`,
+  noticeBadTicker: "代码格式不对，请检查后重试。",
+  noticeAlready: (t: string) => `${t} 已经在订阅列表里了。`,
+  noticeSubscribed: (t: string) => `已订阅 ${t}。`,
+  noticeSubscribedNoThesis: (t: string) =>
+    `已订阅 ${t}。它还没有论文档案，去「探索新股」跑一次深度研究即可生成。`,
+
+  // 探索页
+  exploreTitle: "探索新股",
+  exploreSubtitle:
+    "输入一只你感兴趣的股票，系统先从 SEC EDGAR 取结构化财务数据，再用 Gemini 联网深度研究，给出简洁深度报告（结论先行、表格优先，5 分钟读完）——含竞争矩阵与估值对比，关键结论带来源，不给买卖建议。满意可一键订阅，报告直接转为论文档案。",
+  explorePlaceholder: "输入股票代码，如 PACS",
+  research: "深度研究",
+  researching: "研究中…",
+  researchingTitle: (t: string) => `正在深度研究 ${t}`,
+  researchingDesc:
+    "正在取 EDGAR 财报数据并联网检索，通常需要 1–3 分钟，请勿关闭页面。",
+  notEnabled: "深度研究尚未启用",
+  requestFailed: "请求失败，网络或服务异常，请稍后重试。",
+  step1: "从 SEC EDGAR 取财报与结构化财务数据（数字不许 LLM 编）",
+  step2: "Gemini 联网检索：股价与估值、市场规模与竞争矩阵、护城河、管理层与诚信",
+  step3: "结构化提取为八节简洁报告：核心结论先行，能用表格不用段落",
+  subscribedOpen: "已订阅，打开论文档案 →",
+  subscribeOneClick: "一键订阅",
+  generatedAt: "生成于",
+  estCost: "本次估算成本",
+  tokensIn: "输入",
+  tokensOut: "输出",
+  allSources: "全部来源",
+  source: "来源",
+  kindFact: "事实",
+  kindInference: "推断",
+  kindUnknown: "未知",
+  reportLangNote: "报告内容语言随生成时为准，切换界面语言不翻译报告正文。",
+
+  // 详情页
+  backToSubs: "← 返回我的订阅",
+  deepReport: "深度研究报告",
+  calmShort: "近期无重要变化，论文平静。",
+  pendingResearch: "待深度研究",
+  seedNote:
+    "档案内容来自 2026-12-13 初步核查；在「探索新股」对这只股票跑一次深度研究并订阅后，这里会换成带来源引用的正式报告。",
+  placeholderNote:
+    "这只股票还没有论文档案。去「探索新股」跑一次深度研究并订阅，这里就会生成带来源引用的结构化定性分析。",
+  reportNote:
+    "报告由 Gemini 联网研究生成，结论带来源并区分事实/推断/未知；信息工具，非投资建议。",
+};
+
+export type Dict = typeof zh;
+
+const en: Dict = {
+  brand: "Value Investing Assistant",
+  brandSub: "Living investment theses",
+  navSubscriptions: "My Watchlist",
+  navExplore: "Explore",
+  footer:
+    "Value Investing Assistant · An information tool, not investment advice. Decisions stay with the human.",
+  themeToLight: "Switch to light theme",
+  themeToDark: "Switch to dark theme",
+
+  homeTitle: "My Watchlist",
+  homeSubtitle:
+    "Watch only the few stocks you choose. You hear from us only when fundamentals strengthen or shake the thesis — silence otherwise.",
+  homeEmpty: "Nothing here yet. Add a ticker below, or head to Explore.",
+  thesisPrefix: "Thesis ",
+  healthStrengthening: "strengthening",
+  healthNeutral: "neutral",
+  healthWeakening: "weakening",
+  unsubscribe: "Unsubscribe",
+  latestChange: "Latest material change",
+  affects: "affects",
+  calmText: "No material changes lately. The thesis is quiet — nothing worth interrupting you for.",
+  addTitle: "Add to watchlist",
+  addDesc:
+    "Enter a ticker. Subscriptions are stored in this browser; stocks you run deep research on get a thesis file automatically.",
+  addPlaceholder: "e.g. BRK.B",
+  tickerLabel: "Ticker symbol",
+  subscribe: "Subscribe",
+  noticeUnsubscribed: (t: string) => `Unsubscribed from ${t}.`,
+  noticeBadTicker: "That ticker format looks wrong — please check and retry.",
+  noticeAlready: (t: string) => `${t} is already on your watchlist.`,
+  noticeSubscribed: (t: string) => `Subscribed to ${t}.`,
+  noticeSubscribedNoThesis: (t: string) =>
+    `Subscribed to ${t}. It has no thesis file yet — run deep research in Explore to generate one.`,
+
+  exploreTitle: "Explore a stock",
+  exploreSubtitle:
+    "Enter a ticker: we pull structured financials from SEC EDGAR first, then Gemini researches the web and writes a concise deep-dive report (conclusion first, tables over paragraphs, 5-minute read) — competitive matrix and valuation included, key claims sourced, no buy/sell advice. Subscribe in one click and the report becomes its thesis file.",
+  explorePlaceholder: "Enter a ticker, e.g. PACS",
+  research: "Deep research",
+  researching: "Researching…",
+  researchingTitle: (t: string) => `Researching ${t}`,
+  researchingDesc:
+    "Fetching EDGAR financials and searching the web — usually 1–3 minutes. Please keep this page open.",
+  notEnabled: "Deep research not enabled yet",
+  requestFailed: "Request failed — network or service error. Please retry shortly.",
+  step1: "Structured financials from SEC EDGAR (numbers are never invented by the LLM)",
+  step2: "Gemini web research: price & valuation, market size & competitive matrix, moat, management integrity",
+  step3: "Structured into an eight-section report: conclusion first, tables over paragraphs",
+  subscribedOpen: "Subscribed — open thesis file →",
+  subscribeOneClick: "Subscribe",
+  generatedAt: "Generated",
+  estCost: "estimated cost",
+  tokensIn: "in",
+  tokensOut: "out",
+  allSources: "All sources",
+  source: "Source",
+  kindFact: "Fact",
+  kindInference: "Inference",
+  kindUnknown: "Unknown",
+  reportLangNote:
+    "Report content stays in the language it was generated in; switching the UI language does not translate it.",
+
+  backToSubs: "← Back to watchlist",
+  deepReport: "Deep research report",
+  calmShort: "No material changes lately. The thesis is quiet.",
+  pendingResearch: "Pending research",
+  seedNote:
+    "Based on a preliminary check on 2026-12-13. Run deep research on this stock in Explore and subscribe, and this page becomes the full sourced report.",
+  placeholderNote:
+    "No thesis file yet. Run deep research in Explore and subscribe to generate a structured, sourced analysis here.",
+  reportNote:
+    "Generated by Gemini web research; claims are sourced and labeled fact / inference / unknown. Information tool, not investment advice.",
+};
+
+const DICTS: Record<Lang, Dict> = { zh, en };
+
+/** 报告八节标题的英文名（报告正文不翻译，只翻框架标题） */
+const SECTION_EN: Record<string, string> = {
+  核心结论: "Core conclusion",
+  生意与产品: "Business & products",
+  股价与估值: "Price & valuation",
+  基本面: "Fundamentals",
+  护城河: "Moat",
+  竞争矩阵: "Competitive matrix",
+  管理层与诚信: "Management & integrity",
+  风险与监控点: "Risks & watchpoints",
+  "护城河 · 客户信号": "Moat · customer signals",
+  "风险与监控点 · 失效条件": "Risks · thesis breakers",
+};
+
+export function sectionTitle(title: string, lang: Lang): string {
+  return lang === "en" ? (SECTION_EN[title] ?? title) : title;
+}
+
+interface I18nCtx {
+  lang: Lang;
+  setLang: (lang: Lang) => void;
+  t: Dict;
+}
+
+const Ctx = createContext<I18nCtx>({ lang: "zh", setLang: () => {}, t: zh });
+
+export function LanguageProvider({ children }: { children: ReactNode }) {
+  const [lang, setLangState] = useState<Lang>("zh");
+
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem(STORAGE_KEY);
+      if (saved === "en" || saved === "zh") setLangState(saved);
+    } catch {
+      /* localStorage 不可用时保持默认中文 */
+    }
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = lang === "en" ? "en" : "zh-CN";
+  }, [lang]);
+
+  const setLang = useCallback((next: Lang) => {
+    setLangState(next);
+    try {
+      window.localStorage.setItem(STORAGE_KEY, next);
+    } catch {
+      /* 忽略持久化失败 */
+    }
+  }, []);
+
+  return (
+    <Ctx.Provider value={{ lang, setLang, t: DICTS[lang] }}>
+      {children}
+    </Ctx.Provider>
+  );
+}
+
+export function useI18n(): I18nCtx {
+  return useContext(Ctx);
+}

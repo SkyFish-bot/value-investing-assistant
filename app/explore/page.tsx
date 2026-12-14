@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import ReportSections from "@/components/ReportSections";
+import { useI18n } from "@/lib/i18n";
 import type { ResearchApiResponse, ResearchReport } from "@/lib/report";
 import {
   loadSubscriptions,
@@ -17,6 +19,7 @@ type Phase =
   | { kind: "done"; report: ResearchReport; subscribed: boolean };
 
 export default function ExplorePage() {
+  const { lang, t } = useI18n();
   const [draft, setDraft] = useState("");
   const [phase, setPhase] = useState<Phase>({ kind: "idle" });
 
@@ -24,7 +27,7 @@ export default function ExplorePage() {
     e.preventDefault();
     const ticker = draft.trim().toUpperCase();
     if (!/^[A-Z][A-Z0-9.\-]{0,9}$/.test(ticker)) {
-      setPhase({ kind: "error", message: "代码格式不对，请检查后重试。" });
+      setPhase({ kind: "error", message: t.noticeBadTicker });
       return;
     }
     setPhase({ kind: "loading", ticker });
@@ -47,10 +50,7 @@ export default function ExplorePage() {
         setPhase({ kind: "error", message: data.message });
       }
     } catch {
-      setPhase({
-        kind: "error",
-        message: "请求失败，网络或服务异常，请稍后重试。",
-      });
+      setPhase({ kind: "error", message: t.requestFailed });
     }
   }
 
@@ -65,12 +65,8 @@ export default function ExplorePage() {
 
   return (
     <>
-      <h1 className="page-title">探索新股</h1>
-      <p className="page-subtitle">
-        输入一只你感兴趣的股票，系统先从 SEC EDGAR 取结构化财务数据，再用
-        Gemini 联网深度研究，给出简洁深度报告（结论先行、表格优先，5 分钟读完）——含竞争矩阵与估值对比，
-        关键结论带来源，不给买卖建议。满意可一键订阅，报告直接转为论文档案。
-      </p>
+      <h1 className="page-title">{t.exploreTitle}</h1>
+      <p className="page-subtitle">{t.exploreSubtitle}</p>
 
       <section className="card explore-card">
         <form className="add-row" onSubmit={handleSubmit}>
@@ -78,8 +74,8 @@ export default function ExplorePage() {
             className="input"
             value={draft}
             onChange={(e) => setDraft(e.target.value)}
-            placeholder="输入股票代码，如 PACS"
-            aria-label="股票代码"
+            placeholder={t.explorePlaceholder}
+            aria-label={t.tickerLabel}
             autoCapitalize="characters"
             autoCorrect="off"
             disabled={phase.kind === "loading"}
@@ -89,36 +85,37 @@ export default function ExplorePage() {
             className="btn btn-primary"
             disabled={phase.kind === "loading"}
           >
-            {phase.kind === "loading" ? "研究中…" : "深度研究"}
+            {phase.kind === "loading" ? t.researching : t.research}
           </button>
         </form>
 
         {phase.kind === "loading" && (
           <div className="queued" role="status">
-            <strong>正在深度研究 {phase.ticker}</strong>
-            <br />
-            正在取 EDGAR 财报数据并联网检索，通常需要 1–3 分钟，请勿关闭页面。
+            <strong>
+              <span className="spinner" aria-hidden="true" />
+              {t.researchingTitle(phase.ticker)}
+            </strong>
+            {t.researchingDesc}
           </div>
         )}
 
         {phase.kind === "not_configured" && (
           <div className="queued" role="status">
-            <strong>深度研究尚未启用</strong>
-            <br />
+            <strong>{t.notEnabled}</strong>
             {phase.message}
           </div>
         )}
 
         {phase.kind === "error" && (
-          <p role="alert" style={{ marginTop: 12 }}>
+          <p className="alert" role="alert">
             {phase.message}
           </p>
         )}
 
         <ol className="steps">
-          <li>从 SEC EDGAR 取财报与结构化财务数据（数字不许 LLM 编）</li>
-          <li>Gemini 联网检索：股价与估值、市场规模与竞争矩阵、护城河、管理层与诚信</li>
-          <li>结构化提取为八节简洁报告：核心结论先行，能用表格不用段落</li>
+          <li>{t.step1}</li>
+          <li>{t.step2}</li>
+          <li>{t.step3}</li>
         </ol>
       </section>
 
@@ -126,6 +123,7 @@ export default function ExplorePage() {
         <ReportView
           report={phase.report}
           subscribed={phase.subscribed}
+          lang={lang}
           onSubscribe={() => handleSubscribe(phase.report)}
         />
       )}
@@ -136,12 +134,15 @@ export default function ExplorePage() {
 function ReportView({
   report,
   subscribed,
+  lang,
   onSubscribe,
 }: {
   report: ResearchReport;
   subscribed: boolean;
+  lang: "zh" | "en";
   onSubscribe: () => void;
 }) {
+  const { t } = useI18n();
   return (
     <>
       <section className="card detail-head" style={{ marginTop: 16 }}>
@@ -151,24 +152,31 @@ function ReportView({
           <span className="spacer" />
           {subscribed ? (
             <Link href={`/stocks/${report.ticker}`} className="btn btn-primary">
-              已订阅，打开论文档案 →
+              {t.subscribedOpen}
             </Link>
           ) : (
-            <button type="button" className="btn btn-primary" onClick={onSubscribe}>
-              一键订阅
+            <button
+              type="button"
+              className="btn btn-primary"
+              onClick={onSubscribe}
+            >
+              {t.subscribeOneClick}
             </button>
           )}
         </div>
         <p className="one-liner">{report.oneLiner}</p>
         <p className="health-reason">
-          生成于 {new Date(report.generatedAt).toLocaleString("zh-CN")} ·
-          本次估算成本 ${report.totalEstimatedCostUsd.toFixed(3)}（
+          {t.generatedAt}{" "}
+          {new Date(report.generatedAt).toLocaleString(
+            lang === "en" ? "en-US" : "zh-CN",
+          )}{" "}
+          · {t.estCost} ${report.totalEstimatedCostUsd.toFixed(3)}（
           {report.usage
             .map(
               (u) =>
-                `${u.step} ${u.model} 输入 ${u.promptTokens.toLocaleString()} / 输出 ${u.outputTokens.toLocaleString()} token，$${u.estimatedCostUsd.toFixed(3)}`,
+                `${u.step} ${u.model} ${t.tokensIn} ${u.promptTokens.toLocaleString()} / ${t.tokensOut} ${u.outputTokens.toLocaleString()} token，$${u.estimatedCostUsd.toFixed(3)}`,
             )
-            .join("；")}
+            .join(lang === "en" ? "; " : "；")}
           ）
         </p>
         {report.financials.length > 0 && (
@@ -183,48 +191,16 @@ function ReportView({
             ))}
           </div>
         )}
-        <p className="source-note">{report.financialsNote}</p>
+        <p className="source-note">
+          {report.financialsNote} {t.reportLangNote}
+        </p>
       </section>
 
-      <div className="thesis-grid">
-        {report.sections.map((section) => (
-          <section className="card thesis-section" key={section.dimension}>
-            <h2>{section.dimension}</h2>
-            <p><strong>{section.summary}</strong></p>
-            {section.table && (
-              <div className="table-wrap"><table className="report-table">
-                <thead><tr>{section.table.headers.map((h) => <th key={h}>{h}</th>)}</tr></thead>
-                <tbody>{section.table.rows.map((row, i) => (<tr key={i}>{row.map((cell, j) => <td key={j}>{cell}</td>)}</tr>))}</tbody>
-              </table></div>
-            )}
-            <ul className="claim-list">
-              {section.claims.map((claim, i) => (
-                <li key={i}>
-                  <span className={`kind-tag kind-${claim.kind}`}>
-                    {claim.kind}
-                  </span>
-                  {claim.text}
-                  {claim.sources.map((url) => (
-                    <a
-                      key={url}
-                      href={url}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="source-link"
-                    >
-                      来源
-                    </a>
-                  ))}
-                </li>
-              ))}
-            </ul>
-          </section>
-        ))}
-      </div>
+      <ReportSections report={report} />
 
       {report.sources.length > 0 && (
-        <section className="card" style={{ marginTop: 16 }}>
-          <h2 style={{ marginTop: 0 }}>全部来源</h2>
+        <section className="card sources-card">
+          <h2>{t.allSources}</h2>
           <ul className="claim-list">
             {report.sources.map((s) => (
               <li key={s.url}>

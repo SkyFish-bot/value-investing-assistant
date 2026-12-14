@@ -3,11 +3,79 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { getSeedStock, placeholderStock, type Stock } from "@/lib/data";
+import { localizeStock } from "@/lib/data-en";
+import { useI18n, type Dict } from "@/lib/i18n";
 import {
   DEFAULT_SUBSCRIPTIONS,
   loadSubscriptions,
   saveSubscriptions,
 } from "@/lib/subscriptions";
+
+function healthLabel(stock: Stock, t: Dict): string {
+  const word =
+    stock.health === "强化"
+      ? t.healthStrengthening
+      : stock.health === "动摇"
+        ? t.healthWeakening
+        : t.healthNeutral;
+  return `${t.thesisPrefix}${word}`;
+}
+
+function PulseIcon() {
+  return (
+    <svg
+      width="14"
+      height="14"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M3 12h4l2.5-6 4 12L16 12h5" />
+    </svg>
+  );
+}
+
+function CheckIcon() {
+  return (
+    <svg
+      width="15"
+      height="15"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <circle cx="12" cy="12" r="9" opacity="0.45" />
+      <path d="m8.5 12.2 2.4 2.4 4.6-5" />
+    </svg>
+  );
+}
+
+function EmptyIcon() {
+  return (
+    <svg
+      width="22"
+      height="22"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13Z" />
+      <path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5" />
+    </svg>
+  );
+}
 
 function StockCard({
   stock,
@@ -16,24 +84,25 @@ function StockCard({
   stock: Stock;
   onRemove: (ticker: string) => void;
 }) {
+  const { t } = useI18n();
   return (
-    <article className="card stock-card">
+    <article className={`card stock-card health-${stock.health}`}>
       <div className="stock-head">
         <Link href={`/stocks/${stock.ticker}`} className="ticker">
           {stock.ticker}
         </Link>
         <span className="company">{stock.name}</span>
         <span className={`badge badge-${stock.health}`}>
-          论文{stock.health}
+          {healthLabel(stock, t)}
         </span>
         <span className="spacer" />
         <button
           type="button"
           className="btn btn-ghost-danger"
           onClick={() => onRemove(stock.ticker)}
-          aria-label={`取消订阅 ${stock.ticker}`}
+          aria-label={`${t.unsubscribe} ${stock.ticker}`}
         >
-          取消订阅
+          {t.unsubscribe}
         </button>
       </div>
 
@@ -44,14 +113,16 @@ function StockCard({
         {stock.latestChange ? (
           <div className="change">
             <div className="change-meta">
-              最近重要变化 · {stock.latestChange.date} · 影响「
+              <PulseIcon />
+              {t.latestChange} · {stock.latestChange.date} · {t.affects}「
               {stock.latestChange.dimension}」
             </div>
             {stock.latestChange.text}
           </div>
         ) : (
           <div className="change change-calm">
-            近期无重要变化，论文平静。没有值得打扰你的事。
+            <CheckIcon />
+            {t.calmText}
           </div>
         )}
       </Link>
@@ -60,6 +131,7 @@ function StockCard({
 }
 
 export default function HomePage() {
+  const { lang, t } = useI18n();
   const [tickers, setTickers] = useState<string[]>(DEFAULT_SUBSCRIPTIONS);
   const [draft, setDraft] = useState("");
   const [notice, setNotice] = useState<string | null>(null);
@@ -74,8 +146,8 @@ export default function HomePage() {
   }
 
   function handleRemove(ticker: string) {
-    update(tickers.filter((t) => t !== ticker));
-    setNotice(`已取消订阅 ${ticker}。`);
+    update(tickers.filter((x) => x !== ticker));
+    setNotice(t.noticeUnsubscribed(ticker));
   }
 
   function handleAdd(e: React.FormEvent) {
@@ -83,34 +155,37 @@ export default function HomePage() {
     const ticker = draft.trim().toUpperCase();
     if (!ticker) return;
     if (!/^[A-Z][A-Z0-9.\-]{0,9}$/.test(ticker)) {
-      setNotice("代码格式不对，请检查后重试。");
+      setNotice(t.noticeBadTicker);
       return;
     }
     if (tickers.includes(ticker)) {
-      setNotice(`${ticker} 已经在订阅列表里了。`);
+      setNotice(t.noticeAlready(ticker));
       return;
     }
     update([...tickers, ticker]);
     setDraft("");
     setNotice(
       getSeedStock(ticker)
-        ? `已订阅 ${ticker}。`
-        : `已订阅 ${ticker}。它还没有论文档案，深度研究将在 M2 接入后生成。`,
+        ? t.noticeSubscribed(ticker)
+        : t.noticeSubscribedNoThesis(ticker),
     );
   }
 
-  const stocks = tickers.map((t) => getSeedStock(t) ?? placeholderStock(t));
+  const stocks = tickers.map((x) =>
+    localizeStock(getSeedStock(x) ?? placeholderStock(x), lang),
+  );
 
   return (
     <>
-      <h1 className="page-title">我的订阅</h1>
-      <p className="page-subtitle">
-        只盯你选的少数股票。只有基本面变化动摇或强化投资论文时才提醒，没变化就沉默。
-      </p>
+      <h1 className="page-title">{t.homeTitle}</h1>
+      <p className="page-subtitle">{t.homeSubtitle}</p>
 
       {stocks.length === 0 ? (
         <div className="card empty">
-          还没有订阅。在下方添加股票代码，或去「探索新股」看看。
+          <span className="empty-icon">
+            <EmptyIcon />
+          </span>
+          {t.homeEmpty}
         </div>
       ) : (
         <div className="stock-list">
@@ -125,26 +200,24 @@ export default function HomePage() {
       )}
 
       <section className="card add-form">
-        <h2>添加订阅</h2>
-        <p>
-          输入股票代码即可。M1 阶段订阅保存在本机浏览器；深度研究（M2）接入后，新股票会自动生成论文档案。
-        </p>
+        <h2>{t.addTitle}</h2>
+        <p>{t.addDesc}</p>
         <form className="add-row" onSubmit={handleAdd}>
           <input
             className="input"
             value={draft}
             onChange={(e) => setDraft(e.target.value)}
-            placeholder="如 BRK.B"
-            aria-label="股票代码"
+            placeholder={t.addPlaceholder}
+            aria-label={t.tickerLabel}
             autoCapitalize="characters"
             autoCorrect="off"
           />
           <button type="submit" className="btn btn-primary">
-            订阅
+            {t.subscribe}
           </button>
         </form>
         {notice && (
-          <p role="status" style={{ marginTop: 12 }}>
+          <p className="notice" role="status">
             {notice}
           </p>
         )}
