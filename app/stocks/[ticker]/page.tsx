@@ -6,8 +6,8 @@ import ReportSections from "@/components/ReportSections";
 import { getSeedStock, placeholderStock } from "@/lib/data";
 import { localizeStock } from "@/lib/data-en";
 import { sectionTitle, useI18n } from "@/lib/i18n";
-import type { ResearchReport } from "@/lib/report";
-import { loadReport } from "@/lib/subscriptions";
+import type { ResearchApiResponse, ResearchReport } from "@/lib/report";
+import { loadReportHistory, saveReport } from "@/lib/subscriptions";
 
 export default function StockDetailPage({
   params,
@@ -17,12 +17,91 @@ export default function StockDetailPage({
   const { ticker } = use(params);
   const { lang, t } = useI18n();
   const [report, setReport] = useState<ResearchReport | null>(null);
+  const [versionCount, setVersionCount] = useState(0);
   const [loaded, setLoaded] = useState(false);
+  const [updating, setUpdating] = useState(false);
+  const [updateError, setUpdateError] = useState<string | null>(null);
+  const [justUpdated, setJustUpdated] = useState(false);
 
   useEffect(() => {
-    setReport(loadReport(ticker));
+    const history = loadReportHistory(ticker);
+    setReport(history[0] ?? null);
+    setVersionCount(history.length);
     setLoaded(true);
   }, [ticker]);
+
+  // 更新/生成报告：新版存为最新版本，旧版保留在历史里供日后对比
+  async function handleUpdate() {
+    const symbol = ticker.toUpperCase();
+    const confirmText = report
+      ? t.updateConfirm(symbol)
+      : t.generateConfirm(symbol);
+    if (!window.confirm(confirmText)) return;
+    setUpdating(true);
+    setUpdateError(null);
+    setJustUpdated(false);
+    try {
+      const res = await fetch("/api/research", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ticker: symbol }),
+      });
+      const data = (await res.json()) as ResearchApiResponse;
+      if (data.status === "ok") {
+        const count = saveReport(data.report);
+        setReport(data.report);
+        setVersionCount(count > 0 ? count : versionCount + 1);
+        setJustUpdated(true);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else {
+        setUpdateError(data.message);
+      }
+    } catch {
+      setUpdateError(t.requestFailed);
+    } finally {
+      setUpdating(false);
+    }
+  }
+
+  const updateButton = (
+    <button
+      type="button"
+      className="btn btn-primary"
+      onClick={handleUpdate}
+      disabled={updating}
+    >
+      {updating
+        ? t.updatingReport
+        : report
+          ? t.updateReport
+          : t.generateReport}
+    </button>
+  );
+
+  const updateStatus = (
+    <>
+      {updating && (
+        <div className="queued" role="status">
+          <strong>
+            <span className="spinner" aria-hidden="true" />
+            {t.researchingTitle(ticker.toUpperCase())}
+          </strong>
+          {t.researchingDesc}
+        </div>
+      )}
+      {updateError && (
+        <p className="alert" role="alert">
+          {updateError}
+        </p>
+      )}
+      {justUpdated && !updating && (
+        <div className="queued" role="status">
+          <strong>{t.updateDone}</strong>
+          {t.versionCount(versionCount)}
+        </div>
+      )}
+    </>
+  );
 
   const healthWord = (health: string) =>
     health === "强化"
@@ -43,6 +122,8 @@ export default function StockDetailPage({
             <span className="ticker">{report.ticker}</span>
             <span className="company">{report.companyName}</span>
             <span className="badge badge-neutral">{t.deepReport}</span>
+            <span className="spacer" />
+            {updateButton}
           </div>
           <p className="one-liner">{report.oneLiner}</p>
           <p className="health-reason">
@@ -50,8 +131,10 @@ export default function StockDetailPage({
             {new Date(report.generatedAt).toLocaleString(
               lang === "en" ? "en-US" : "zh-CN",
             )}{" "}
-            · {t.estCost} ${report.totalEstimatedCostUsd.toFixed(3)}
+            · {t.estCost} ${report.totalEstimatedCostUsd.toFixed(3)} ·{" "}
+            {t.versionCount(versionCount)}
           </p>
+          {updateStatus}
           {report.financials.length > 0 && (
             <div className="metrics">
               {report.financials.map((f) => (
@@ -91,9 +174,12 @@ export default function StockDetailPage({
             {t.thesisPrefix}
             {healthWord(stock.health)}
           </span>
+          <span className="spacer" />
+          {updateButton}
         </div>
         <p className="one-liner">{stock.oneLiner}</p>
         <p className="health-reason">{stock.healthReason}</p>
+        {updateStatus}
 
         {stock.latestChange ? (
           <div className="change">

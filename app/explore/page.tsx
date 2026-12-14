@@ -16,7 +16,12 @@ type Phase =
   | { kind: "loading"; ticker: string }
   | { kind: "not_configured"; message: string }
   | { kind: "error"; message: string }
-  | { kind: "done"; report: ResearchReport; subscribed: boolean };
+  | {
+      kind: "done";
+      report: ResearchReport;
+      subscribed: boolean;
+      savedAsVersion: boolean;
+    };
 
 export default function ExplorePage() {
   const { lang, t } = useI18n();
@@ -39,10 +44,16 @@ export default function ExplorePage() {
       });
       const data = (await res.json()) as ResearchApiResponse;
       if (data.status === "ok") {
+        const alreadySubscribed = loadSubscriptions().includes(
+          data.report.ticker,
+        );
+        // 已订阅的股票重新研究 = 更新报告：自动存为最新版本，旧版保留
+        if (alreadySubscribed) saveReport(data.report);
         setPhase({
           kind: "done",
           report: data.report,
-          subscribed: loadSubscriptions().includes(data.report.ticker),
+          subscribed: alreadySubscribed,
+          savedAsVersion: alreadySubscribed,
         });
       } else if (data.status === "not_configured") {
         setPhase({ kind: "not_configured", message: data.message });
@@ -60,7 +71,12 @@ export default function ExplorePage() {
       saveSubscriptions([...subs, report.ticker]);
     }
     saveReport(report);
-    setPhase({ kind: "done", report, subscribed: true });
+    setPhase({
+      kind: "done",
+      report,
+      subscribed: true,
+      savedAsVersion: false,
+    });
   }
 
   return (
@@ -123,6 +139,7 @@ export default function ExplorePage() {
         <ReportView
           report={phase.report}
           subscribed={phase.subscribed}
+          savedAsVersion={phase.savedAsVersion}
           lang={lang}
           onSubscribe={() => handleSubscribe(phase.report)}
         />
@@ -134,11 +151,13 @@ export default function ExplorePage() {
 function ReportView({
   report,
   subscribed,
+  savedAsVersion,
   lang,
   onSubscribe,
 }: {
   report: ResearchReport;
   subscribed: boolean;
+  savedAsVersion: boolean;
   lang: "zh" | "en";
   onSubscribe: () => void;
 }) {
@@ -165,6 +184,9 @@ function ReportView({
           )}
         </div>
         <p className="one-liner">{report.oneLiner}</p>
+        {savedAsVersion && (
+          <p className="health-reason">{t.savedAsNewVersion}</p>
+        )}
         <p className="health-reason">
           {t.generatedAt}{" "}
           {new Date(report.generatedAt).toLocaleString(

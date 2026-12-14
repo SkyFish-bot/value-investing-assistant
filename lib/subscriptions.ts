@@ -38,32 +38,87 @@ export function saveSubscriptions(tickers: string[]): void {
  * 深度研究报告存档（M2）：一键订阅时把报告一并存 localStorage，
  * 详情页优先读生成的论文档案，覆盖种子占位。
  * 后续换 Neon Postgres 的 research_reports / theses 表（DESIGN.md §7）。
+ *
+ * 版本历史（2026-12-14）：更新报告不覆盖旧版，按生成时间倒序存
+ * 历史数组（最新在前），为后续新旧报告对比做准备。旧的单份存档
+ * （via:report:v1:）自动迁移为历史的第一版，并继续同步写最新版
+ * 到旧 key，保持兼容。每只股票最多保留 12 个版本，防 localStorage 爆。
  */
 import type { ResearchReport } from "./report";
 
 const REPORT_KEY_PREFIX = "via:report:v1:";
+const REPORT_HISTORY_KEY_PREFIX = "via:report-history:v1:";
+const MAX_REPORT_VERSIONS = 12;
 
-export function saveReport(report: ResearchReport): void {
-  try {
-    window.localStorage.setItem(
-      REPORT_KEY_PREFIX + report.ticker.toUpperCase(),
-      JSON.stringify(report),
-    );
-  } catch {
-    // 存储失败时静默降级（报告仍在探索页可见）
-  }
+function isReport(value: unknown): value is ResearchReport {
+  return Boolean(
+    value &&
+      typeof value === "object" &&
+      Array.isArray((value as ResearchReport).sections) &&
+      typeof (value as ResearchReport).generatedAt === "string",
+  );
 }
 
-export function loadReport(ticker: string): ResearchReport | null {
-  if (typeof window === "undefined") return null;
+function loadLegacyReport(ticker: string): ResearchReport | null {
   try {
     const raw = window.localStorage.getItem(
       REPORT_KEY_PREFIX + ticker.toUpperCase(),
     );
     if (!raw) return null;
-    const parsed = JSON.parse(raw) as ResearchReport;
-    return parsed && Array.isArray(parsed.sections) ? parsed : null;
+    const parsed: unknown = JSON.parse(raw);
+    return isReport(parsed) ? parsed : null;
   } catch {
     return null;
   }
+}
+
+/** 全部历史版本，最新在前；无存档返回空数组 */
+export function loadReportHistory(ticker: string): ResearchReport[] {
+  if (typeof window === "undefined") return [];
+  try {
+    const raw = window.localStorage.getItem(
+      REPORT_HISTORY_KEY_PREFIX + ticker.toUpperCase(),
+    );
+    if (raw) {
+      const parsed: unknown = JSON.parse(raw);
+      if (Array.isArray(parsed)) {
+        const reports = parsed.filter(isReport);
+        reports.sort((a, b) => b.generatedAt.localeCompare(a.generatedAt));
+        if (reports.length > 0) return reports;
+      }
+    }
+  } catch {
+    // 历史损坏时退回旧单份存档
+  }
+  const legacy = loadLegacyReport(ticker);
+  return legacy ? [legacy] : [];
+}
+
+/** 保存一份报告为最新版本，旧版本保留在历史里。返回保存后的版本数（失败返回 0） */
+export function saveReport(report: ResearchReport): number {
+  try {
+    const ticker = report.ticker.toUpperCase();
+    const history = loadReportHistory(ticker).filter(
+      (r) => r.generatedAt !== report.generatedAt,
+    );
+    const next = [report, ...history].slice(0, MAX_REPORT_VERSIONS);
+    window.localStorage.setItem(
+      REPORT_HISTORY_KEY_PREFIX + ticker,
+      JSON.stringify(next),
+    );
+    // 同步最新版到旧 key，兼容旧代码路径
+    window.localStorage.setItem(
+      REPORT_KEY_PREFIX + ticker,
+      JSON.stringify(report),
+    );
+    return next.length;
+  } catch {
+    // 存储失败时静默降级（报告仍在当前页面可见）
+    return 0;
+  }
+}
+
+/** 最新一版报告 */
+export function loadReport(ticker: string): ResearchReport | null {
+  return loadReportHistory(ticker)[0] ?? null;
 }
