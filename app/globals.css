@@ -1123,3 +1123,29 @@ a.ticker:hover {
 .screen-interested {
   background: var(--accent-soft) !important;
 }
+
+/* 登录页 */
+.login-page {
+  display: flex;
+  justify-content: center;
+  padding-top: 8vh;
+}
+.login-card {
+  width: min(380px, 100%);
+  padding: 28px;
+}
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 16px;
+}
+.login-form input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 15px;
+}

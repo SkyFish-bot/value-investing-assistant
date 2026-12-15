@@ -143,6 +143,12 @@ const zh = {
   filterInterestCovMin: "利息覆盖 >",
   filterFcfPositive: "FCF > 0",
   screenMethodology: "口径说明",
+  loginTitle: "登录",
+  loginDesc: "这是私人工具，输入访问密码继续。",
+  loginPassword: "访问密码",
+  loginSubmit: "登录",
+  loginChecking: "验证中…",
+  loginFailed: "密码不对，请重试。",
 };
 
 export type Dict = typeof zh;
@@ -271,6 +277,12 @@ const en: Dict = {
   filterInterestCovMin: "Int. coverage >",
   filterFcfPositive: "FCF > 0",
   screenMethodology: "Methodology",
+  loginTitle: "Sign in",
+  loginDesc: "Private tool — enter the access password to continue.",
+  loginPassword: "Access password",
+  loginSubmit: "Sign in",
+  loginChecking: "Checking…",
+  loginFailed: "Wrong password, please retry.",
 };
 
 const DICTS: Record<Lang, Dict> = { zh, en };

@@ -66,3 +66,15 @@ npm run start
 - 财务数字只来自结构化数据源（SEC EDGAR 等），LLM 只做解读，禁止编造数字
 - 每条结论带来源；区分事实、推断与未知；查不到就写「待深度研究」
 - 密钥永不进仓库：本地用 `.env.local`（已被 .gitignore 排除），线上用 GCP Secret Manager
+
+## 部署到 Vercel
+
+1. 用 GitHub 账号登录 [vercel.com](https://vercel.com)，Import 本仓库（框架自动识别 Next.js，无需改配置）。
+2. 在项目 Settings → Environment Variables 填两个变量（Production）：
+   - `GEMINI_API_KEY`：深度研究用，和本地 `.env.local` 同一个 key。
+   - `APP_PASSWORD`：全站访问密码，务必用长随机密码；不填则无登录保护，任何人打开网址都能消耗 Gemini 额度。
+3. Deploy，得到 `*.vercel.app` 网址；之后每次 push 到 main 自动重新部署。
+4. 建议在 Google AI Studio 给该 key 设月度花费上限，防意外刷爆。
+5. 选股筛选快照由 GitHub Actions 每周一自动刷新并提交（`.github/workflows/refresh-screen.yml`），也可手动触发。
+
+注意：订阅与报告存在浏览器 localStorage，部署后各设备数据不互通；跨设备同步需接数据库（后续里程碑）。
