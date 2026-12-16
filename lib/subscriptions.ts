@@ -122,3 +122,61 @@ export function saveReport(report: ResearchReport): number {
 export function loadReport(ticker: string): ResearchReport | null {
   return loadReportHistory(ticker)[0] ?? null;
 }
+
+/**
+ * 糙版多用户：每个浏览器生成一个匿名用户码，订阅列表同步到 Neon。
+ * 换设备时输入同一用户码即可恢复；不同用户码互不影响。
+ * 这不是账号系统——知道用户码的人就能读写该列表，仅作过渡。
+ */
+const USER_CODE_KEY = "via:user-code:v1";
+
+export function getUserCode(): string {
+  try {
+    const existing = window.localStorage.getItem(USER_CODE_KEY);
+    if (existing) return existing;
+    const chars = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
+    let code = "";
+    const buf = new Uint32Array(8);
+    window.crypto.getRandomValues(buf);
+    for (const n of buf) code += chars[n % chars.length];
+    window.localStorage.setItem(USER_CODE_KEY, code);
+    return code;
+  } catch {
+    return "";
+  }
+}
+
+export function setUserCode(code: string): void {
+  try {
+    window.localStorage.setItem(USER_CODE_KEY, code.toUpperCase());
+  } catch {
+    /* 忽略 */
+  }
+}
+
+export async function pullSubscriptions(
+  code: string,
+): Promise<string[] | null> {
+  try {
+    const res = await fetch(
+      `/api/subscriptions?code=${encodeURIComponent(code)}`,
+    );
+    const data = await res.json();
+    if (data?.status === "ok" && Array.isArray(data.tickers)) {
+      saveSubscriptions(data.tickers);
+      return data.tickers;
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+export function pushSubscriptions(code: string, tickers: string[]): void {
+  if (!code) return;
+  fetch("/api/subscriptions", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ code, tickers }),
+  }).catch(() => {});
+}

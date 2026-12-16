@@ -43,6 +43,11 @@ const zh = {
   entrySubscriptionsDesc: "你盯住的股票与论文档案",
   subscriptionsEmpty: "还没有订阅。去选股筛选或报告库，看到喜欢的生意就订阅它。",
   subscriptionsTitle: "我的订阅",
+  userCodeLabel: "你的用户码",
+  userCodeDesc: "订阅列表按用户码存在云端。换设备时在下方输入同一用户码即可恢复；把用户码发给别人，对方就能看到同一份列表。",
+  userCodePlaceholder: "输入用户码恢复订阅",
+  userCodeApply: "恢复",
+  userCodeApplied: "已切换到该用户码，订阅列表已同步。",
   subscriptionsSubtitle: "只盯你选的少数股票。点开看深度报告与论文档案。",
   footer:
     "价值投资助手 · 信息获取与整合工具，非投资建议。投资决策始终在人。",
@@ -234,6 +239,11 @@ const en: Dict = {
   entrySubscriptionsDesc: "Stocks you watch and their thesis files",
   subscriptionsEmpty: "No subscriptions yet. Find a business you like in the screen or report library and subscribe.",
   subscriptionsTitle: "My subscriptions",
+  userCodeLabel: "Your user code",
+  userCodeDesc: "Subscriptions are stored in the cloud under this code. Enter the same code on another device to restore them.",
+  userCodePlaceholder: "Enter a user code to restore",
+  userCodeApply: "Restore",
+  userCodeApplied: "Switched to that user code; subscriptions synced.",
   subscriptionsSubtitle: "Only the few stocks you pick. Open one for its deep report and thesis file.",
   footer:
     "Value Investing Assistant · An information tool, not investment advice. Decisions stay with the human.",

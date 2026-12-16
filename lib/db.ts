@@ -158,3 +158,42 @@ export async function listStoredReports(): Promise<
     generatedAt: new Date(r.generated_at as string).toISOString(),
   }));
 }
+
+/** 糙版多用户订阅：匿名用户码 -> 订阅列表（无账号系统） */
+export async function getUserSubscriptions(
+  code: string,
+): Promise<string[] | null> {
+  const sql = getSql();
+  if (!sql) return null;
+  await ensureSchema(sql);
+  await sql`
+    CREATE TABLE IF NOT EXISTS user_subscriptions (
+      user_code TEXT PRIMARY KEY,
+      tickers JSONB NOT NULL,
+      updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+    )`;
+  const rows = await sql`
+    SELECT tickers FROM user_subscriptions WHERE user_code = ${code}`;
+  return rows[0] ? (rows[0].tickers as string[]) : null;
+}
+
+export async function saveUserSubscriptions(
+  code: string,
+  tickers: string[],
+): Promise<boolean> {
+  const sql = getSql();
+  if (!sql) return false;
+  await ensureSchema(sql);
+  await sql`
+    CREATE TABLE IF NOT EXISTS user_subscriptions (
+      user_code TEXT PRIMARY KEY,
+      tickers JSONB NOT NULL,
+      updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+    )`;
+  await sql`
+    INSERT INTO user_subscriptions (user_code, tickers, updated_at)
+    VALUES (${code}, ${JSON.stringify(tickers)}::jsonb, now())
+    ON CONFLICT (user_code)
+    DO UPDATE SET tickers = EXCLUDED.tickers, updated_at = now()`;
+  return true;
+}

@@ -5,17 +5,34 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useI18n } from "@/lib/i18n";
-import { loadSubscriptions, saveSubscriptions } from "@/lib/subscriptions";
+import {
+  getUserCode,
+  loadSubscriptions,
+  pullSubscriptions,
+  pushSubscriptions,
+  saveSubscriptions,
+  setUserCode,
+} from "@/lib/subscriptions";
 
 export default function SubscriptionsPage() {
   const { t } = useI18n();
   const [subs, setSubs] = useState<string[]>([]);
+  const [code, setCode] = useState("");
+  const [codeDraft, setCodeDraft] = useState("");
+  const [notice, setNotice] = useState<string | null>(null);
   const [meta, setMeta] = useState<
     Record<string, { companyName: string; oneLiner: string }>
   >({});
 
   useEffect(() => {
+    const c = getUserCode();
+    setCode(c);
     setSubs(loadSubscriptions());
+    // 云端有存档则以云端为准；没有则把本机列表推上去建档
+    pullSubscriptions(c).then((remote) => {
+      if (remote) setSubs(remote);
+      else pushSubscriptions(c, loadSubscriptions());
+    });
     fetch("/api/reports")
       .then((r) => r.json())
       .then((data) => {
@@ -33,12 +50,53 @@ export default function SubscriptionsPage() {
     const next = subs.filter((s) => s !== ticker);
     setSubs(next);
     saveSubscriptions(next);
+    pushSubscriptions(code, next);
+  }
+
+  async function applyCode(e: React.FormEvent) {
+    e.preventDefault();
+    const c = codeDraft.trim().toUpperCase();
+    if (!/^[A-Z0-9]{6,16}$/.test(c)) return;
+    setUserCode(c);
+    setCode(c);
+    const remote = await pullSubscriptions(c);
+    setSubs(remote ?? []);
+    if (!remote) {
+      saveSubscriptions([]);
+      pushSubscriptions(c, []);
+    }
+    setNotice(t.userCodeApplied);
   }
 
   return (
     <main className="page">
       <h1 className="page-title">{t.subscriptionsTitle}</h1>
       <p className="page-subtitle">{t.subscriptionsSubtitle}</p>
+      <section className="card stock-info-card">
+        <div className="stock-head">
+          <strong>{t.userCodeLabel}</strong>
+          <span className="ticker">{code}</span>
+        </div>
+        <p className="health-reason">{t.userCodeDesc}</p>
+        <form className="add-row" onSubmit={applyCode}>
+          <input
+            className="input"
+            value={codeDraft}
+            onChange={(e) => setCodeDraft(e.target.value)}
+            placeholder={t.userCodePlaceholder}
+            autoCapitalize="characters"
+            autoCorrect="off"
+          />
+          <button type="submit" className="btn">
+            {t.userCodeApply}
+          </button>
+        </form>
+        {notice && (
+          <div className="queued" role="status">
+            {notice}
+          </div>
+        )}
+      </section>
       {subs.length === 0 && (
         <div className="queued" role="status">
           {t.subscriptionsEmpty}

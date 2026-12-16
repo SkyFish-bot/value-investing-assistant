@@ -12,7 +12,12 @@
 import Link from "next/link";
 import { Fragment, useEffect, useMemo, useState } from "react";
 import { useI18n } from "@/lib/i18n";
-import { loadSubscriptions, saveSubscriptions } from "@/lib/subscriptions";
+import {
+  getUserCode,
+  loadSubscriptions,
+  pushSubscriptions,
+  saveSubscriptions,
+} from "@/lib/subscriptions";
 import { triageTier } from "@/lib/triage";
 
 interface ScreenRow {
@@ -96,6 +101,7 @@ export default function ScreenPage() {
         ? prev.filter((x) => x !== ticker)
         : [...prev, ticker];
       saveSubscriptions(next);
+      pushSubscriptions(getUserCode(), next);
       return next;
     });
   }
