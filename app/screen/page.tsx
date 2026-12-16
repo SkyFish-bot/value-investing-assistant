@@ -10,10 +10,10 @@
  */
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import { useI18n } from "@/lib/i18n";
 import { loadSubscriptions } from "@/lib/subscriptions";
-import { triageScore } from "@/lib/triage";
+import { triageTier } from "@/lib/triage";
 
 interface ScreenRow {
   ticker: string;
@@ -83,6 +83,8 @@ export default function ScreenPage() {
   const [marks, setMarks] = useState<Record<string, Mark>>({});
   const [subscribed, setSubscribed] = useState<string[]>([]);
   const [sortKey, setSortKey] = useState<SortKey>("triage");
+  const [newEntrants, setNewEntrants] = useState<string[]>([]);
+  const [batchState, setBatchState] = useState<string | null>(null);
 
   useEffect(() => {
     fetch("/screen-snapshot.json")
@@ -133,11 +135,15 @@ export default function ScreenPage() {
       return true;
     });
     if (sortKey === "triage") {
-      rows.sort(
-        (a, b) =>
-          triageScore(b, lang).score - triageScore(a, lang).score ||
-          (a.evToFcf ?? Infinity) - (b.evToFcf ?? Infinity),
-      );
+      rows.sort((a, b) => {
+        const ta = triageTier(a, lang);
+        const tb = triageTier(b, lang);
+        return (
+          ta.tier.localeCompare(tb.tier) ||
+          tb.score - ta.score ||
+          (a.evToFcf ?? Infinity) - (b.evToFcf ?? Infinity)
+        );
+      });
     } else {
       const dir = sortKey === "evToFcf" ? 1 : -1;
       rows.sort((a, b) => {
@@ -148,6 +154,67 @@ export default function ScreenPage() {
     }
     return rows;
   }, [snapshot, filters, showFinancial, hidePassed, marks, sortKey, lang]);
+
+  // 新入选：用默认条件算本期命中，与数据库上一期名单对比
+  useEffect(() => {
+    if (!snapshot) return;
+    const f = DEFAULTS;
+    const tickers = snapshot.rows
+      .filter(
+        (r) =>
+          !r.excludedFinancial &&
+          r.fcfTtm > 0 &&
+          r.marketCap < f.marketCapMaxB * 1e9 &&
+          r.evToFcf !== null &&
+          r.evToFcf < f.evFcfMax &&
+          r.roic !== null &&
+          r.roic * 100 > f.roicMin &&
+          r.revenueGrowth !== null &&
+          r.revenueGrowth * 100 > f.revGrowthMin &&
+          r.operatingMargin * 100 > f.opMarginMin &&
+          r.debtToEquity !== null &&
+          r.debtToEquity < f.debtEquityMax &&
+          (r.interestCoverage === null ||
+            r.interestCoverage > f.interestCovMin),
+      )
+      .map((r) => r.ticker);
+    fetch("/api/screen-hits", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ asOf: snapshot.asOf, tickers }),
+    })
+      .then((r) => r.json())
+      .then((data) => {
+        if (data?.status === "ok") setNewEntrants(data.newEntrants ?? []);
+      })
+      .catch(() => {});
+  }, [snapshot]);
+
+  async function batchGenerateNew() {
+    const cost = (newEntrants.length * 0.36).toFixed(2);
+    if (!window.confirm(t.batchConfirm(newEntrants.length, cost))) return;
+    let done = 0;
+    setBatchState(t.batchRunning(0, newEntrants.length));
+    const queue = [...newEntrants];
+    async function worker() {
+      while (queue.length > 0) {
+        const ticker = queue.shift()!;
+        try {
+          await fetch("/api/research", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ ticker }),
+          });
+        } catch {
+          /* 单只失败不阻断批量 */
+        }
+        done += 1;
+        setBatchState(t.batchRunning(done, newEntrants.length));
+      }
+    }
+    await Promise.all([worker(), worker()]);
+    setBatchState(t.batchDone);
+  }
 
   function numField(
     label: string,
@@ -197,6 +264,41 @@ export default function ScreenPage() {
           {t.screenAsOf(snapshot.asOf, snapshot.rowCount)} ·{" "}
           <strong>{t.screenHits(hits.length)}</strong>
         </p>
+      )}
+
+      <p className="health-reason">
+        <strong>{t.tierLegend}</strong>
+      </p>
+      <div className="tier-legend">
+        <div className="tier-legend-item tier-a">
+          <strong>A</strong>
+          {t.tierA}
+        </div>
+        <div className="tier-legend-item tier-b">
+          <strong>B</strong>
+          {t.tierB}
+        </div>
+        <div className="tier-legend-item tier-c">
+          <strong>C</strong>
+          {t.tierC}
+        </div>
+        <div className="tier-legend-item tier-d">
+          <strong>D</strong>
+          {t.tierD}
+        </div>
+      </div>
+      {newEntrants.length > 0 && (
+        <div className="queued" role="status">
+          <strong>{t.newEntrantsTitle(newEntrants.length)}</strong>
+          {newEntrants.join("、")}{" "}
+          <button type="button" className="btn" onClick={batchGenerateNew}>
+            {t.batchGenerate(
+              newEntrants.length,
+              (newEntrants.length * 0.36).toFixed(2),
+            )}
+          </button>
+          {batchState && <span> {batchState}</span>}
+        </div>
       )}
 
       <div className="card screen-filters">
@@ -273,7 +375,34 @@ export default function ScreenPage() {
                 </tr>
               </thead>
               <tbody>
-                {hits.map((r) => (
+                {hits.map((r, idx) => {
+                  const tri = triageTier(r, lang);
+                  const prevTier =
+                    idx > 0 ? triageTier(hits[idx - 1], lang).tier : null;
+                  const showGroup =
+                    sortKey === "triage" && tri.tier !== prevTier;
+                  const tierLabel =
+                    tri.tier === "A"
+                      ? t.tierA
+                      : tri.tier === "B"
+                        ? t.tierB
+                        : tri.tier === "C"
+                          ? t.tierC
+                          : t.tierD;
+                  return (
+                    <Fragment key={r.ticker}>
+                      {showGroup && (
+                        <tr key={`group-${tri.tier}`} className="tier-group-row">
+                          <td colSpan={15}>
+                            <span
+                              className={`tier-pill tier-pill-${tri.tier.toLowerCase()}`}
+                            >
+                              {tri.tier}
+                            </span>{" "}
+                            {tierLabel}
+                          </td>
+                        </tr>
+                      )}
                   <tr
                     key={r.ticker}
                     className={
@@ -282,19 +411,30 @@ export default function ScreenPage() {
                         : undefined
                     }
                   >
-                    <td title={triageScore(r, lang).flags.join("；") || undefined}>
-                      <strong>{triageScore(r, lang).grade}</strong>{" "}
-                      {triageScore(r, lang).score}
-                      {triageScore(r, lang).flags.length > 0 && (
+                    <td title={tri.flags.join("；") || undefined}>
+                      <span
+                        className={`tier-pill tier-pill-${tri.tier.toLowerCase()}`}
+                      >
+                        {tri.tier}
+                      </span>{" "}
+                      {tri.score}
+                      {tri.flags.length > 0 && (
                         <div className="screen-industry">
-                          {triageScore(r, lang).flags[0]}
-                          {triageScore(r, lang).flags.length > 1
-                            ? ` +${triageScore(r, lang).flags.length - 1}`
+                          {tri.flags[0]}
+                          {tri.flags.length > 1
+                            ? ` +${tri.flags.length - 1}`
                             : ""}
                         </div>
                       )}
                     </td>
-                    <td>{r.ticker}</td>
+                    <td>
+                      {r.ticker}
+                      {newEntrants.includes(r.ticker) && (
+                        <span className="new-entrant-badge">
+                          {t.newEntrant}
+                        </span>
+                      )}
+                    </td>
                     <td>
                       <div>{r.name}</div>
                       <div className="screen-industry">{r.industry}</div>
@@ -343,7 +483,9 @@ export default function ScreenPage() {
                       </div>
                     </td>
                   </tr>
-                ))}
+                    </Fragment>
+                  );
+                })}
               </tbody>
             </table>
           </div>

@@ -1149,3 +1149,50 @@ a.ticker:hover {
   color: var(--text);
   font-size: 15px;
 }
+
+/* 分诊分级 */
+.tier-legend {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin: 14px 0;
+}
+.tier-legend-item {
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--border-strong);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+.tier-legend-item strong { display: block; margin-bottom: 2px; }
+.tier-a { border-left-color: #2fbf71; }
+.tier-b { border-left-color: #e6c229; }
+.tier-c { border-left-color: #e67e22; }
+.tier-d { border-left-color: #e5484d; }
+.tier-pill {
+  display: inline-block;
+  min-width: 22px;
+  text-align: center;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-weight: 700;
+  color: #10131a;
+}
+.tier-pill-a { background: #2fbf71; }
+.tier-pill-b { background: #e6c229; }
+.tier-pill-c { background: #e67e22; }
+.tier-pill-d { background: #e5484d; color: #fff; }
+.tier-group-row td {
+  font-weight: 700;
+  padding: 14px 10px 6px;
+  border-bottom: 2px solid var(--border-strong);
+}
+.new-entrant-badge {
+  margin-left: 6px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent, #fff);
+  font-size: 11px;
+  font-weight: 700;
+}

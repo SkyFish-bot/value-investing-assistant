@@ -89,3 +89,49 @@ export async function getReportVersionsFromDb(
     LIMIT 50`;
   return rows.map((r) => new Date(r.generated_at as string).toISOString());
 }
+
+/**
+ * 记录某期筛选命中名单，返回与上一期相比的新入选代码。
+ * 同一期重复调用返回同一结果（diff 存表）。
+ */
+export async function recordScreenHits(
+  asOf: string,
+  tickers: string[],
+): Promise<{ newEntrants: string[]; previousAsOf: string | null } | null> {
+  const sql = getSql();
+  if (!sql) return null;
+  await ensureSchema(sql);
+  await sql`
+    CREATE TABLE IF NOT EXISTS screen_snapshots (
+      as_of TEXT PRIMARY KEY,
+      tickers JSONB NOT NULL,
+      new_entrants JSONB NOT NULL,
+      created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+    )`;
+  const existing = await sql`
+    SELECT new_entrants FROM screen_snapshots WHERE as_of = ${asOf}`;
+  if (existing[0]) {
+    return {
+      newEntrants: existing[0].new_entrants as string[],
+      previousAsOf: null,
+    };
+  }
+  const prev = await sql`
+    SELECT as_of, tickers FROM screen_snapshots
+    WHERE as_of < ${asOf}
+    ORDER BY as_of DESC LIMIT 1`;
+  const prevTickers = new Set<string>(
+    prev[0] ? (prev[0].tickers as string[]) : [],
+  );
+  const newEntrants = prev[0]
+    ? tickers.filter((t) => !prevTickers.has(t))
+    : [];
+  await sql`
+    INSERT INTO screen_snapshots (as_of, tickers, new_entrants)
+    VALUES (${asOf}, ${JSON.stringify(tickers)}::jsonb, ${JSON.stringify(newEntrants)}::jsonb)
+    ON CONFLICT (as_of) DO NOTHING`;
+  return {
+    newEntrants,
+    previousAsOf: prev[0] ? (prev[0].as_of as string) : null,
+  };
+}

@@ -80,3 +80,13 @@ export function triageScore(r: TriageInput, lang: "zh" | "en"): TriageResult {
   const grade = score >= 85 ? "A" : score >= 70 ? "B" : score >= 50 ? "C" : "D";
   return { score, grade, flags };
 }
+
+/** 阅读分级：A 先读 / B 便宜核可持续 / C 失真或周期 / D 微型股流动性先行 */
+export function triageTier(
+  r: TriageInput,
+  lang: "zh" | "en",
+): { tier: "A" | "B" | "C" | "D"; score: number; flags: string[] } {
+  const { score, grade, flags } = triageScore(r, lang);
+  const tier = r.marketCap < 50e6 ? "D" : grade;
+  return { tier, score, flags };
+}
