@@ -48,6 +48,19 @@ export async function POST(req: Request) {
     }
   }
 
+  // 在线生成已关闭：只有管理员批量预生成（x-admin-key 与 ADMIN_KEY 一致）可生成新报告
+  const adminKey = process.env.ADMIN_KEY;
+  const isAdmin = Boolean(adminKey) && req.headers.get("x-admin-key") === adminKey;
+  if (!isAdmin) {
+    return NextResponse.json<ResearchApiResponse>(
+      {
+        status: "error",
+        message: "该股票暂无存档报告。如需研究，请联系管理员申请。",
+      },
+      { status: 403 },
+    );
+  }
+
   if (!isGeminiConfigured()) {
     return NextResponse.json<ResearchApiResponse>({
       status: "not_configured",

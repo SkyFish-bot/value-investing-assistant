@@ -81,19 +81,11 @@ export default function StockDetailPage({
     }
   }
 
-  const updateButton = (
-    <button
-      type="button"
-      className="btn btn-primary"
-      onClick={handleUpdate}
-      disabled={updating}
-    >
-      {updating
-        ? t.updatingReport
-        : report
-          ? t.updateReport
-          : t.generateReport}
-    </button>
+  // 在线生成已关闭：无存档时提示联系管理员
+  const updateButton = report ? null : (
+    <span className="badge badge-neutral">
+      {t.noReportYet(ticker.toUpperCase())}
+    </span>
   );
 
   const updateStatus = (

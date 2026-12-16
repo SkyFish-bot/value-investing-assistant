@@ -135,3 +135,26 @@ export async function recordScreenHits(
     previousAsOf: prev[0] ? (prev[0].as_of as string) : null,
   };
 }
+
+/** 已存档报告列表（每只最新一份的元信息） */
+export async function listStoredReports(): Promise<
+  { ticker: string; companyName: string; oneLiner: string; generatedAt: string }[]
+> {
+  const sql = getSql();
+  if (!sql) return [];
+  await ensureSchema(sql);
+  const rows = await sql`
+    SELECT DISTINCT ON (ticker)
+      ticker,
+      report->>'companyName' AS company_name,
+      report->>'oneLiner' AS one_liner,
+      generated_at
+    FROM reports
+    ORDER BY ticker, generated_at DESC`;
+  return rows.map((r) => ({
+    ticker: r.ticker as string,
+    companyName: (r.company_name as string) ?? "",
+    oneLiner: (r.one_liner as string) ?? "",
+    generatedAt: new Date(r.generated_at as string).toISOString(),
+  }));
+}

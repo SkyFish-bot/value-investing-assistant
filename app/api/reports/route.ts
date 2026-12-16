@@ -3,6 +3,7 @@ import {
   getLatestReportFromDb,
   getReportVersionsFromDb,
   isDbConfigured,
+  listStoredReports,
 } from "@/lib/db";
 
 export const runtime = "nodejs";
@@ -17,6 +18,22 @@ export async function GET(req: Request) {
     .get("ticker")
     ?.trim()
     .toUpperCase();
+  // 无 ticker：返回已存档报告列表（报告库）
+  if (!ticker) {
+    if (!isDbConfigured()) {
+      return NextResponse.json({ status: "ok", dbConfigured: false, reports: [] });
+    }
+    try {
+      const reports = await listStoredReports();
+      return NextResponse.json({ status: "ok", dbConfigured: true, reports });
+    } catch (err) {
+      const detail = err instanceof Error ? err.message : String(err);
+      return NextResponse.json(
+        { status: "error", message: `读取报告库失败：${detail}` },
+        { status: 502 },
+      );
+    }
+  }
   if (!ticker || !/^[A-Z][A-Z0-9.\-]{0,9}$/.test(ticker)) {
     return NextResponse.json(
       { status: "error", message: "股票代码格式不对。" },

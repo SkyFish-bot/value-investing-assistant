@@ -1196,3 +1196,66 @@ a.ticker:hover {
   font-size: 11px;
   font-weight: 700;
 }
+
+/* 报告库 */
+.report-library {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 12px;
+}
+.report-library-item {
+  display: block;
+  padding: 16px 18px;
+  text-decoration: none;
+  color: inherit;
+}
+.report-library-item .one-liner { margin: 6px 0 0; }
+
+/* ---------- 手机阅读优化 ---------- */
+@media (max-width: 640px) {
+  .shell { padding: 0 12px; }
+  .card { border-radius: 14px; }
+  .detail-head { padding: 18px 16px 16px; }
+  .detail-head .ticker { font-size: 22px; }
+  .stock-head { flex-wrap: wrap; row-gap: 6px; }
+  .one-liner { font-size: 15px; line-height: 1.65; }
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .metric { padding: 10px 12px; }
+  .metric-label { font-size: 10.5px; }
+  .metric-value { font-size: 14px; word-break: break-word; }
+  .thesis-grid { gap: 12px; }
+  .thesis-section { padding: 16px 16px 14px; }
+  .thesis-section h2 { font-size: 14px; }
+  .thesis-section p {
+    font-size: 15.5px;
+    line-height: 1.75;
+  }
+  .claim-list li {
+    font-size: 15px;
+    line-height: 1.75;
+    margin: 10px 0;
+  }
+  /* 表格：给足列宽横向滑动，不再把文字挤成竖条 */
+  .table-wrap { margin-left: -4px; margin-right: -4px; }
+  .report-table { min-width: 560px; font-size: 13.5px; }
+  .report-table th,
+  .report-table td { padding: 8px 10px; min-width: 104px; }
+  .report-table td:first-child {
+    position: sticky;
+    left: 0;
+    background: var(--surface);
+    min-width: 92px;
+    box-shadow: 1px 0 0 var(--border);
+  }
+  .screen-table { min-width: 980px; }
+  .add-row { flex-wrap: nowrap; }
+  .add-row .input { min-width: 0; flex: 1; font-size: 16px; }
+  .sources-card { padding: 16px; }
+  .page-title { font-size: 24px; }
+  .explore-card { padding: 16px; }
+}

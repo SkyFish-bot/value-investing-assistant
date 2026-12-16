@@ -22,7 +22,7 @@ const zh = {
   brand: "价值投资助手",
   brandSub: "活的投资论文",
   navSubscriptions: "我的订阅",
-  navExplore: "深度研究",
+  navExplore: "报告库",
   navScreen: "选股筛选",
   footer:
     "价值投资助手 · 信息获取与整合工具，非投资建议。投资决策始终在人。",
@@ -56,11 +56,15 @@ const zh = {
     `已订阅 ${t}。它还没有论文档案，去「探索新股」跑一次深度研究即可生成。`,
 
   // 探索页
-  exploreTitle: "探索新股",
+  exploreTitle: "报告库",
   exploreSubtitle:
-    "输入一只你感兴趣的股票，系统先从 SEC EDGAR 取结构化财务数据，再用 Gemini 联网深度研究，给出简洁深度报告（结论先行、表格优先，5 分钟读完）——含竞争矩阵与估值对比，关键结论带来源，不给买卖建议。满意可一键订阅，报告直接转为论文档案。",
-  explorePlaceholder: "输入股票代码，如 PACS",
-  research: "深度研究",
+    "已预生成的深度报告，点开即读（结论先行、表格优先，5 分钟读完，含竞争矩阵与估值对比，不给买卖建议）。没有的股票可联系管理员申请研究。",
+  explorePlaceholder: "输入股票代码，如 PLX",
+  research: "查看报告",
+  reportLibrary: "已存档报告",
+  noReportYet: (t: string) => `${t} 暂无存档报告。如需研究，请联系管理员申请。`,
+  libraryLoading: "正在加载报告库…",
+  libraryEmpty: "报告库暂无报告。",
   researching: "研究中…",
   researchingTitle: (t: string) => `正在深度研究 ${t}`,
   researchingDesc:
@@ -143,7 +147,7 @@ const zh = {
   colFcfMargin: "FCF 率",
   colPe: "PE",
   colActions: "操作",
-  actResearch: "深度研究",
+  actResearch: "查看报告",
   actInterested: "感兴趣",
   actPass: "不感兴趣",
   actSubscribed: "已订阅",
@@ -189,7 +193,7 @@ const en: Dict = {
   brand: "Value Investing Assistant",
   brandSub: "Living investment theses",
   navSubscriptions: "My Watchlist",
-  navExplore: "Deep research",
+  navExplore: "Reports",
   navScreen: "Screen",
   footer:
     "Value Investing Assistant · An information tool, not investment advice. Decisions stay with the human.",
@@ -221,11 +225,15 @@ const en: Dict = {
   noticeSubscribedNoThesis: (t: string) =>
     `Subscribed to ${t}. It has no thesis file yet — run deep research in Explore to generate one.`,
 
-  exploreTitle: "Explore a stock",
+  exploreTitle: "Report library",
   exploreSubtitle:
-    "Enter a ticker: we pull structured financials from SEC EDGAR first, then Gemini researches the web and writes a concise deep-dive report (conclusion first, tables over paragraphs, 5-minute read) — competitive matrix and valuation included, key claims sourced, no buy/sell advice. Subscribe in one click and the report becomes its thesis file.",
-  explorePlaceholder: "Enter a ticker, e.g. PACS",
-  research: "Deep research",
+    "Pre-generated deep reports, open and read instantly. For stocks without a report, contact the admin to request research.",
+  explorePlaceholder: "Enter a ticker, e.g. PLX",
+  research: "View report",
+  reportLibrary: "Stored reports",
+  noReportYet: (t: string) => `No stored report for ${t} yet. Contact the admin to request research.`,
+  libraryLoading: "Loading report library…",
+  libraryEmpty: "No reports stored yet.",
   researching: "Researching…",
   researchingTitle: (t: string) => `Researching ${t}`,
   researchingDesc:
