@@ -31,7 +31,7 @@ export default function SubscriptionsPage() {
     // 云端有存档则以云端为准；没有则把本机列表推上去建档
     pullSubscriptions(c).then((remote) => {
       if (remote) setSubs(remote);
-      else pushSubscriptions(c, loadSubscriptions());
+      else if (remote === null) pushSubscriptions(c, loadSubscriptions());
     });
     fetch("/api/reports")
       .then((r) => r.json())
@@ -60,6 +60,10 @@ export default function SubscriptionsPage() {
     setUserCode(c);
     setCode(c);
     const remote = await pullSubscriptions(c);
+    if (remote === undefined) {
+      setNotice(t.requestFailed);
+      return;
+    }
     setSubs(remote ?? []);
     if (!remote) {
       saveSubscriptions([]);

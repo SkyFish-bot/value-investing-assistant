@@ -145,18 +145,35 @@ export default function StockDetailPage({
             {t.versionCount(versionCount)}
           </p>
           {updateStatus}
-          {report.financials.length > 0 && (
-            <div className="metrics">
-              {report.financials.map((f) => (
-                <div className="metric" key={f.label}>
-                  <div className="metric-label">
-                    {f.label}（{f.basis}）
+          {(() => {
+            // 已存档报告里可能有停用 XBRL 标签的多年旧值（如 PAYS 现金
+            // 截至 2021 年）：比最新科目旧 2 年以上的直接不展示
+            const dates = report.financials
+              .map((f) => f.basis.match(/\d{4}-\d{2}-\d{2}/)?.[0])
+              .filter((d): d is string => Boolean(d))
+              .sort();
+            const newest = dates.at(-1);
+            const fresh = report.financials.filter((f) => {
+              const d = f.basis.match(/\d{4}-\d{2}-\d{2}/)?.[0];
+              return (
+                !d ||
+                !newest ||
+                Date.parse(newest) - Date.parse(d) <= 730 * 86400000
+              );
+            });
+            return fresh.length > 0 ? (
+              <div className="metrics">
+                {fresh.map((f) => (
+                  <div className="metric" key={f.label}>
+                    <div className="metric-label">
+                      {f.label}（{f.basis}）
+                    </div>
+                    <div className="metric-value">{f.value}</div>
                   </div>
-                  <div className="metric-value">{f.value}</div>
-                </div>
-              ))}
-            </div>
-          )}
+                ))}
+              </div>
+            ) : null;
+          })()}
         </section>
         <StockInfo ticker={report.ticker} />
         <ReportSections report={report} />

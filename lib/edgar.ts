@@ -135,24 +135,58 @@ function formatUsd(val: number): string {
   return `${sign}$${abs.toLocaleString("en-US")}`;
 }
 
-const CONCEPTS: { label: string; concepts: string[] }[] = [
+const CONCEPTS: {
+  label: string;
+  concepts: { name: string; label?: string }[];
+}[] = [
   {
     label: "营收",
-    concepts: ["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues"],
+    concepts: [
+      { name: "RevenueFromContractWithCustomerExcludingAssessedTax" },
+      { name: "Revenues" },
+      { name: "SalesRevenueNet" },
+    ],
   },
-  { label: "净利润", concepts: ["NetIncomeLoss"] },
+  {
+    label: "净利润",
+    concepts: [{ name: "NetIncomeLoss" }, { name: "ProfitLoss" }],
+  },
   {
     label: "经营现金流",
-    concepts: ["NetCashProvidedByUsedInOperatingActivities"],
+    concepts: [
+      { name: "NetCashProvidedByUsedInOperatingActivities" },
+      {
+        name: "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+      },
+    ],
   },
-  { label: "总资产", concepts: ["Assets"] },
-  { label: "总负债", concepts: ["Liabilities"] },
-  { label: "长期债务", concepts: ["LongTermDebtNoncurrent"] },
+  { label: "总资产", concepts: [{ name: "Assets" }] },
+  { label: "总负债", concepts: [{ name: "Liabilities" }] },
+  {
+    label: "长期债务",
+    concepts: [{ name: "LongTermDebtNoncurrent" }, { name: "LongTermDebt" }],
+  },
   {
     label: "现金及等价物",
-    concepts: ["CashAndCashEquivalentsAtCarryingValue"],
+    concepts: [
+      { name: "CashAndCashEquivalentsAtCarryingValue" },
+      {
+        name: "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+        label: "现金及等价物（含受限）",
+      },
+      { name: "Cash" },
+    ],
   },
-  { label: "股东权益", concepts: ["StockholdersEquity"] },
+  {
+    label: "股东权益",
+    concepts: [
+      { name: "StockholdersEquity" },
+      {
+        name: "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+        label: "股东权益（含少数股东）",
+      },
+    ],
+  },
 ];
 
 export interface EdgarResult {
@@ -187,32 +221,55 @@ export async function fetchEdgarFinancials(
     };
   }
 
-  const financials: FinancialFact[] = [];
+  const picked: { fact: FinancialFact; end: string }[] = [];
   const trend: FinancialTrend[] = [];
   const TREND_LABELS = new Set(["营收", "净利润", "经营现金流"]);
   for (const { label, concepts } of CONCEPTS) {
+    // 公司会换 XBRL 标签（如 PAYS 现金科目 2021 年后停用旧标签）：
+    // 所有候选标签都取，选最近一期 end 最新的那个，避免拿到多年前的旧值
+    let best: { units: XbrlUnit[]; latest: XbrlUnit; label: string } | null =
+      null;
     for (const concept of concepts) {
-      const units = await fetchConcept(entry.cik_str, concept);
+      const units = await fetchConcept(entry.cik_str, concept.name);
       if (!units) continue;
       const latest = latestAnnual(units);
       if (!latest) continue;
-      financials.push({
-        label,
-        value: formatUsd(latest.val),
-        basis: `${latest.form}，截至 ${latest.end}`,
-      });
-      if (TREND_LABELS.has(label)) {
-        const points = annualSeries(units).map((u) => ({
-          period: `FY${u.end.slice(0, 4)}`,
-          value: formatUsd(u.val),
-        }));
-        const q = latestQuarter(units);
-        if (q) points.push({ period: `最近一季（截至 ${q.end}）`, value: formatUsd(q.val) });
-        if (points.length) trend.push({ label, points });
+      if (!best || latest.end > best.latest.end) {
+        best = { units, latest, label: concept.label ?? label };
       }
-      break;
+    }
+    if (!best) continue;
+    picked.push({
+      fact: {
+        label: best.label,
+        value: formatUsd(best.latest.val),
+        basis: `${best.latest.form}，截至 ${best.latest.end}`,
+      },
+      end: best.latest.end,
+    });
+    if (TREND_LABELS.has(label)) {
+      const points = annualSeries(best.units).map((u) => ({
+        period: `FY${u.end.slice(0, 4)}`,
+        value: formatUsd(u.val),
+      }));
+      const q = latestQuarter(best.units);
+      if (q)
+        points.push({
+          period: `最近一季（截至 ${q.end}）`,
+          value: formatUsd(q.val),
+        });
+      if (points.length) trend.push({ label, points });
     }
   }
+  // 兜底：某科目比最新科目旧 2 年以上，说明标签已停用，宁缺勿旧
+  const newestEnd = picked.map((p) => p.end).sort().at(-1);
+  const financials = picked
+    .filter(
+      (p) =>
+        !newestEnd ||
+        Date.parse(newestEnd) - Date.parse(p.end) <= 730 * 86400000,
+    )
+    .map((p) => p.fact);
 
   return {
     companyName: entry.title,

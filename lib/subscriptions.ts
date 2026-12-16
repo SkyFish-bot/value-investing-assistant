@@ -156,7 +156,8 @@ export function setUserCode(code: string): void {
 
 export async function pullSubscriptions(
   code: string,
-): Promise<string[] | null> {
+): Promise<string[] | null | undefined> {
+  // 返回数组=云端列表；null=云端尚无存档；undefined=拉取失败（不能据此覆盖云端）
   try {
     const res = await fetch(
       `/api/subscriptions?code=${encodeURIComponent(code)}`,
@@ -166,9 +167,10 @@ export async function pullSubscriptions(
       saveSubscriptions(data.tickers);
       return data.tickers;
     }
-    return null;
+    if (data?.status === "ok" && data.tickers === null) return null;
+    return undefined;
   } catch {
-    return null;
+    return undefined;
   }
 }
 

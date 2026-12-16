@@ -10,11 +10,12 @@
  */
 
 import Link from "next/link";
-import { Fragment, useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { useI18n } from "@/lib/i18n";
 import {
   getUserCode,
   loadSubscriptions,
+  pullSubscriptions,
   pushSubscriptions,
   saveSubscriptions,
 } from "@/lib/subscriptions";
@@ -87,21 +88,55 @@ export default function ScreenPage() {
   const [newEntrants, setNewEntrants] = useState<string[]>([]);
   const [batchState, setBatchState] = useState<string | null>(null);
 
+  // 云端同步完成前发生的订阅切换先记下，同步回来后叠加到云端列表上，
+  // 避免本机旧列表直接推送、覆盖其他设备上的订阅
+  const pendingToggles = useRef<{ ticker: string; subscribed: boolean }[]>(
+    [],
+  );
+  const syncedRef = useRef(false);
+
   useEffect(() => {
     fetch("/screen-snapshot.json")
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error("bad"))))
       .then((data: Snapshot) => setSnapshot(data))
       .catch(() => setFailed(true));
     setSubscribed(loadSubscriptions());
+    const code = getUserCode();
+    pullSubscriptions(code).then((remote) => {
+      if (remote === undefined) return; // 拉取失败：不推送，避免覆盖云端
+      syncedRef.current = true;
+      if (remote) {
+        let next = remote;
+        for (const p of pendingToggles.current) {
+          next = p.subscribed
+            ? next.includes(p.ticker)
+              ? next
+              : [...next, p.ticker]
+            : next.filter((x) => x !== p.ticker);
+        }
+        pendingToggles.current = [];
+        setSubscribed(next);
+        saveSubscriptions(next);
+        pushSubscriptions(code, next);
+      } else {
+        // 云端还没有这个用户码的存档，把本机列表推上去建档
+        pushSubscriptions(code, loadSubscriptions());
+      }
+    });
   }, []);
 
   function toggleSubscribe(ticker: string) {
     setSubscribed((prev) => {
-      const next = prev.includes(ticker)
-        ? prev.filter((x) => x !== ticker)
-        : [...prev, ticker];
+      const nowSubscribed = !prev.includes(ticker);
+      const next = nowSubscribed
+        ? [...prev, ticker]
+        : prev.filter((x) => x !== ticker);
       saveSubscriptions(next);
-      pushSubscriptions(getUserCode(), next);
+      if (syncedRef.current) {
+        pushSubscriptions(getUserCode(), next);
+      } else {
+        pendingToggles.current.push({ ticker, subscribed: nowSubscribed });
+      }
       return next;
     });
   }
