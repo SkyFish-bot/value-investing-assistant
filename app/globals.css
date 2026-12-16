@@ -1259,3 +1259,20 @@ a.ticker:hover {
   .page-title { font-size: 24px; }
   .explore-card { padding: 16px; }
 }
+
+/* 报告页各卡片统一宽度对齐（与 shell 同宽） */
+.thesis-grid { max-width: none; }
+.stock-info-card {
+  padding: 22px 24px 18px;
+  margin: 14px 0;
+}
+.stock-info-card h2 {
+  font-size: 17px;
+  margin: 0;
+}
+.stock-info-card .metrics { margin-top: 14px; }
+.stock-info-card .source-note { margin: 12px 0 0; }
+.metric-label { line-height: 1.5; }
+@media (max-width: 640px) {
+  .stock-info-card { padding: 16px; }
+}

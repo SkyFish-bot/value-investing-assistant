@@ -89,7 +89,7 @@ export default function StockInfo({ ticker }: { ticker: string }) {
   ];
 
   return (
-    <section className="card" style={{ marginTop: 16 }}>
+    <section className="card stock-info-card">
       <h2>{t.stockInfo}</h2>
       <div className="metrics">
         {items.map(([label, value]) => (
