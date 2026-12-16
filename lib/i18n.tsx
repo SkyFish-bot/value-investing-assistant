@@ -109,7 +109,7 @@ const zh = {
   // 筛选页
   screenTitle: "选股筛选",
   screenSubtitle:
-    "全市场基本面筛选（SEC EDGAR 官方财报，TTM 口径）。默认是你的一组质量价值条件，可调阈值；筛出候选后点「深度研究」逐只看，满意再订阅跟踪。",
+    "只找小众、优质、小市值、远离大盘与新闻热点的股票。全市场基本面筛选（SEC EDGAR，TTM），默认按数据干净程度分诊排序：先读指标可信的，失真信号会被扣分标注。",
   screenAsOf: (d: string, n: number) => `数据快照 ${d} · 共 ${n} 只股票有完整指标`,
   screenLoading: "正在加载筛选快照…",
   screenLoadFailed: "快照加载失败，请稍后重试。",
@@ -118,6 +118,7 @@ const zh = {
   screenHidePassed: "隐藏已标记不感兴趣",
   screenReset: "恢复默认条件",
   colTicker: "代码",
+  colTriage: "分诊",
   colCompany: "公司",
   colPrice: "股价",
   colMarketCap: "市值",
@@ -135,6 +136,7 @@ const zh = {
   actInterested: "感兴趣",
   actPass: "不感兴趣",
   actSubscribed: "已订阅",
+  filterMarketCapMax: "市值 < $B（0=不限）",
   filterEvFcfMax: "EV/FCF <",
   filterRoicMin: "ROIC > %",
   filterRevGrowthMin: "营收增速 > %",
@@ -262,7 +264,7 @@ const en: Dict = {
 
   screenTitle: "Stock screen",
   screenSubtitle:
-    "Market-wide fundamental screen (SEC EDGAR filings, TTM). Defaults to your quality-value filters — adjust thresholds, then deep-research candidates one by one and subscribe to the keepers.",
+    "Only niche, quality, small-cap stocks away from the mega-caps and headlines. Full-market fundamental screen (SEC EDGAR, TTM), sorted by data cleanliness: read the trustworthy metrics first, distortion signals are flagged.",
   screenAsOf: (d: string, n: number) => `Snapshot ${d} · ${n} stocks with complete metrics`,
   screenLoading: "Loading screen snapshot…",
   screenLoadFailed: "Failed to load snapshot. Please retry.",
@@ -271,6 +273,7 @@ const en: Dict = {
   screenHidePassed: "Hide marked not interested",
   screenReset: "Reset to defaults",
   colTicker: "Ticker",
+  colTriage: "Triage",
   colCompany: "Company",
   colPrice: "Price",
   colMarketCap: "Mkt cap",
@@ -288,6 +291,7 @@ const en: Dict = {
   actInterested: "Interested",
   actPass: "Pass",
   actSubscribed: "Subscribed",
+  filterMarketCapMax: "Market cap < $B (0=any)",
   filterEvFcfMax: "EV/FCF <",
   filterRoicMin: "ROIC > %",
   filterRevGrowthMin: "Rev growth > %",

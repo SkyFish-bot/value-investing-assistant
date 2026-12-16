@@ -13,6 +13,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useI18n } from "@/lib/i18n";
 import { loadSubscriptions } from "@/lib/subscriptions";
+import { triageScore } from "@/lib/triage";
 
 interface ScreenRow {
   ticker: string;
@@ -47,6 +48,7 @@ type Mark = "interested" | "passed";
 const MARKS_KEY = "via:screen-marks:v1";
 
 const DEFAULTS = {
+  marketCapMaxB: 10,
   evFcfMax: 20,
   roicMin: 20,
   revGrowthMin: 10,
@@ -56,7 +58,7 @@ const DEFAULTS = {
   fcfPositive: true,
 };
 
-type SortKey = "evToFcf" | "roic" | "revenueGrowth" | "marketCap" | "operatingMargin";
+type SortKey = "triage" | "evToFcf" | "roic" | "revenueGrowth" | "marketCap" | "operatingMargin";
 
 function pct(v: number | null): string {
   return v === null ? "—" : `${(v * 100).toFixed(1)}%`;
@@ -72,7 +74,7 @@ function money(v: number): string {
 }
 
 export default function ScreenPage() {
-  const { t } = useI18n();
+  const { lang, t } = useI18n();
   const [snapshot, setSnapshot] = useState<Snapshot | null>(null);
   const [failed, setFailed] = useState(false);
   const [filters, setFilters] = useState(DEFAULTS);
@@ -80,7 +82,7 @@ export default function ScreenPage() {
   const [hidePassed, setHidePassed] = useState(true);
   const [marks, setMarks] = useState<Record<string, Mark>>({});
   const [subscribed, setSubscribed] = useState<string[]>([]);
-  const [sortKey, setSortKey] = useState<SortKey>("evToFcf");
+  const [sortKey, setSortKey] = useState<SortKey>("triage");
 
   useEffect(() => {
     fetch("/screen-snapshot.json")
@@ -117,6 +119,8 @@ export default function ScreenPage() {
       if (!showFinancial && r.excludedFinancial) return false;
       if (hidePassed && marks[r.ticker] === "passed") return false;
       if (f.fcfPositive && r.fcfTtm <= 0) return false;
+      if (f.marketCapMaxB > 0 && r.marketCap >= f.marketCapMaxB * 1e9)
+        return false;
       if (r.evToFcf === null || r.evToFcf >= f.evFcfMax) return false;
       if (r.roic === null || r.roic * 100 <= f.roicMin) return false;
       if (r.revenueGrowth === null || r.revenueGrowth * 100 <= f.revGrowthMin)
@@ -128,14 +132,22 @@ export default function ScreenPage() {
         return false;
       return true;
     });
-    const dir = sortKey === "evToFcf" ? 1 : -1;
-    rows.sort((a, b) => {
-      const av = a[sortKey] ?? (dir === 1 ? Infinity : -Infinity);
-      const bv = b[sortKey] ?? (dir === 1 ? Infinity : -Infinity);
-      return (av - bv) * dir;
-    });
+    if (sortKey === "triage") {
+      rows.sort(
+        (a, b) =>
+          triageScore(b, lang).score - triageScore(a, lang).score ||
+          (a.evToFcf ?? Infinity) - (b.evToFcf ?? Infinity),
+      );
+    } else {
+      const dir = sortKey === "evToFcf" ? 1 : -1;
+      rows.sort((a, b) => {
+        const av = a[sortKey] ?? (dir === 1 ? Infinity : -Infinity);
+        const bv = b[sortKey] ?? (dir === 1 ? Infinity : -Infinity);
+        return (av - bv) * dir;
+      });
+    }
     return rows;
-  }, [snapshot, filters, showFinancial, hidePassed, marks, sortKey]);
+  }, [snapshot, filters, showFinancial, hidePassed, marks, sortKey, lang]);
 
   function numField(
     label: string,
@@ -188,6 +200,7 @@ export default function ScreenPage() {
       )}
 
       <div className="card screen-filters">
+        {numField(t.filterMarketCapMax, "marketCapMaxB", "1")}
         {numField(t.filterEvFcfMax, "evFcfMax", "1")}
         {numField(t.filterRoicMin, "roicMin", "1")}
         {numField(t.filterRevGrowthMin, "revGrowthMin", "1")}
@@ -242,6 +255,7 @@ export default function ScreenPage() {
             <table className="report-table screen-table">
               <thead>
                 <tr>
+                  {sortHeader(t.colTriage, "triage")}
                   <th>{t.colTicker}</th>
                   <th>{t.colCompany}</th>
                   <th>{t.colPrice}</th>
@@ -268,6 +282,18 @@ export default function ScreenPage() {
                         : undefined
                     }
                   >
+                    <td title={triageScore(r, lang).flags.join("；") || undefined}>
+                      <strong>{triageScore(r, lang).grade}</strong>{" "}
+                      {triageScore(r, lang).score}
+                      {triageScore(r, lang).flags.length > 0 && (
+                        <div className="screen-industry">
+                          {triageScore(r, lang).flags[0]}
+                          {triageScore(r, lang).flags.length > 1
+                            ? ` +${triageScore(r, lang).flags.length - 1}`
+                            : ""}
+                        </div>
+                      )}
+                    </td>
                     <td>{r.ticker}</td>
                     <td>
                       <div>{r.name}</div>
