@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
 import ReportSections from "@/components/ReportSections";
+import StockInfo from "@/components/StockInfo";
 import { useI18n } from "@/lib/i18n";
 import type { ResearchApiResponse, ResearchReport } from "@/lib/report";
 import {
@@ -254,6 +255,7 @@ function ReportView({
         </p>
       </section>
 
+      <StockInfo ticker={report.ticker} />
       <ReportSections report={report} />
 
       {report.sources.length > 0 && (

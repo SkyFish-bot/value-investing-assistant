@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { use, useEffect, useState } from "react";
 import ReportSections from "@/components/ReportSections";
+import StockInfo from "@/components/StockInfo";
 import { getSeedStock, placeholderStock } from "@/lib/data";
 import { localizeStock } from "@/lib/data-en";
 import { sectionTitle, useI18n } from "@/lib/i18n";
@@ -165,6 +166,7 @@ export default function StockDetailPage({
             </div>
           )}
         </section>
+        <StockInfo ticker={report.ticker} />
         <ReportSections report={report} />
         <p className="source-note">
           {report.financialsNote} {t.reportNote} {t.reportLangNote}
