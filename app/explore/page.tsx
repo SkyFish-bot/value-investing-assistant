@@ -22,6 +22,7 @@ type Phase =
       report: ResearchReport;
       subscribed: boolean;
       savedAsVersion: boolean;
+      cached: boolean;
     };
 
 export default function ExplorePage() {
@@ -46,7 +47,10 @@ function ExploreInner() {
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
-    const ticker = draft.trim().toUpperCase();
+    await runResearch(draft.trim().toUpperCase(), false);
+  }
+
+  async function runResearch(ticker: string, force: boolean) {
     if (!/^[A-Z][A-Z0-9.\-]{0,9}$/.test(ticker)) {
       setPhase({ kind: "error", message: t.noticeBadTicker });
       return;
@@ -56,7 +60,7 @@ function ExploreInner() {
       const res = await fetch("/api/research", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ticker }),
+        body: JSON.stringify({ ticker, force }),
       });
       const data = (await res.json()) as ResearchApiResponse;
       if (data.status === "ok") {
@@ -69,7 +73,8 @@ function ExploreInner() {
           kind: "done",
           report: data.report,
           subscribed: alreadySubscribed,
-          savedAsVersion: alreadySubscribed,
+          savedAsVersion: alreadySubscribed && !data.cached,
+          cached: Boolean(data.cached),
         });
       } else if (data.status === "not_configured") {
         setPhase({ kind: "not_configured", message: data.message });
@@ -92,6 +97,7 @@ function ExploreInner() {
       report,
       subscribed: true,
       savedAsVersion: false,
+      cached: phase.kind === "done" ? phase.cached : false,
     });
   }
 
@@ -156,8 +162,10 @@ function ExploreInner() {
           report={phase.report}
           subscribed={phase.subscribed}
           savedAsVersion={phase.savedAsVersion}
+          cached={phase.cached}
           lang={lang}
           onSubscribe={() => handleSubscribe(phase.report)}
+          onRegenerate={() => runResearch(phase.report.ticker, true)}
         />
       )}
     </>
@@ -168,14 +176,18 @@ function ReportView({
   report,
   subscribed,
   savedAsVersion,
+  cached,
   lang,
   onSubscribe,
+  onRegenerate,
 }: {
   report: ResearchReport;
   subscribed: boolean;
   savedAsVersion: boolean;
+  cached: boolean;
   lang: "zh" | "en";
   onSubscribe: () => void;
+  onRegenerate: () => void;
 }) {
   const { t } = useI18n();
   return (
@@ -202,6 +214,14 @@ function ReportView({
         <p className="one-liner">{report.oneLiner}</p>
         {savedAsVersion && (
           <p className="health-reason">{t.savedAsNewVersion}</p>
+        )}
+        {cached && (
+          <p className="health-reason">
+            {t.cachedReport}{" "}
+            <button type="button" className="btn" onClick={onRegenerate}>
+              {t.regenerate}
+            </button>
+          </p>
         )}
         <p className="health-reason">
           {t.generatedAt}{" "}

@@ -80,6 +80,6 @@ export interface ResearchReport {
 }
 
 export type ResearchApiResponse =
-  | { status: "ok"; report: ResearchReport }
+  | { status: "ok"; report: ResearchReport; cached?: boolean }
   | { status: "not_configured"; message: string }
   | { status: "error"; message: string };

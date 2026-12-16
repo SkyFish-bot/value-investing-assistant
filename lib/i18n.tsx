@@ -149,6 +149,8 @@ const zh = {
   loginSubmit: "登录",
   loginChecking: "验证中…",
   loginFailed: "密码不对，请重试。",
+  cachedReport: "这是已存档的报告，未重新生成（省一次研究费用）。",
+  regenerate: "重新研究",
 };
 
 export type Dict = typeof zh;
@@ -283,6 +285,8 @@ const en: Dict = {
   loginSubmit: "Sign in",
   loginChecking: "Checking…",
   loginFailed: "Wrong password, please retry.",
+  cachedReport: "Saved report reused — no new research run.",
+  regenerate: "Re-run research",
 };
 
 const DICTS: Record<Lang, Dict> = { zh, en };

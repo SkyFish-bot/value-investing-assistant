@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { isGeminiConfigured } from "@/lib/gemini";
 import { checkResearchRateLimit } from "@/lib/rate-limit";
+import { getLatestReportFromDb, saveReportToDb } from "@/lib/db";
 import { runDeepResearch } from "@/lib/research";
 import type { ResearchApiResponse } from "@/lib/report";
 
@@ -12,9 +13,11 @@ const TICKER_RE = /^[A-Z][A-Z0-9.\-]{0,9}$/;
 
 export async function POST(req: Request) {
   let ticker: string;
+  let force = false;
   try {
-    const body = (await req.json()) as { ticker?: unknown };
+    const body = (await req.json()) as { ticker?: unknown; force?: unknown };
     ticker = String(body.ticker ?? "").trim().toUpperCase();
+    force = body.force === true;
   } catch {
     return NextResponse.json<ResearchApiResponse>(
       { status: "error", message: "请求格式不对，需要 JSON：{ ticker }" },
@@ -27,6 +30,22 @@ export async function POST(req: Request) {
       { status: "error", message: "股票代码格式不对，请检查后重试。" },
       { status: 400 },
     );
+  }
+
+  // 已有存档报告且未要求强制更新：直接复用，不花 Gemini 额度
+  if (!force) {
+    try {
+      const cached = await getLatestReportFromDb(ticker);
+      if (cached) {
+        return NextResponse.json<ResearchApiResponse>({
+          status: "ok",
+          report: cached,
+          cached: true,
+        });
+      }
+    } catch {
+      // 报告库不可用时继续走生成流程，不阻断研究
+    }
   }
 
   if (!isGeminiConfigured()) {
@@ -49,6 +68,11 @@ export async function POST(req: Request) {
 
   try {
     const report = await runDeepResearch(ticker);
+    try {
+      await saveReportToDb(report);
+    } catch {
+      // 存库失败不影响报告返回（前端仍有 localStorage 存档）
+    }
     return NextResponse.json<ResearchApiResponse>({ status: "ok", report });
   } catch (err) {
     const detail = err instanceof Error ? err.message : String(err);

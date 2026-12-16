@@ -28,6 +28,23 @@ export default function StockDetailPage({
     setReport(history[0] ?? null);
     setVersionCount(history.length);
     setLoaded(true);
+    // 数据库有更新的存档时以数据库为准（跨设备同步）
+    fetch(`/api/reports?ticker=${encodeURIComponent(ticker.toUpperCase())}`)
+      .then((r) => r.json())
+      .then((data) => {
+        if (data?.status !== "ok" || !data.report) return;
+        const localLatest = history[0]?.generatedAt ?? "";
+        if (data.report.generatedAt >= localLatest) {
+          setReport(data.report);
+          saveReport(data.report);
+        }
+        const all = new Set([
+          ...history.map((h) => h.generatedAt),
+          ...(data.versions ?? []),
+        ]);
+        setVersionCount(all.size);
+      })
+      .catch(() => {});
   }, [ticker]);
 
   // 更新/生成报告：新版存为最新版本，旧版保留在历史里供日后对比
@@ -44,7 +61,7 @@ export default function StockDetailPage({
       const res = await fetch("/api/research", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ticker: symbol }),
+        body: JSON.stringify({ ticker: symbol, force: true }),
       });
       const data = (await res.json()) as ResearchApiResponse;
       if (data.status === "ok") {
