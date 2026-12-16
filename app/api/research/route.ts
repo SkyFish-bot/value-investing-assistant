@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { isGeminiConfigured } from "@/lib/gemini";
+import { checkResearchRateLimit } from "@/lib/rate-limit";
 import { runDeepResearch } from "@/lib/research";
 import type { ResearchApiResponse } from "@/lib/report";
 
@@ -34,6 +35,16 @@ export async function POST(req: Request) {
       message:
         "尚未配置 GEMINI_API_KEY，深度研究未启用。配置方法见 README 的 M2 一节；未配置时不会生成任何报告数据。",
     });
+  }
+
+  const ip =
+    req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
+  const limited = checkResearchRateLimit(ip);
+  if (limited) {
+    return NextResponse.json<ResearchApiResponse>(
+      { status: "error", message: limited },
+      { status: 429 },
+    );
   }
 
   try {
