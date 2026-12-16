@@ -107,13 +107,19 @@ export default function TopNav() {
         </Link>
         <nav className="nav">
           <Link href="/" className={isHome ? "active" : undefined}>
-            {t.navSubscriptions}
+            {t.navHome}
           </Link>
           <Link href="/screen" className={isScreen ? "active" : undefined}>
             {t.navScreen}
           </Link>
           <Link href="/explore" className={isExplore ? "active" : undefined}>
             {t.navExplore}
+          </Link>
+          <Link
+            href="/subscriptions"
+            className={pathname.startsWith("/subscriptions") ? "active" : undefined}
+          >
+            {t.navSubscriptions}
           </Link>
         </nav>
         <div className="topbar-tools">

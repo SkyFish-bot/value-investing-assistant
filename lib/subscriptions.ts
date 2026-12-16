@@ -9,7 +9,7 @@
 const STORAGE_KEY = "via:subscriptions:v1";
 
 /** 首批默认订阅（DESIGN.md §11 已定决策） */
-export const DEFAULT_SUBSCRIPTIONS = ["PACS", "NUTX", "ENSG"];
+export const DEFAULT_SUBSCRIPTIONS: string[] = [];
 
 export function loadSubscriptions(): string[] {
   if (typeof window === "undefined") return DEFAULT_SUBSCRIPTIONS;

@@ -12,7 +12,7 @@
 import Link from "next/link";
 import { Fragment, useEffect, useMemo, useState } from "react";
 import { useI18n } from "@/lib/i18n";
-import { loadSubscriptions } from "@/lib/subscriptions";
+import { loadSubscriptions, saveSubscriptions } from "@/lib/subscriptions";
 import { triageTier } from "@/lib/triage";
 
 interface ScreenRow {
@@ -44,8 +44,6 @@ interface Snapshot {
   rows: ScreenRow[];
 }
 
-type Mark = "interested" | "passed";
-const MARKS_KEY = "via:screen-marks:v1";
 
 const DEFAULTS = {
   marketCapMaxB: 10,
@@ -79,8 +77,6 @@ export default function ScreenPage() {
   const [failed, setFailed] = useState(false);
   const [filters, setFilters] = useState(DEFAULTS);
   const [showFinancial, setShowFinancial] = useState(false);
-  const [hidePassed, setHidePassed] = useState(true);
-  const [marks, setMarks] = useState<Record<string, Mark>>({});
   const [subscribed, setSubscribed] = useState<string[]>([]);
   const [sortKey, setSortKey] = useState<SortKey>("triage");
   const [newEntrants, setNewEntrants] = useState<string[]>([]);
@@ -91,25 +87,15 @@ export default function ScreenPage() {
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error("bad"))))
       .then((data: Snapshot) => setSnapshot(data))
       .catch(() => setFailed(true));
-    try {
-      const raw = window.localStorage.getItem(MARKS_KEY);
-      if (raw) setMarks(JSON.parse(raw) as Record<string, Mark>);
-    } catch {
-      /* 忽略 */
-    }
     setSubscribed(loadSubscriptions());
   }, []);
 
-  function setMark(ticker: string, mark: Mark) {
-    setMarks((prev) => {
-      const next = { ...prev };
-      if (next[ticker] === mark) delete next[ticker];
-      else next[ticker] = mark;
-      try {
-        window.localStorage.setItem(MARKS_KEY, JSON.stringify(next));
-      } catch {
-        /* 忽略 */
-      }
+  function toggleSubscribe(ticker: string) {
+    setSubscribed((prev) => {
+      const next = prev.includes(ticker)
+        ? prev.filter((x) => x !== ticker)
+        : [...prev, ticker];
+      saveSubscriptions(next);
       return next;
     });
   }
@@ -119,7 +105,6 @@ export default function ScreenPage() {
     const f = filters;
     const rows = snapshot.rows.filter((r) => {
       if (!showFinancial && r.excludedFinancial) return false;
-      if (hidePassed && marks[r.ticker] === "passed") return false;
       if (f.fcfPositive && r.fcfTtm <= 0) return false;
       if (f.marketCapMaxB > 0 && r.marketCap >= f.marketCapMaxB * 1e9)
         return false;
@@ -153,7 +138,7 @@ export default function ScreenPage() {
       });
     }
     return rows;
-  }, [snapshot, filters, showFinancial, hidePassed, marks, sortKey, lang]);
+  }, [snapshot, filters, showFinancial, sortKey, lang]);
 
   // 新入选：用默认条件算本期命中，与数据库上一期名单对比
   useEffect(() => {
@@ -327,14 +312,6 @@ export default function ScreenPage() {
           />
           <span>{t.screenShowFinancial}</span>
         </label>
-        <label className="screen-filter screen-check">
-          <input
-            type="checkbox"
-            checked={hidePassed}
-            onChange={(e) => setHidePassed(e.target.checked)}
-          />
-          <span>{t.screenHidePassed}</span>
-        </label>
         <button
           type="button"
           className="btn"
@@ -406,7 +383,7 @@ export default function ScreenPage() {
                   <tr
                     key={r.ticker}
                     className={
-                      marks[r.ticker] === "interested"
+                      subscribed.includes(r.ticker)
                         ? "screen-interested"
                         : undefined
                     }
@@ -452,33 +429,21 @@ export default function ScreenPage() {
                     <td>{num(r.pe)}</td>
                     <td>
                       <div className="screen-actions">
-                        {subscribed.includes(r.ticker) ? (
-                          <span className="badge badge-neutral">
-                            {t.actSubscribed}
-                          </span>
-                        ) : (
-                          <Link
-                            className="btn screen-btn"
-                            href={`/explore?ticker=${r.ticker}`}
-                          >
-                            {t.actResearch}
-                          </Link>
-                        )}
+                        <Link
+                          className="btn screen-btn"
+                          href={`/explore?ticker=${r.ticker}`}
+                        >
+                          {t.actResearch}
+                        </Link>
                         <button
                           type="button"
                           className="btn screen-btn"
-                          aria-pressed={marks[r.ticker] === "interested"}
-                          onClick={() => setMark(r.ticker, "interested")}
+                          aria-pressed={subscribed.includes(r.ticker)}
+                          onClick={() => toggleSubscribe(r.ticker)}
                         >
-                          {t.actInterested}
-                        </button>
-                        <button
-                          type="button"
-                          className="btn screen-btn"
-                          aria-pressed={marks[r.ticker] === "passed"}
-                          onClick={() => setMark(r.ticker, "passed")}
-                        >
-                          {t.actPass}
+                          {subscribed.includes(r.ticker)
+                            ? t.unsubscribe
+                            : t.subscribe}
                         </button>
                       </div>
                     </td>
