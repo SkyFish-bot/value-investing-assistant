@@ -10,6 +10,7 @@
  */
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { useI18n } from "@/lib/i18n";
 import {
@@ -79,6 +80,7 @@ function money(v: number): string {
 
 export default function ScreenPage() {
   const { lang, t } = useI18n();
+  const router = useRouter();
   const [snapshot, setSnapshot] = useState<Snapshot | null>(null);
   const [failed, setFailed] = useState(false);
   const [filters, setFilters] = useState(DEFAULTS);
@@ -423,10 +425,19 @@ export default function ScreenPage() {
                       )}
                   <tr
                     key={r.ticker}
+                    onClick={(e) => {
+                      if (
+                        (e.target as HTMLElement).closest(
+                          "button, a, input, select, textarea",
+                        )
+                      )
+                        return;
+                      router.push(`/explore?ticker=${r.ticker}`);
+                    }}
                     className={
                       subscribed.includes(r.ticker)
-                        ? "screen-interested"
-                        : undefined
+                        ? "screen-row-clickable screen-interested"
+                        : "screen-row-clickable"
                     }
                   >
                     <td title={tri.flags.join("；") || undefined}>

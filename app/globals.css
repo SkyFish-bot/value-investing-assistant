@@ -1370,3 +1370,5 @@ body {
     margin-left: auto;
   }
 }
+
+.screen-row-clickable { cursor: pointer; }
