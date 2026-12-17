@@ -1331,3 +1331,42 @@ a.ticker:hover {
 @media (max-width: 640px) {
   .hero { padding: 30px 4px 20px; }
 }
+
+/* 防横向溢出：网格子项允许收缩，表格在卡片内横滑而不是撑宽整页 */
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+.thesis-grid > *,
+.hero-points > *,
+.hero-entries > *,
+.report-library > *,
+.metrics > * {
+  min-width: 0;
+}
+.table-wrap {
+  max-width: 100%;
+}
+.thesis-section p,
+.claim-list li,
+.one-liner,
+.hero-subtitle {
+  overflow-wrap: break-word;
+}
+@media (max-width: 640px) {
+  .topbar-inner {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+  .nav {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+  .topbar-tools {
+    margin-left: auto;
+  }
+}
