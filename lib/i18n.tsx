@@ -90,6 +90,14 @@ const zh = {
   noReportYet: (t: string) => `${t} 暂无存档报告。如需研究，请联系管理员申请。`,
   libraryLoading: "正在加载报告库…",
   libraryEmpty: "报告库暂无报告。",
+  librarySearchLabel: "筛选已存档报告",
+  librarySearchPlaceholder: "按代码、公司名或关键词筛选，如 PLX / 酶 / 校车",
+  libraryCount: (shown: number, total: number) =>
+    shown === total ? `共 ${total} 份报告` : `显示 ${shown} / 共 ${total} 份报告`,
+  libraryNoMatch: (q: string) => `没有与「${q}」匹配的报告，换个关键词试试。`,
+  libraryClear: "清除筛选",
+  libraryLoadFailed: "报告库加载失败，这不代表库里没有报告。",
+  libraryRetry: "重试",
   researching: "研究中…",
   researchingTitle: (t: string) => `正在深度研究 ${t}`,
   researchingDesc:
@@ -284,6 +292,14 @@ const en: Dict = {
   noReportYet: (t: string) => `No stored report for ${t} yet. Contact the admin to request research.`,
   libraryLoading: "Loading report library…",
   libraryEmpty: "No reports stored yet.",
+  librarySearchLabel: "Filter stored reports",
+  librarySearchPlaceholder: "Filter by ticker, company or keyword, e.g. PLX / enzyme / bus",
+  libraryCount: (shown: number, total: number) =>
+    shown === total ? `${total} reports` : `Showing ${shown} of ${total} reports`,
+  libraryNoMatch: (q: string) => `No reports match “${q}”. Try another keyword.`,
+  libraryClear: "Clear filter",
+  libraryLoadFailed: "The report library failed to load — that doesn't mean it's empty.",
+  libraryRetry: "Retry",
   researching: "Researching…",
   researchingTitle: (t: string) => `Researching ${t}`,
   researchingDesc:

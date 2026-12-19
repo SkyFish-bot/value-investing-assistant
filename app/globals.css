@@ -1212,6 +1212,25 @@ a.ticker:hover {
 }
 .report-library-item .one-liner { margin: 6px 0 0; }
 
+/* 报告库筛选栏：窄屏下输入框可收缩，按钮不撑宽整页 */
+.library-tools {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 12px;
+}
+.library-tools .library-search {
+  flex: 1;
+  min-width: 0;
+  font-family: inherit;
+  letter-spacing: normal;
+}
+.library-count {
+  color: var(--muted);
+  font-size: 13.5px;
+  margin: 10px 0 0;
+}
+
 /* ---------- 手机阅读优化 ---------- */
 @media (max-width: 640px) {
   .shell { padding: 0 12px; }

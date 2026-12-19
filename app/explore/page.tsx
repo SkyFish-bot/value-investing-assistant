@@ -7,7 +7,7 @@
 
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { Suspense, useEffect, useState } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import { useI18n } from "@/lib/i18n";
 
 interface StoredReportMeta {
@@ -30,18 +30,41 @@ function ExploreInner() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const [draft, setDraft] = useState("");
+  const [query, setQuery] = useState("");
   const [reports, setReports] = useState<StoredReportMeta[] | null>(null);
+  const [loadFailed, setLoadFailed] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
 
-  useEffect(() => {
+  // 加载失败与真空库分开：失败时保留重试入口，不误报「暂无报告」
+  const loadReports = useCallback(() => {
+    setLoadFailed(false);
+    setReports(null);
     fetch("/api/reports")
-      .then((r) => r.json())
+      .then((r) => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+      })
       .then((data) => {
         if (data?.status === "ok") setReports(data.reports ?? []);
-        else setReports([]);
+        else setLoadFailed(true);
       })
-      .catch(() => setReports([]));
+      .catch(() => setLoadFailed(true));
   }, []);
+
+  useEffect(() => {
+    loadReports();
+  }, [loadReports]);
+
+  // 按代码 / 公司名 / 一句话结论筛选；多个关键词需全部命中
+  const filtered = useMemo(() => {
+    if (!reports) return [];
+    const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    if (terms.length === 0) return reports;
+    return reports.filter((r) => {
+      const haystack = `${r.ticker} ${r.companyName} ${r.oneLiner}`.toLowerCase();
+      return terms.every((term) => haystack.includes(term));
+    });
+  }, [reports, query]);
 
   // 从筛选页点过来时预填代码；有存档直接打开报告
   useEffect(() => {
@@ -108,12 +131,55 @@ function ExploreInner() {
       </section>
 
       <h2 style={{ marginTop: 22 }}>{t.reportLibrary}</h2>
-      {reports === null && <p className="subtitle">{t.libraryLoading}</p>}
+      {loadFailed && (
+        <div className="queued" role="alert">
+          {t.libraryLoadFailed}{" "}
+          <button type="button" className="btn" onClick={loadReports}>
+            {t.libraryRetry}
+          </button>
+        </div>
+      )}
+      {!loadFailed && reports === null && (
+        <p className="subtitle" role="status">
+          {t.libraryLoading}
+        </p>
+      )}
       {reports !== null && reports.length === 0 && (
         <p className="subtitle">{t.libraryEmpty}</p>
       )}
+      {reports !== null && reports.length > 0 && (
+        <>
+          <div className="library-tools">
+            <input
+              className="input library-search"
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder={t.librarySearchPlaceholder}
+              aria-label={t.librarySearchLabel}
+              autoCapitalize="off"
+              autoCorrect="off"
+            />
+            {query.trim() && (
+              <button
+                type="button"
+                className="btn"
+                onClick={() => setQuery("")}
+              >
+                {t.libraryClear}
+              </button>
+            )}
+          </div>
+          <p className="library-count" role="status" aria-live="polite">
+            {t.libraryCount(filtered.length, reports.length)}
+          </p>
+          {filtered.length === 0 && (
+            <p className="subtitle">{t.libraryNoMatch(query.trim())}</p>
+          )}
+        </>
+      )}
       <div className="report-library">
-        {(reports ?? []).map((r) => (
+        {filtered.map((r) => (
           <Link
             key={r.ticker}
             href={`/stocks/${r.ticker}`}
