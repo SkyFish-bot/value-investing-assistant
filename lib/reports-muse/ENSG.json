@@ -1,0 +1,332 @@
+{
+  "ticker": "ENSG",
+  "companyName": "Ensign Group, Inc",
+  "oneLiner": "熟练护理运营标杆：本地化分权模式加自有地产，增长与现金流俱佳，28.7 倍 PE 是为确定性付费。",
+  "generatedAt": "2026-12-20T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价 / 市值",
+      "value": "$196.24 / $11.45B",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "营收 TTM / 增速",
+      "value": "$5.65B / 17.5%",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "营业利润率 / FCF 利润率",
+      "value": "9.0% / 12.3%",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "FCF TTM",
+      "value": "$695.7M（扣 SBC 后 $633.6M）",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "16.18x（19.18x）",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "PE / ROIC（含租赁）",
+      "value": "28.68x / 16.1%（9.3%）",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "负债/权益 / 利息覆盖",
+      "value": "0.078 / 62.81x",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    }
+  ],
+  "financialsNote": "财务数字取自本站 2026-12-14 EDGAR 筛选快照（TTM 截至 2026-09-30）；股价市值为快照时点。医疗运营商请优先看含租赁口径。报告由 Muse 撰写，未使用 Gemini。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "**行业里质量最高的一类资产，问题只在价格不在生意。**",
+      "claims": [
+        {
+          "text": "TTM 营收 $5.65B（+17.5%）、FCF $696M、FCF 利润率 12.3%，利息覆盖 62.8x，负债/权益仅 0.08。ENSG 是那种不需要便宜也能赚钱的资产：靠收购改造与同店改善双轮驱动 EPS 复利，投资者赚的是盈利增长的钱而非估值修复的钱。代价是容错率低——28.7 倍 PE 意味着市场已假设它继续做对，任何一年的执行失误都会同时打击盈利与倍数。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "2026-12-09 宣布以 $1.06B 收购 Cantex 德州 38 家机构（4,538 床）及地产，预计 2027-03-01 交割。",
+          "kind": "事实",
+          "sources": [
+            "https://investor.ensigngroup.net/news/news-details/2026/The-Ensign-Group-Announces-Agreement-to-Acquire-38-Texas-Skilled-Nursing-Facilities-and-Certain-Ancillary-Businesses-from-Cantex-Continuing-Care-Network-in-1-06-Billion-Transaction/default.aspx"
+          ]
+        },
+        {
+          "text": "含租赁 ROIC 9.3%（表面 16.1%），因自有地产多、租赁负担轻于纯租赁同业，口径更真实。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "快照 PE 28.7x、EV/FCF 16.2x（含租赁 19.2x），为优质与并购跑道付费，安全边际薄。",
+          "kind": "事实",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "**买楼加运营：自有 REIT 持有地产，本地团队分权经营护理机构。**",
+      "claims": [
+        {
+          "text": "业务涵盖熟练护理、老年生活、康复治疗与地产，Standard Bearer REIT 为其 captive REIT。模式精髓在分权：总部提供资本、系统与收购管线，机构负责人拥有真实经营权与激励绑定，这解决了护理行业总部管不好本地床位的老问题。自有地产则把租金风险内部化，长期看是把运营利润与地产增值都留给股东。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Cantex 交易后自有地产将增至 227 处；标的入住率 78.7%、skilled mix 28.5%，留有运营提升空间。",
+          "kind": "事实",
+          "sources": [
+            "https://investor.ensigngroup.net/news/news-details/2026/The-Ensign-Group-Announces-Agreement-to-Acquire-38-Texas-Skilled-Nursing-Facilities-and-Certain-Ancillary-Businesses-from-Cantex-Continuing-Care-Network-in-1-06-Billion-Transaction/default.aspx"
+          ]
+        },
+        {
+          "text": "增长引擎是持续收购低效机构并用其运营体系改造，而非同店自然增长单腿走。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "收入同样以 Medicare/Medicaid 为主，费率与人力成本是共同变量。",
+          "kind": "事实",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "**现价计入并购持续成功，回报来自 EPS 复利而非倍数扩张。**",
+      "claims": [
+        {
+          "text": "快照价 $196.24、市值 $11.45B、PE 28.7x；Q3 后上调 2026 年 EPS 指引至 $7.94–8.02。估值锚应放在 EPS 增速与倍数的匹配上：指引 EPS 约 $8、增速双位数时，28 倍出头可以被增长消化；若增速降至个位数，倍数向 22–25 倍回归就是大概率事件。Cantex 交易的意义在于为 2027–2028 年的增长提前锁定了跑道。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "保守情景 $140–165：并购整合不及预期或费率逆风，倍数回落至 20–23x。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "基准情景 $175–205：Cantex 如期交割、2028 年增厚 EPS，维持 25–29x。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "乐观情景 $220–250：收购管线持续、地产价值重估被市场计入。以上仅为情景区间，非买卖建议。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "情景",
+          "假设",
+          "价值区间"
+        ],
+        "rows": [
+          [
+            "保守",
+            "整合/费率逆风，PE 20–23x",
+            "$140–165"
+          ],
+          [
+            "基准",
+            "Cantex 顺利，PE 25–29x",
+            "$175–205"
+          ],
+          [
+            "乐观",
+            "管线持续+地产重估",
+            "$220–250"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "基本面",
+      "summary": "**利润率薄是行业属性，现金转化与资产负债表是其强项。**",
+      "claims": [
+        {
+          "text": "TTM 营业利润率 9.0%，在熟练护理运营商中属较好水平；FCF 扣 SBC 后仍有 $634M。基本面质量体现在现金转化：FCF 利润率 12.3%、扣 SBC 后仍厚实，说明利润不是靠应计项目堆出来的。收购年份要看杠杆路径——公司明示交割时净债务约 1.2 倍 EBITDA 并给出资金来源，这种披露习惯本身就是治理质量的证据。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Cantex 资金来自现金、循环额度与新债，公司预计交割时净债务/调整后 EBITDA 约 1.2x。",
+          "kind": "事实",
+          "sources": [
+            "https://investor.ensigngroup.net/news/news-details/2026/The-Ensign-Group-Announces-Agreement-to-Acquire-38-Texas-Skilled-Nursing-Facilities-and-Certain-Ancillary-Businesses-from-Cantex-Continuing-Care-Network-in-1-06-Billion-Transaction/default.aspx"
+          ]
+        },
+        {
+          "text": "自有地产提供抵押与残值，危机时融资能力优于纯租赁同业。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "标的预计交割至 2028 年累计贡献收入逾 $1B、2028 年增厚 EPS，属公司预期而非既成事实。",
+          "kind": "未知",
+          "sources": [
+            "https://investor.ensigngroup.net/news/news-details/2026/The-Ensign-Group-Announces-Agreement-to-Acquire-38-Texas-Skilled-Nursing-Facilities-and-Certain-Ancillary-Businesses-from-Cantex-Continuing-Care-Network-in-1-06-Billion-Transaction/default.aspx"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "**护城河是组织能力：分权本地运营加收购改造的复利机器。**",
+      "claims": [
+        {
+          "text": "“本地领导者”模式让机构负责人像业主一样经营，临床与财务指标长期优于行业。护城河是组织资本：数十年积累的收购判断、机构改造手册与本地领导者梯队，竞争对手可以模仿模式却难以复制记录。卖家在选择接盘方时看重临床声誉与员工安置，这让 ENSG 在竞标中不完全靠出价取胜，变相保护了收购回报率。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "数十年收购整合记录构成可复制的资本配置能力，卖家愿意把机构交给它。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "自有地产降低租金涨价与续租风险，运营与地产双轮驱动。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "但模式依赖人才梯队与收购价格纪律，规模越大、边际标的质量越难保证。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "**分散市场中的整合者，竞争潜力大；估值是同业天花板。**",
+      "claims": [
+        {
+          "text": "美国熟练护理约 $200B 量级、高度分散，ENSG 与 PACS 同为头部整合者。竞争层面它与 PACS 是同一赛道的两种风险：ENSG 贵在确定性，PACS 贵在假设问题消失。行业整合的蛋糕足够大，两家都能增长；区别在于 ENSG 的增长不需要先回答治理问题，这正是溢价的来源，也是溢价能否维持的条件。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "竞争者：PACS（入住率强但治理有瑕）、NHC、PNTG 及私营机构；ENSG 以记录与地产见长。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "行业 PE 约 20–29x，ENSG 28.7x 居首，溢价对应确定性而非便宜。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "结论：竞争潜力大；相对同业偏贵，贵得有理由但仍是贵。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "TAM（潜在市场）",
+            "美国熟练护理约 $200B 量级"
+          ],
+          [
+            "已开发市场",
+            "高度分散，整合进行中"
+          ],
+          [
+            "主要竞争者",
+            "PACS、NHC、PNTG、私营机构"
+          ],
+          [
+            "行业 PE",
+            "约 20–29x"
+          ],
+          [
+            "本股 PE",
+            "28.7x（快照）"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "**资本配置记录是全行业最可信的一档。**",
+      "claims": [
+        {
+          "text": "长期以收购加运营改善创造价值，指引上调有交付记录支撑。管理层评估看三件事：收购价格纪律、杠杆克制、指引兑现。Cantex 约每床 23.4 万美元含地产，价格不便宜但标的入住率与 skilled mix 都有提升空间，回报取决于改造速度。桥式贷款安排与再融资计划需要在交割前后持续核查。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Cantex 交易披露完整：价格、床位、资金来源、杠杆与增厚时点均明示。",
+          "kind": "事实",
+          "sources": [
+            "https://investor.ensigngroup.net/news/news-details/2026/The-Ensign-Group-Announces-Agreement-to-Acquire-38-Texas-Skilled-Nursing-Facilities-and-Certain-Ancillary-Businesses-from-Cantex-Continuing-Care-Network-in-1-06-Billion-Transaction/default.aspx"
+          ]
+        },
+        {
+          "text": "未见内控重大缺陷或重大调查类负面记录，与 PACS 形成对照。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "需持续核查：收购价格纪律（约 $23.4 万/床）与桥式贷款的再融资安排。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "**风险主要是估值与执行，不是生存。**",
+      "claims": [
+        {
+          "text": "监控：Cantex 交割（预计 2027-03-01）与牌照审批、2027 年指引（2 月发布）。监控清单：2027 年 2 月指引、Cantex 交割与牌照、Cantex 机构入住率爬坡、杠杆回落速度、Medicare 与 Medicaid 费率变化。若这些都按剧本走，它继续是一台复利机器；投资者要做的不是猜股价，而是确认机器没有减速。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "监控：交割后杠杆是否如约约 1.2x，标的入住率与 skilled mix 改善速度。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "监控：Medicare/Medicaid 费率、护士人力成本与职业责任理赔。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "高倍数下任何指引下调都会放大股价反应，仓位需与确定性匹配。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ensign Cantex Acquisition Release",
+      "url": "https://investor.ensigngroup.net/news/news-details/2026/The-Ensign-Group-Announces-Agreement-to-Acquire-38-Texas-Skilled-Nursing-Facilities-and-Certain-Ancillary-Businesses-from-Cantex-Continuing-Care-Network-in-1-06-Billion-Transaction/default.aspx"
+    }
+  ],
+  "usage": [
+    {
+      "step": "深度研究撰写（Muse）",
+      "model": "Muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

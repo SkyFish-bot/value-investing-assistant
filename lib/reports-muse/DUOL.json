@@ -1,0 +1,428 @@
+{
+  "ticker": "DUOL",
+  "companyName": "Duolingo, Inc.",
+  "oneLiner": "全球最大语言学习App：用户增速再加速到29%，但付费转化放缓，现价在为变现修复买单。",
+  "generatedAt": "2026-12-20T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$166.37",
+      "basis": "股价/市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$7.85B",
+      "basis": "股价/市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "16.24x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "16.45x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "PE",
+      "value": "53.86x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "TTM 营收",
+      "value": "$1.18B",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "22.6%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "营业利润率",
+      "value": "12.4%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF（TTM）",
+      "value": "$407M",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF 利润率",
+      "value": "34.4%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF（扣 SBC 后）",
+      "value": "$250M",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "ROIC",
+      "value": "46.1%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "Debt/Equity",
+      "value": "0.00",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "利息覆盖",
+      "value": "—（无显著利息支出）",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    }
+  ],
+  "financialsNote": "口径：财务指标为 SEC EDGAR XBRL 计算的 TTM（截至各公司最近财报期），股价与市值为 2026-12-14 筛选快照；EV=市值+债务-现金（不含租赁），含租赁版另列；FCF=经营现金流-资本开支，扣 SBC 版为再减股权激励。ROIC 对回购多、净现金公司可能失真，需结合正文判断。本报告由 Muse 撰写，未调用 Gemini。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "用户引擎没坏、变现引擎在修，估值要求两者同时向好。",
+      "claims": [
+        {
+          "text": "2026年Q3日活6,490万、同比+29%（Q2为+23%），月活1.531亿，付费订阅用户1,310万、+14%。",
+          "kind": "事实",
+          "sources": [
+            "Zacks Q3 报道"
+          ]
+        },
+        {
+          "text": "Q3营收$3.09亿、+14%，总预订额$3.161亿、+12%；用户增速明显快于付费与预订增速，公司在主动用变现换增长。",
+          "kind": "事实",
+          "sources": [
+            "Viridis Q3 研究"
+          ]
+        },
+        {
+          "text": "TTM EV/FCF 16.2x看似合理，但FCF未扣SBC：扣SBC后FCF从$4.07亿降至$2.50亿，真实股东现金流要打六折。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "PE 53.9x且含大额一次性税务收益的扰动，利润口径基本不可用，估值应锚定扣SBC后的FCF与订阅用户经济模型。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "免费游戏化课程获客，订阅变现，AI对话是新卖点也是新成本。",
+      "claims": [
+        {
+          "text": "订阅收入占Q3营收约87%（$2.70亿），Super年费约$84–120，广告与英语测试为辅。",
+          "kind": "事实",
+          "sources": [
+            "Zacks Q3 报道",
+            "Justin Lyons 分析"
+          ]
+        },
+        {
+          "text": "最高档Max已于2026年11月停售新订阅，AI视频通话下放到Super，单次通话成本从约30美分降到1美分以下。",
+          "kind": "事实",
+          "sources": [
+            "Zacks Q3 报道"
+          ]
+        },
+        {
+          "text": "课程从语言扩到数学、音乐、国际象棋，目标2028年日活1亿；新品类变现能力未经验证。",
+          "kind": "未知",
+          "sources": [
+            "Tamtam 公司分析"
+          ]
+        },
+        {
+          "text": "免费层是获客漏斗也是成本中心：1.53亿月活中只有约8.6%付费，转化率每提升1个百分点都是大钱。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "三情景下现价$166.37在基准区间中部，向上需要转化率修复。",
+      "claims": [
+        {
+          "text": "保守情景$95–120：付费增速停留在低双位数、AI免费竞品分流、SBC持续稀释，扣SBC后FCF倍数压缩。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "基准情景$150–185：日活保持20%+增长、付费转化温和修复、预订增速回到15%上下。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "乐观情景$220–270：2028年1亿日活兑现且转化率提升、新品类变现、经营杠杆释放。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "以上为情景区间而非买卖建议；股价2026年内曾从$541跌至约$90再反弹，波动本身说明预期极不稳定。",
+          "kind": "事实",
+          "sources": [
+            "Deepval 研究"
+          ]
+        }
+      ],
+      "table": {
+        "headers": [
+          "情景",
+          "假设",
+          "Fair value 区间"
+        ],
+        "rows": [
+          [
+            "保守",
+            "付费低双位数增长、AI竞品分流",
+            "$95–120"
+          ],
+          [
+            "基准",
+            "日活20%+、转化温和修复",
+            "$150–185"
+          ],
+          [
+            "乐观",
+            "1亿日活兑现、转化率提升",
+            "$220–270"
+          ],
+          [
+            "现价（2026-12-14快照）",
+            "PE 53.9x、EV/FCF 16.2x",
+            "$166.37"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "基本面",
+      "summary": "无债务、现金厚，利润率被主动压低换增长。",
+      "claims": [
+        {
+          "text": "TTM营收$11.82亿、增速22.6%，营业利润率12.4%，FCF利润率34.4%；Q3毛利率72.9%创纪录。",
+          "kind": "事实",
+          "sources": [
+            "Deepval 研究"
+          ]
+        },
+        {
+          "text": "现金及短期投资约$13.7亿、无债务，2026年2月授权$4亿回购，截至10月30日已回购$8,200万。",
+          "kind": "事实",
+          "sources": [
+            "Tamtam 公司分析"
+          ]
+        },
+        {
+          "text": "Q3调整后EBITDA利润率25.5%，低于去年29.5%，含$1,140万与日活目标挂钩的全员奖金计提。",
+          "kind": "事实",
+          "sources": [
+            "Viridis Q3 研究"
+          ]
+        },
+        {
+          "text": "前九个月净新增付费用户约90万，低于去年同期的200万，这是变现放缓最硬的证据。",
+          "kind": "事实",
+          "sources": [
+            "Viridis Q3 研究"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "品牌、习惯与数据飞轮真实存在，但AI把“对话练习”变成了免费品。",
+      "claims": [
+        {
+          "text": "6,490万日活的规模、吉祥物品牌与游戏化留存设计，是同类App无法短期复制的资产。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "海量学习数据优化课程与留存，A/B测试文化构成运营层面的复利。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "真正的威胁不是Babbel或Rosetta Stone，而是OpenAI、Google等通用AI的免费语音家教把核心功能商品化。",
+          "kind": "推断",
+          "sources": [
+            "Deepval 研究"
+          ]
+        },
+        {
+          "text": "转换成本低：用户随时可走，护城河靠的是每天打开的习惯，习惯一旦被新产品截流会快速衰减。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "品类内无对手，品类外全是对手。",
+      "claims": [
+        {
+          "text": "全球语言学习市场（含线下）规模巨大且分散，Duolingo份额据行业分析不足1%，已开发市场主要是线上自学人群。",
+          "kind": "事实",
+          "sources": [
+            "Admiral Markets 分析"
+          ]
+        },
+        {
+          "text": "竞争潜力判断：用户端空间仍大（1亿日活目标），但付费端要与免费AI和免费内容竞争，变现天花板比用户天花板低。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "贵贱判断：PE 53.9x远高于教育科技同业约20–30x的常见区间（口径不一），EV/FCF 16.2x则接近合理——贵贱取决于SBC算不算成本，价值投资者应算。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "对象",
+          "定位",
+          "PE/估值参考"
+        ],
+        "rows": [
+          [
+            "TAM",
+            "全球语言学习（含线下），Duolingo份额<1%",
+            "—"
+          ],
+          [
+            "已开发市场",
+            "线上自学，1.53亿月活/1,310万付费",
+            "—"
+          ],
+          [
+            "Babbel",
+            "结构化语法，约$107/年",
+            "非上市"
+          ],
+          [
+            "Rosetta Stone",
+            "沉浸式，约$159/年",
+            "非上市（被收购）"
+          ],
+          [
+            "通用AI语音家教",
+            "OpenAI/Google/Meta，免费或捆绑",
+            "非独立上市"
+          ],
+          [
+            "行业PE（教育科技同业）",
+            "口径不一，约20–30x",
+            "—"
+          ],
+          [
+            "DUOL 本股PE",
+            "EV/FCF 16.2x（未扣SBC）",
+            "53.9x"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "创始人双人控制、产品品味一流，披露事件与诉讼是扣分项。",
+      "claims": [
+        {
+          "text": "联合创始人Luis von Ahn（CEO）与Severin Hacker（CTO）通过双层股权控制约76%投票权。",
+          "kind": "事实",
+          "sources": [
+            "RevenueMemo 所有权分析"
+          ]
+        },
+        {
+          "text": "2026年8月投资者会议上屏幕误露内部日活数据，公司随后以8-K披露，处理算及时但暴露内控粗糙。",
+          "kind": "事实",
+          "sources": [
+            "Viridis Q3 研究"
+          ]
+        },
+        {
+          "text": "2026年10月7日被提起证券集体诉讼，公司计提约$500万和解相关费用，指控未经法院认定。",
+          "kind": "事实",
+          "sources": [
+            "Tamtam 公司分析"
+          ]
+        },
+        {
+          "text": "主动停售高价Max、把AI功能下放免费层，是长期主义的产品决策，短期伤变现、长期保用户。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "盯付费净增、预订增速、SBC与AI竞品四件事。",
+      "claims": [
+        {
+          "text": "付费净增若连续低于去年同期，用户增长再快也只是流量故事。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "预订增速Q3为12%、Q4指引13%，能否回到15%+是变现修复的试金石。",
+          "kind": "事实",
+          "sources": [
+            "Zacks Q3 报道"
+          ]
+        },
+        {
+          "text": "股本自2021年以来增约26%，回购对冲SBC的力度决定每股价值增速。",
+          "kind": "事实",
+          "sources": [
+            "NotYourFinancialAdvisor 分析"
+          ]
+        },
+        {
+          "text": "通用AI若把结构化课程+对话做成免费标配，Duolingo的差异化只剩品牌与习惯。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zacks Q3 报道",
+      "url": "https://www.zacks.com/stock/news/3039596/duolingo-duol-down-6-since-last-earnings-report-can-it-rebound"
+    },
+    {
+      "title": "Viridis Q3 研究",
+      "url": "https://askviridis.com/c/DUOL"
+    },
+    {
+      "title": "Justin Lyons 分析",
+      "url": "https://justinlyons.dev/blog/duolingo-history-ad-free-alternatives/"
+    },
+    {
+      "title": "RevenueMemo 所有权分析",
+      "url": "https://www.revenuememo.com/p/who-owns-duolingo"
+    },
+    {
+      "title": "Admiral Markets 分析",
+      "url": "https://admiralmarkets.com/education/articles/shares/duolingo-stock"
+    },
+    {
+      "title": "Deepval 研究",
+      "url": "https://www.deepval.co/stock/DUOL"
+    }
+  ],
+  "usage": [
+    {
+      "step": "深度研究撰写（Muse 自行核实公开来源）",
+      "model": "Muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

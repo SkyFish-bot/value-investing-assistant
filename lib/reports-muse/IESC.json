@@ -1,0 +1,417 @@
+{
+  "ticker": "IESC",
+  "companyName": "IES Holdings, Inc.",
+  "oneLiner": "数据中心电气承包商：在手订单翻倍到约76亿美元（含并购），便宜与否全看AI建设周期能撑几年。",
+  "generatedAt": "2026-12-20T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$175.69",
+      "basis": "股价/市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$7.01B",
+      "basis": "股价/市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "18.81x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "19.12x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "PE",
+      "value": "—（快照缺失）",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "TTM 营收",
+      "value": "$4.48B",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "32.8%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "营业利润率",
+      "value": "13.5%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF（TTM）",
+      "value": "$365M",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF 利润率",
+      "value": "8.1%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF（扣 SBC 后）",
+      "value": "$350M",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "ROIC",
+      "value": "35.9%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "Debt/Equity",
+      "value": "0.00",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "利息覆盖",
+      "value": "175.7x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    }
+  ],
+  "financialsNote": "口径：财务指标为 SEC EDGAR XBRL 计算的 TTM（截至各公司最近财报期），股价与市值为 2026-12-14 筛选快照；EV=市值+债务-现金（不含租赁），含租赁版另列；FCF=经营现金流-资本开支，扣 SBC 版为再减股权激励。ROIC 对回购多、净现金公司可能失真，需结合正文判断。本报告由 Muse 撰写，未调用 Gemini。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "订单能见度极高、估值不贵，但这是周期股的便宜，不是复利机器的便宜。",
+      "claims": [
+        {
+          "text": "FY2026（截至2026-09-30）营收$44.8亿、+33%，净利润$5.37亿、+75%，稀释EPS $13.24。",
+          "kind": "事实",
+          "sources": [
+            "Jain 财报分析"
+          ]
+        },
+        {
+          "text": "在手订单（backlog）翻倍至$49.6亿，另加2026年10月并购DBM Global带来的$26亿，合计约$76亿，超过一年营收。",
+          "kind": "事实",
+          "sources": [
+            "Asymmetric Notes 研究"
+          ]
+        },
+        {
+          "text": "现价$175.69对应PE约13.3x（快照PE缺失，按EPS推算）、EV/FCF 18.8x，低于承包商同业中位，折价来自市场对周期见顶的定价。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "核心问题只有一个：数据中心建设高峰过后，利润率与订单会回落多少。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "给数据中心接电、布线、做发电机外壳，现在又加上钢结构。",
+      "claims": [
+        {
+          "text": "四大分部：Communications（数据中心布线，FY26营收$16.9亿、+48%）、Commercial & Industrial（电气承包，约$8.0亿、+83%）、Infrastructure Solutions（配电与发电机外壳，$8.3亿、+66%）、Residential（住宅布线，$12.2亿、-7%）。",
+          "kind": "事实",
+          "sources": [
+            "Asymmetric Notes 研究"
+          ]
+        },
+        {
+          "text": "三条增长线全部由数据中心需求驱动，住宅是唯一的拖累项，也是周期下行时唯一的对冲。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "2026年10月5日以约$6.91亿（$5.45亿现金+股票）收购钢结构商DBM Global，新增约4,000名员工与$15亿年营收。",
+          "kind": "事实",
+          "sources": [
+            "Asymmetric Notes 研究"
+          ]
+        },
+        {
+          "text": "瓶颈不在订单而在熟练电工与工厂产能，公司扩产与并购本质上都是在买产能和人。",
+          "kind": "推断",
+          "sources": [
+            "Jain 财报分析"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "三情景跨度很大，因为分母（周期利润）本身不稳定。",
+      "claims": [
+        {
+          "text": "保守情景$120–145： hyperscaler资本开支2027年后明显放缓、快速周转项目的高毛利消失、订单回落至$40亿以下。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "基准情景$165–200：订单支撑未来12–18个月、DBM顺利并表、利润率温和回落，PE维持13–15x。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "乐观情景$230–280：数据中心建设再延三年、钢结构协同兑现、住宅复苏，利润再上台阶。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "以上为情景区间而非买卖建议；用峰值利润乘正常倍数是这类股票最常见的估值陷阱。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "情景",
+          "假设",
+          "Fair value 区间"
+        ],
+        "rows": [
+          [
+            "保守",
+            "AI资本开支放缓、高毛利项目消失",
+            "$120–145"
+          ],
+          [
+            "基准",
+            "订单撑12–18个月、利润率温和回落",
+            "$165–200"
+          ],
+          [
+            "乐观",
+            "建设周期再延三年、住宅复苏",
+            "$230–280"
+          ],
+          [
+            "现价（2026-12-14快照）",
+            "PE约13.3x（推算）",
+            "$175.69"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "基本面",
+      "summary": "利润表强劲，但现金转换与并购杠杆需要盯。",
+      "claims": [
+        {
+          "text": "TTM营收增速32.8%、营业利润率13.5%、ROIC 35.9%，对承包商而言是异常高的盈利水平，含周期红利。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "FCF $3.65亿、FCF利润率8.1%，经营现金流对净利润的转换约0.68x，订单暴增期营运资本占用明显。",
+          "kind": "事实",
+          "sources": [
+            "Asymmetric Notes 研究"
+          ]
+        },
+        {
+          "text": "并购DBM借了$5.25亿、已偿还$1.25亿，信贷额度扩至$7亿；快照Debt/Equity为0是并购前口径，现已变化。",
+          "kind": "事实",
+          "sources": [
+            "Jain 财报分析"
+          ]
+        },
+        {
+          "text": "公司自承下半年C&I利润率受益于“大型快速周转项目的高毛利”，这类利润不可年化。",
+          "kind": "事实",
+          "sources": [
+            "Jain 财报分析"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "没有结构性护城河，只有执行力、区域密度与产能卡位。",
+      "claims": [
+        {
+          "text": "电气承包市场高度分散，竞争靠熟练工、工期与客户关系，不靠品牌或专利。",
+          "kind": "推断",
+          "sources": [
+            "Deepval 研究"
+          ]
+        },
+        {
+          "text": "预制模块化配电设备带来相对高毛利，是少数可辨识的差异化，但可复制。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "与超大客户的框架合作与在手订单构成短期壁垒，订单本身就是未来一年的“护城河”。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "周期下行时所有承包商会为同一批项目竞价，利润率回落速度通常快于营收。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "对手个个更大，IESC赢在数据中心纯度，输在规模与多元化。",
+      "claims": [
+        {
+          "text": "美国数据中心建设是已开发市场的主战场，订单口径下需求仍远超熟练工供给；TAM随hyperscaler资本开支浮动，无稳定第三方数字。",
+          "kind": "未知",
+          "sources": []
+        },
+        {
+          "text": "竞争潜力判断：份额提升靠产能扩张而非定价权，DBM补齐钢结构后可投标范围扩大，但整合风险同步上升。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "贵贱判断：PE约13.3x低于同业中位约21x、EMCOR约18.5x、Comfort Systems约23.7x，相对便宜；但同业利润同样含周期成分，横向便宜不等于绝对便宜。",
+          "kind": "推断",
+          "sources": [
+            "ScrewStreet 同业对比"
+          ]
+        }
+      ],
+      "table": {
+        "headers": [
+          "对象",
+          "定位",
+          "PE参考"
+        ],
+        "rows": [
+          [
+            "TAM",
+            "美国数据中心+电气承包，随AI资本开支浮动",
+            "—"
+          ],
+          [
+            "已开发市场",
+            "在手订单约$76亿（含DBM）",
+            "—"
+          ],
+          [
+            "Quanta Services (PWR)",
+            "电网与承包龙头，市值约$898亿",
+            "约54x"
+          ],
+          [
+            "EMCOR (EME)",
+            "电气机械承包龙头",
+            "约18.5x"
+          ],
+          [
+            "Comfort Systems (FIX)",
+            "暖通电气承包",
+            "约23.7x"
+          ],
+          [
+            "行业PE中位（同业组）",
+            "—",
+            "约21.1x"
+          ],
+          [
+            "IESC 本股PE",
+            "EV/FCF 18.8x",
+            "约13.3x（推算）"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "控股股东亲自下场经营，利益绑定极强，代价是小股东无话语权。",
+      "claims": [
+        {
+          "text": "Tontine Associates持有约52%股份，创始人Jeffrey Gendell任执行主席，Matthew Simmes任CEO，公司为受控公司。",
+          "kind": "事实",
+          "sources": [
+            "ABIS Capital 研究"
+          ]
+        },
+        {
+          "text": "Gendell的财富与公司股价深度绑定，资本配置（并购、回购$3.5亿新增授权）风格偏进取。",
+          "kind": "推断",
+          "sources": [
+            "Jain 财报分析"
+          ]
+        },
+        {
+          "text": "公司不开发布会、不给指引，信息披露极简，小股东只能靠财报；转售登记的潜在抛压是 overhang。",
+          "kind": "事实",
+          "sources": [
+            "Deepval 研究"
+          ]
+        },
+        {
+          "text": "未发现财务诚信争议；治理折价主要来自控制权与披露风格。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "盯订单、现金转换、DBM整合与hyperscaler资本开支四件事。",
+      "claims": [
+        {
+          "text": "Communications订单已近三倍至$21.5亿，但C&I订单从6月$14.0亿回落至$12.3亿，快速周转项目在消化。",
+          "kind": "事实",
+          "sources": [
+            "Asymmetric Notes 研究"
+          ]
+        },
+        {
+          "text": "若经营现金流转换持续低于0.8x，利润质量要打折，订单增长可能以垫资为代价。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "DBM是低毛利钢结构业务，并表后集团利润率必然稀释，首个合并季度（2027年2月前后）是验证点。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "hyperscaler资本开支指引若集体下修，这类股票的杀估值通常先于订单数据。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Asymmetric Notes 研究",
+      "url": "https://asymmetricnotes.com/articles/ies-backlog-priced-for-a-bust/"
+    },
+    {
+      "title": "Jain 财报分析",
+      "url": "https://www.jain.com/ies-holdings-q4-fiscal-2026-revenue-55-percent-backlog-350m-buyback/"
+    },
+    {
+      "title": "ABIS Capital 研究",
+      "url": "https://abis-capital.com/research/iesc-equity-research-2026-12-10/"
+    },
+    {
+      "title": "ScrewStreet 同业对比",
+      "url": "https://screwstreet.com/stock/PWR/peers"
+    },
+    {
+      "title": "Deepval 研究",
+      "url": "https://www.deepval.co/stock/IESC"
+    }
+  ],
+  "usage": [
+    {
+      "step": "深度研究撰写（Muse 自行核实公开来源）",
+      "model": "Muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

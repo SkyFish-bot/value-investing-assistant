@@ -1,0 +1,407 @@
+{
+  "ticker": "URBN",
+  "companyName": "Urban Outfitters, Inc.",
+  "oneLiner": "Anthropologie、Free People与Nuuly租赁组成的多品牌零售商，连续九季营收利润创纪录且无债务，但利润含关税退税一次性收益、含租赁EV/FCF达21倍，10倍PE的便宜有水分。",
+  "generatedAt": "2026-12-20T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$70.91",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$6.07B",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "企业价值 EV",
+      "value": "$5.57B",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "17.14x",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "21.05x",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "PE（TTM）",
+      "value": "10.35x",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收（TTM）",
+      "value": "$6.61B",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "10.2%",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营业利润率",
+      "value": "11.5%",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "FCF（TTM）",
+      "value": "$325M",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "FCF利润率",
+      "value": "4.9%",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "FCF（扣股权激励后）",
+      "value": "$293M",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC",
+      "value": "24.0%",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "债务/权益 D/E",
+      "value": "0.000",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "利息覆盖",
+      "value": "—",
+      "basis": "EDGAR TTM，截至 2026-10-31；股价市值 2026-12-14 快照"
+    }
+  ],
+  "financialsNote": "财务指标由 SEC EDGAR 公司申报数据按 TTM（最近四个季度）拼算，EV/FCF 与 ROIC 默认不含经营租赁、另列含租赁版本；股价与市值为 2026-12-14 快照。周期行业 TTM 指标受当期商品价格/运价/裂解价差强烈影响，不代表中周期盈利能力，阅读时请结合估值节的情景假设。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "结论：品牌组合与Nuuly增长真实，无债务是底气；但当前利润含一次性退税，现价并不像10倍PE看起来那么便宜。",
+      "claims": [
+        {
+          "text": "截至2026年10月31日的Q3营收增8.9%至纪录$1.67B、净利$134.1M、EPS $1.54，连续九个季度营收与EPS创纪录。",
+          "kind": "事实",
+          "sources": [
+            "URBN Q3 2026业绩公告"
+          ]
+        },
+        {
+          "text": "TTM PE 10.35倍看似便宜，但前九个月报表EPS $5.61对调整后$4.57，差额含IEEPA关税退税等一次性收益，真实盈利倍数应按调整后口径上修。",
+          "kind": "事实",
+          "sources": [
+            "URBN Q3 2026业绩公告"
+          ]
+        },
+        {
+          "text": "EV/FCF 17.14倍、含租赁21.05倍——零售商的门店租赁是真实负债，含租赁口径才是经济实质，FCF利润率仅4.9%。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "无债务（D/E为0）、ROIC 24.0%（含租赁16.3%），资产负债表干净，周期下行时没有偿债压力。周期位置判断：服饰零售处于消费与时尚双周期高位，连续九季纪录后边际信号转弱，此时估值应预留同店放缓的折扣。",
+          "kind": "事实",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "生意是卖生活方式：三个服饰品牌分攻不同客群，Nuuly把衣橱做成订阅租赁。",
+      "claims": [
+        {
+          "text": "品牌矩阵：Anthropologie（最大，Q3销售$655M）、Free People/FP Movement（$458M）、Urban Outfitters（$355M），加Nuuly租赁（$185M）与批发。",
+          "kind": "事实",
+          "sources": [
+            "URBN Q3 2026业绩公告"
+          ]
+        },
+        {
+          "text": "Nuuly以每月$98租6件的模式Q3销售增28%、平均活跃订阅者增27.6%，全年销售有望逾$7亿，Q3经营利润率7.5%，已从概念变成利润来源。",
+          "kind": "事实",
+          "sources": [
+            "Barron's：URBN Q3业绩"
+          ]
+        },
+        {
+          "text": "FP Group同店增8.5%、Urban Outfitters增5.8%、Anthropologie仅增1.7%，增长引擎在Free People与Nuuly，最大品牌反而最弱。",
+          "kind": "事实",
+          "sources": [
+            "URBN Q3 2026业绩公告"
+          ]
+        },
+        {
+          "text": "服饰零售本质是时尚判断生意：选品对了毛利与周转双赢，错了就是 markdown 清仓，没有任何品牌能免疫时尚周期。Nuuly的租赁模式把一次性销售变订阅收入，订阅者留存与单件周转次数决定单位经济，规模扩大后仓储清洗成本摊薄是利润率上行关键。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "现价$70.91大致对应基准情景；用调整后EPS与含租赁FCF看，估值中性。",
+      "claims": [
+        {
+          "text": "保守情景 $52–60：Anthropologie持续疲软、假日季 markdown 加深、同店转负，调整后EPS回落至$5下方，倍数压缩至11倍。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "基准情景 $68–80：同店维持中个位数增长、Nuuly增20%左右、调整后EPS约$6.3，按11–12.5倍折算。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "乐观情景 $88–102：FP Movement与Nuuly双引擎延续、Anthropologie修复、批发放量，EPS向$7.5迈进并获13倍倍数。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "华尔街对截至2027年1月财年预期调整后EPS $6.34、营收$67.5亿，现价约11.2倍该预期，定价已包含增长延续假设。估值应以调整后EPS和含租赁FCF双锚交叉验证：报表PE 10.35倍与含租赁EV/FCF 21倍之间的差距，就是一次性收益与租赁负债的合计水分。",
+          "kind": "事实",
+          "sources": [
+            "Barron's：URBN Q3业绩"
+          ]
+        }
+      ],
+      "table": {
+        "headers": [
+          "情景",
+          "核心假设",
+          "Fair Value区间"
+        ],
+        "rows": [
+          [
+            "保守",
+            "同店转负，markdown加深",
+            "$52–60"
+          ],
+          [
+            "基准",
+            "同店中个位数，Nuuly增约20%",
+            "$68–80"
+          ],
+          [
+            "乐观",
+            "双引擎延续加Anthropologie修复",
+            "$88–102"
+          ],
+          [
+            "现价（2026-12-14）",
+            "TTM PE 10.35x（含一次性收益）",
+            "$70.91"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "基本面",
+      "summary": "增长与利润率都在纪录位，但库存与客流信号开始边际转弱。",
+      "claims": [
+        {
+          "text": "TTM营收$6.61B、增速10.2%、营业利润率11.5%、FCF $325M，前九个月营收增10.2%至$4.81B，零售同店增5.4%。",
+          "kind": "事实",
+          "sources": [
+            "URBN Q3 2026业绩公告"
+          ]
+        },
+        {
+          "text": "警示信号：10月同店客流转负（靠客单价与转化率维持正增长），零售可比库存增5.6%略高于同店增速4.4%，管理层预计Anthropologie Q4 markdown高于去年、同店约持平。",
+          "kind": "事实",
+          "sources": [
+            "TradingView：URBN Q3电话会"
+          ]
+        },
+        {
+          "text": "批发销售Q3增18.8%至$104.8M超预期，Free People批发是增量来源；订阅分部增28%且已盈利，收入结构在优化。",
+          "kind": "事实",
+          "sources": [
+            "Barron's：URBN Q3业绩"
+          ]
+        },
+        {
+          "text": "关税退税使报表利润高于经营实质，分析时应以调整后EPS $4.57（前九个月）为锚，并注意关税政策反复对毛利率的双向影响。FCF扣股权激励后$293M，激励成本不高；库存是零售商最大的现金流变量，库存增速持续高于销售增速时FCF会迅速恶化。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "护城河是品牌心智与选品能力，中等宽度，且需每个季度重新证明。",
+      "claims": [
+        {
+          "text": "Anthropologie与Free People在各自客群有清晰审美定位与忠诚度，自有品牌占比高使毛利率高于纯渠道零售商。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "Nuuly的订阅租赁模式有先发与规模优势（订阅者、仓储清洗、品牌合作），是组合里最接近结构性壁垒的业务。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "但服饰品牌护城河天然不宽：趋势转移、设计团队变动、社交媒体风向都可能让一个品牌两季内失宠，公司历史上各品牌都经历过起伏。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "自有品牌与设计能力是毛利率的来源，FP Movement切入运动休闲与Lululemon正面竞争，其同店12%增长说明品牌势能当前占优。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "竞争潜力中性偏正（Nuuly与FP），贵贱中性；最大品牌疲软是主要扣分项。",
+      "claims": [
+        {
+          "text": "TAM为美国及全球服饰鞋履零售，规模数千亿美元但增长低个位数，份额靠品牌与渠道争夺，租赁订阅是新兴细分。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "主要竞争者：Abercrombie & Fitch、American Eagle、Gap、Lululemon（FP Movement）、Rent the Runway（Nuuly）及快时尚与二手平台。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "服饰零售同行PE多在十几倍区间，口径随周期位置差异大；URBN报表PE 10.35倍偏低，但剔除一次性收益后与同行接近。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "结论：竞争潜力中性偏正，贵贱中性；现价买的是增长延续而非低估修复。与Abercrombie等同行相比，URBN品牌组合更分散、Nuuly提供差异化增长，但Anthropologie体量大且疲软，拖累集团增速中枢。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "TAM（潜在市场）",
+            "全球服饰零售数千亿美元，低个位数增长"
+          ],
+          [
+            "已开发市场",
+            "成熟存量市场，品牌份额争夺"
+          ],
+          [
+            "主要竞争者",
+            "Abercrombie、American Eagle、Gap、Lululemon、Rent the Runway"
+          ],
+          [
+            "行业平均PE",
+            "十几倍（随周期位置口径不一）"
+          ],
+          [
+            "本股PE（TTM）",
+            "10.35x（含一次性退税收益）"
+          ],
+          [
+            "竞争潜力结论",
+            "Nuuly与FP驱动，中性偏正"
+          ],
+          [
+            "贵贱结论",
+            "剔除一次性项后中性"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "创始人长期掌舵、资本配置保守；一次性收益披露清晰，未见诚信污点。",
+      "claims": [
+        {
+          "text": "公司由创始人Richard Hayne长期领导，无债务、回购与门店扩张节奏克制，穿越多个时尚周期的记录可查。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "关税退税与慈善捐赠等一次性项在业绩公告中单独披露调整后口径，投资者能还原经营利润，披露质量合格。",
+          "kind": "事实",
+          "sources": [
+            "URBN Q3 2026业绩公告"
+          ]
+        },
+        {
+          "text": "管理层持股与继任安排本次未逐项核实，标记未知；创始人年龄与继任是长期持有者应在代理声明中核对的事项。",
+          "kind": "未知",
+          "sources": []
+        },
+        {
+          "text": "创始人掌舵加无债务的保守财务是长期主义证据；继任安排与品牌创意领导层稳定性是需要持续核对的治理变量。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "风险排序：时尚失手、Anthropologie疲软扩散、关税反复、消费走弱。",
+      "claims": [
+        {
+          "text": "Anthropologie同店仅增1.7%且Q4指引约持平、markdown加深，若最大品牌转负，集团增长叙事将受损。",
+          "kind": "事实",
+          "sources": [
+            "TradingView：URBN Q3电话会"
+          ]
+        },
+        {
+          "text": "客流转负加库存增速高于销售增速，是零售业经典的边际转弱组合，假日季结果是近端验证点。",
+          "kind": "事实",
+          "sources": [
+            "TradingView：URBN Q3电话会"
+          ]
+        },
+        {
+          "text": "关税政策双向风险：退税是一次性的，未来关税若再升将直接压毛利率，供应链多元化程度需跟踪。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "监控点：各品牌同店、Nuuly订阅者净增与利润率、库存增速、调整后EPS口径、含租赁FCF。假日季同店与markdown幅度是近端验证：若Anthropologie同店转负且库存继续累积，应切换到保守情景；若Nuuly保持25%以上增长，基准情景成立。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "URBN Reports Record Q3 Sales and Profits",
+      "url": "https://www.urbn.com/blog/fy27-q3-results"
+    },
+    {
+      "title": "Barron's：Urban Outfitters Notches a Record",
+      "url": "https://www.barrons.com/articles/urban-outfitters-earnings-stock-price-a9cb990f"
+    },
+    {
+      "title": "TradingView：What URBN Said on Its Q3 Earnings Call",
+      "url": "https://www.tradingview.com/news/marketbeat:2a9a9c1f5094b:0-what-urban-outfitters-urbn-said-on-its-q3-earnings-call/"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse 人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

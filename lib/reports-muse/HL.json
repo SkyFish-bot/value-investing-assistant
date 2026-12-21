@@ -1,0 +1,429 @@
+{
+  "ticker": "HL",
+  "companyName": "Hecla Mining Company",
+  "oneLiner": "美国最大银矿商：Greens Creek是印钞机，利润表的好看程度主要由银价决定。",
+  "generatedAt": "2026-12-20T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$12.12",
+      "basis": "股价/市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$8.14B",
+      "basis": "股价/市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "13.87x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "13.87x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "PE",
+      "value": "21.27x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "TTM 营收",
+      "value": "$1.82B",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "84.1%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "营业利润率",
+      "value": "45.2%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF（TTM）",
+      "value": "$532M",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF 利润率",
+      "value": "29.2%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF（扣 SBC 后）",
+      "value": "$519M",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "ROIC",
+      "value": "29.9%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "Debt/Equity",
+      "value": "0.00",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "利息覆盖",
+      "value": "—（无显著利息支出）",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    }
+  ],
+  "financialsNote": "口径：财务指标为 SEC EDGAR XBRL 计算的 TTM（截至各公司最近财报期），股价与市值为 2026-12-14 筛选快照；EV=市值+债务-现金（不含租赁），含租赁版另列；FCF=经营现金流-资本开支，扣 SBC 版为再减股权激励。ROIC 对回购多、净现金公司可能失真，需结合正文判断。本报告由 Muse 撰写，未调用 Gemini。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "资产质量在银矿里属上乘，但买它本质上是在买银价加一个矿山期权。",
+      "claims": [
+        {
+          "text": "2026年Q3营收$3.948亿、+24.9%，持续经营净利润$1.50亿，自由现金流创纪录$1.51亿，季末现金$6.92亿。",
+          "kind": "事实",
+          "sources": [
+            "Zacks Q3 报道",
+            "Owler 电话会纪要"
+          ]
+        },
+        {
+          "text": "TTM营收增速84.1%、营业利润率45.2%，这是银价高位（Q3实现价$63.62/盎司）下的数字，不可外推。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "EV/FCF 13.9x、PE 21.3x，在银价周期高位看不贵、在中枢银价下会立刻变贵，分母风险远大于倍数风险。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "2026年3月出售Casa Berardi金矿后，公司成为纯银故事，集中度上升、分散度下降。",
+          "kind": "事实",
+          "sources": [
+            "QuantAbundance 研究"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "三座银矿，质量天差地别：一座负成本、一座中成本、一座等许可。",
+      "claims": [
+        {
+          "text": "Greens Creek（阿拉斯加）Q3产银194万盎司，全维持成本为负$3.25/盎司（靠金、锌、铅副产品抵扣），单矿FCF $1.468亿。",
+          "kind": "事实",
+          "sources": [
+            "QuantAbundance 研究"
+          ]
+        },
+        {
+          "text": "Lucky Friday（爱达荷）Q3产银127万盎司，AISC $27.68/盎司，是成本最高的主力矿。",
+          "kind": "事实",
+          "sources": [
+            "QuantAbundance 研究"
+          ]
+        },
+        {
+          "text": "Keno Hill（育空）Q3产银约96万盎司创新高，但尾矿许可容量受限，2026年Q4起被迫降产，相关许可预计2029年中才下来。",
+          "kind": "事实",
+          "sources": [
+            "Owler 电话会纪要"
+          ]
+        },
+        {
+          "text": "银占Q3金属销售69%，其余为金、锌、铅，副产品是成本优势的来源也是价格敞口的来源。",
+          "kind": "事实",
+          "sources": [
+            "QuantAbundance 研究"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "三情景本质是三种银价，矿山运营只决定斜率。",
+      "claims": [
+        {
+          "text": "保守情景$5.50–7.50：银价回落至$35–40、Keno Hill长期低产、Lucky Friday成本再升。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "基准情景$10–13：银价$50–60、年产银约1,550万盎司、AISC守住$12上下。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "乐观情景$15–19：银价$75以上、Greens Creek尾矿回收项目落地、Keno Hill许可提前。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "以上为情景区间而非买卖建议；用周期高位FCF算EV/FCF是矿业股最经典的便宜陷阱。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "情景",
+          "假设",
+          "Fair value 区间"
+        ],
+        "rows": [
+          [
+            "保守",
+            "银价$35–40、Keno Hill低产",
+            "$5.50–7.50"
+          ],
+          [
+            "基准",
+            "银价$50–60、AISC约$12",
+            "$10–13"
+          ],
+          [
+            "乐观",
+            "银价$75+、尾矿回收落地",
+            "$15–19"
+          ],
+          [
+            "现价（2026-12-14快照）",
+            "PE 21.3x、EV/FCF 13.9x",
+            "$12.12"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "基本面",
+      "summary": "现金充裕、储量寿命长，报表噪音主要来自出售资产的减记。",
+      "claims": [
+        {
+          "text": "2025年末银储量2.31亿盎司，年产约1,700万盎司后仍维持同业领先的储量寿命，约为行业平均两倍。",
+          "kind": "事实",
+          "sources": [
+            "Hecla 储量公告（SEC）"
+          ]
+        },
+        {
+          "text": "前九个月净利润含$1.837亿终止经营损失，主要是Casa Berardi出售减记，持续经营口径要分开看。",
+          "kind": "事实",
+          "sources": [
+            "Zacks Q3 报道"
+          ]
+        },
+        {
+          "text": "Casa Berardi对价最高约$6.02亿：交割现金$1.70亿+Orezone股票+$8,000万递延+最高$2.41亿或有对价，后续回款不确定。",
+          "kind": "事实",
+          "sources": [
+            "QuantAbundance 研究"
+          ]
+        },
+        {
+          "text": "2026年11月公司设立最高5,000万股的ATM增发计划并赎回优先股，高位融资对老股东是稀释信号。",
+          "kind": "事实",
+          "sources": [
+            "FlashFinance 8-K 汇总"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "矿业没有护城河，只有矿体品位与成本曲线位置。",
+      "claims": [
+        {
+          "text": "Greens Creek的高品位多金属矿体是真实资产：负AISC意味着银价腰斩它仍赚钱。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "美国与加拿大本土矿山避开了拉美矿业的政治风险，储量寿命长是稀缺性来源。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "但Lucky Friday深井开采成本高、安全事故史（2023年曾停产）说明运营风险真实存在。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Keno Hill的许可瓶颈表明：有矿不等于能产，监管是这类资产的隐形股东。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "银矿同业拼成本与储量，Hecla在北美纯银里位置靠前但不便宜。",
+      "claims": [
+        {
+          "text": "全球银需求以工业（光伏、电子）加投资为主，TAM即银价乘产量，公司是价格接受者，无定价权。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "已开发市场是年产约1,530–1,610万盎司的2026年指引产量，Greens Creek占一半以上。",
+          "kind": "事实",
+          "sources": [
+            "Zacks Q3 报道"
+          ]
+        },
+        {
+          "text": "竞争潜力判断：份额靠储量与勘探维持，公司2026年勘探投入近乎翻倍，目标是补齐每年消耗的储量。",
+          "kind": "事实",
+          "sources": [
+            "Hecla 储量公告（SEC）"
+          ]
+        },
+        {
+          "text": "贵贱判断：PE 21.3x与银矿同业约20–30x区间中部相当（口径随银价剧烈波动），不算便宜也不算离谱。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "对象",
+          "定位",
+          "PE/估值参考"
+        ],
+        "rows": [
+          [
+            "TAM",
+            "全球白银市场，价格接受者",
+            "—"
+          ],
+          [
+            "已开发市场",
+            "2026年指引产银1,530–1,610万盎司",
+            "—"
+          ],
+          [
+            "Pan American Silver",
+            "全球最大白银生产商之一",
+            "同业区间"
+          ],
+          [
+            "Coeur Mining",
+            "北美金银矿，Rochester银矿",
+            "同业区间"
+          ],
+          [
+            "Americas Gold and Silver",
+            "小市值银矿，Galena矿",
+            "同业区间"
+          ],
+          [
+            "行业PE（银矿同业）",
+            "随银价波动，约20–30x",
+            "—"
+          ],
+          [
+            "HL 本股PE",
+            "EV/FCF 13.9x",
+            "21.3x"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "职业经理人团队，资本配置近年偏纪律，ATM增发需观察用途。",
+      "claims": [
+        {
+          "text": "CEO Rob Krcmarov主导了聚焦白银的组合调整，出售Casa Berardi回笼资金降杠杆。",
+          "kind": "事实",
+          "sources": [
+            "Hecla 储量公告（SEC）"
+          ]
+        },
+        {
+          "text": "储量按$25/盎司银价的保守假设估算，技术披露口径偏谨慎。",
+          "kind": "事实",
+          "sources": [
+            "Hecla 储量公告（SEC）"
+          ]
+        },
+        {
+          "text": "高位设立ATM增发计划可能是为并购或项目储备弹药，也可能稀释每股储量，用途未明。",
+          "kind": "未知",
+          "sources": [
+            "FlashFinance 8-K 汇总"
+          ]
+        },
+        {
+          "text": "银价挂钩分红政策把股东回报与银价绑定，利益一致性形式上成立。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "盯银价、Keno Hill许可、Greens Creek品位与增发四件事。",
+      "claims": [
+        {
+          "text": "银价每跌$10，基准情景估值大致下移一个台阶，这是第一风险变量。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "Keno Hill降产持续到许可落地（预计2029年中），期间产量与单位成本都会难看。",
+          "kind": "事实",
+          "sources": [
+            "Owler 电话会纪要"
+          ]
+        },
+        {
+          "text": "Greens Creek Q3产量同比下滑靠库存发运补销售，品位与维护节奏需逐季核对。",
+          "kind": "事实",
+          "sources": [
+            "Zacks Q3 报道"
+          ]
+        },
+        {
+          "text": "ATM增发若在高位大额执行，要算每股储量与每股FCF被稀释多少。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "QuantAbundance 研究",
+      "url": "https://quantabundance.com/articles/hecla-mining-hl-explained"
+    },
+    {
+      "title": "Zacks Q3 报道",
+      "url": "https://www.zacks.com/stock/news/3039607/why-is-hecla-mining-hl-down-159-since-last-earnings-report"
+    },
+    {
+      "title": "Hecla 储量公告（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774926004103/ex_920676.htm"
+    },
+    {
+      "title": "Owler 电话会纪要",
+      "url": "https://www.owler.com/reports/hecla/hecla--hecla-mining-company-reports-earnings-resul/1793088200481"
+    },
+    {
+      "title": "FlashFinance 8-K 汇总",
+      "url": "https://flashfinanceusa.com/stock/HL/8-k-filings/"
+    }
+  ],
+  "usage": [
+    {
+      "step": "深度研究撰写（Muse 自行核实公开来源）",
+      "model": "Muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

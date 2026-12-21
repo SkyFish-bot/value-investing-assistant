@@ -1,0 +1,421 @@
+{
+  "ticker": "YOU",
+  "companyName": "Clear Secure, Inc.",
+  "oneLiner": "机场生物识别订阅龙头：850万付费会员撑起43% FCF利润率，真正的考题是TSA免费替代与提价续费。",
+  "generatedAt": "2026-12-20T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$53.13",
+      "basis": "股价/市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$6.98B",
+      "basis": "股价/市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "15.15x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "15.39x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "PE",
+      "value": "40.37x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "TTM 营收",
+      "value": "$1.06B",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "22.9%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "营业利润率",
+      "value": "26.5%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF（TTM）",
+      "value": "$458M",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF 利润率",
+      "value": "43.0%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF（扣 SBC 后）",
+      "value": "$411M",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "ROIC",
+      "value": "237.8%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "Debt/Equity",
+      "value": "0.00",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "利息覆盖",
+      "value": "—（无显著利息支出）",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    }
+  ],
+  "financialsNote": "口径：财务指标为 SEC EDGAR XBRL 计算的 TTM（截至各公司最近财报期），股价与市值为 2026-12-14 筛选快照；EV=市值+债务-现金（不含租赁），含租赁版另列；FCF=经营现金流-资本开支，扣 SBC 版为再减股权激励。ROIC 对回购多、净现金公司可能失真，需结合正文判断。本报告由 Muse 撰写，未调用 Gemini。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "生意质量高、现金流极强，但现价已为机场业务之外的第二曲线付了不少钱。",
+      "claims": [
+        {
+          "text": "2026年Q3营收$2.929亿、同比+27.8%，营业利润率28.3%，活跃CLEAR+会员850万、同比+14.5%，总会员4,670万。",
+          "kind": "事实",
+          "sources": [
+            "CLEAR Q3 2026 8-K"
+          ]
+        },
+        {
+          "text": "TTM FCF利润率43.0%、EV/FCF 15.2x，对一家营收增速约23%的订阅生意不算贵；但PE 40.4x说明利润口径下并不便宜，差额主要来自递延收入与低资本开支。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "核心不确定性不在执行，而在定价权：CLEAR+年费已涨到$219，而TSA PreCheck五年只要约$80、Touchless ID等政府免费方案在扩围。",
+          "kind": "事实",
+          "sources": [
+            "AInvest 分析"
+          ]
+        },
+        {
+          "text": "B2B的CLEAR1订金据称接近去年三倍，但公司未披露基数，收入占比仍小，现阶段只能算期权不能算第二引擎。",
+          "kind": "未知",
+          "sources": [
+            "FactorsToday 研究"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "本质是向常旅客卖“少排队”的年费订阅，机场是渠道也是房东。",
+      "claims": [
+        {
+          "text": "CLEAR+在63个机场设专用通道，生物识别核验身份后直达安检前端，年费$219、家庭成员每人$125、18岁以下免费。",
+          "kind": "事实",
+          "sources": [
+            "CLEAR Q3 2026 8-K",
+            "AInvest 分析"
+          ]
+        },
+        {
+          "text": "公司同时承办TSA PreCheck注册（63个机场+285个零售点），既赚手续费又给CLEAR+导流；Concierge等高端服务已覆盖42个机场。",
+          "kind": "事实",
+          "sources": [
+            "CLEAR Q3 2026 8-K"
+          ]
+        },
+        {
+          "text": "收入绝大部分仍来自CLEAR+订阅，单用户年化收入约$140，低于标价，说明折扣、家庭计划与航司合作价占比不低。",
+          "kind": "推断",
+          "sources": [
+            "AInvest 分析"
+          ]
+        },
+        {
+          "text": "CLEAR1面向企业与政府的身份核验是增量故事，FedRAMP等资质进展存在，但可核实的收入规模未披露。",
+          "kind": "未知",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "三情景下现价$53.13落在基准区间内，安全边际取决于续费与提价能否同时成立。",
+      "claims": [
+        {
+          "text": "保守情景$32–38：会员增速降至个位数、年费提价引发流失、TSA免费通道分流，EV/FCF压缩至约10x。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "基准情景$48–58：活跃会员保持低双位数增长、ARPU靠提价与Concierge温和提升、FCF利润率守住40%上下。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "乐观情景$68–82：CLEAR1放量成真实第二曲线、eGates降本、会员破1,100万且续费不降。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "以上为情景区间而非买卖建议；关键变量是续费率与每会员使用频次，公司披露口径有限，需持续跟踪。",
+          "kind": "未知",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "情景",
+          "假设",
+          "Fair value 区间"
+        ],
+        "rows": [
+          [
+            "保守",
+            "会员个位数增长、提价流失、免费替代分流",
+            "$32–38"
+          ],
+          [
+            "基准",
+            "会员低双位数增长、FCF利润率约40%",
+            "$48–58"
+          ],
+          [
+            "乐观",
+            "CLEAR1放量、会员破1,100万",
+            "$68–82"
+          ],
+          [
+            "现价（2026-12-14快照）",
+            "—",
+            "$53.13"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "基本面",
+      "summary": "资产负债表干净、现金转换极好，是这只股票最硬的部分。",
+      "claims": [
+        {
+          "text": "TTM营收$10.64亿、增速22.9%，营业利润率26.5%，FCF $4.58亿、扣SBC后仍有$4.11亿，SBC稀释相对克制。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "快照Debt/Equity为0、EV低于市值，说明净现金状态；Q3末现金及有价证券约$6.33亿。",
+          "kind": "事实",
+          "sources": [
+            "CLEAR Q3 2026 10-Q"
+          ]
+        },
+        {
+          "text": "递延收入约$6.04亿，订阅预收模式让现金流天然领先利润，营运资本是负的——这是订阅生意的好处。",
+          "kind": "事实",
+          "sources": [
+            "CLEAR Q3 2026 10-Q"
+          ]
+        },
+        {
+          "text": "ROIC快照高达237.8%，是净现金+轻资产把投入资本压到极低的口径失真，不可按字面理解为护城河强度。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "护城河是机场准入与品牌习惯，不是技术；准入是租来的、要续约分成的。",
+      "claims": [
+        {
+          "text": "公司向机场、零售点与航司支付收入分成，Q3约占营收14.7%，特许经营属性决定它不拥有检查站本身。",
+          "kind": "事实",
+          "sources": [
+            "AInvest 分析"
+          ]
+        },
+        {
+          "text": "63个机场的网络、航司合作与4,670万注册会员构成习惯与转换成本，新进入者复制需要逐个机场谈判。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "但TSA是规则制定者：PreCheck、Touchless ID、自动闸机都由政府主导，免费或低价替代直接侵蚀$219年费的价值感。",
+          "kind": "事实",
+          "sources": [
+            "FactorsToday 研究"
+          ]
+        },
+        {
+          "text": "生物识别数据是双刃剑，隐私诉讼与州立法是长期尾部风险，一次数据事件即可重创信任。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "机场通道里几乎无同类对手，真正的竞争来自政府免费方案与身份核验同业。",
+      "claims": [
+        {
+          "text": "身份核验市场北美规模约$35亿（2025）向2030年约$77亿增长，全球约$293亿；CLEAR的已开发市场主要是美国机场订阅这一细分。",
+          "kind": "事实",
+          "sources": [
+            "StockSentinel 研究"
+          ]
+        },
+        {
+          "text": "竞争潜力判断：机场细分渗透仍有空间（850万付费 vs 美国年旅客量级），但天花板由TSA政策与旅客付费意愿决定，B2B空间大而未证。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "贵贱判断：PE 40.4x高于身份核验同业约25–35x的常见区间（口径不一），EV/FCF 15.2x则不贵——贵在利润表、便宜在现金流，取决于信哪本账。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "对象",
+          "定位",
+          "PE/估值参考"
+        ],
+        "rows": [
+          [
+            "TAM（身份核验）",
+            "北美2025约$35亿→2030约$77亿；全球2030约$293亿",
+            "—"
+          ],
+          [
+            "已开发市场",
+            "美国机场CLEAR+订阅，850万活跃付费会员",
+            "—"
+          ],
+          [
+            "TSA PreCheck / Touchless ID",
+            "政府方案，约$80/5年或免费",
+            "非上市"
+          ],
+          [
+            "IDEMIA / Telos",
+            "PreCheck注册与生物识别承包商",
+            "非上市/小市值"
+          ],
+          [
+            "行业PE（身份核验同业）",
+            "口径不一，约25–35x",
+            "—"
+          ],
+          [
+            "YOU 本股PE",
+            "EV/FCF 15.2x",
+            "40.4x"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "创始人把破产资产做成上市公司，利益绑定强；双层股权刚落幕是治理加分项。",
+      "claims": [
+        {
+          "text": "联合创始人Caryn Seidman-Becker自2010年以不足$600万买下破产的前身资产后一直任CEO，持股约14.5%。",
+          "kind": "事实",
+          "sources": [
+            "RevenueMemo 所有权分析"
+          ]
+        },
+        {
+          "text": "20倍投票权的创始人股份已于2026年7月2日转换为一股一票，长期被诟病的控制权结构结束。",
+          "kind": "事实",
+          "sources": [
+            "RevenueMemo 所有权分析"
+          ]
+        },
+        {
+          "text": "公司有分红与回购记录、净现金运营，资本配置偏保守；但Q3曾有一笔约$3.15亿的合作方结算嵌入指引，细节披露有限。",
+          "kind": "未知",
+          "sources": [
+            "FactorsToday 研究"
+          ]
+        },
+        {
+          "text": "未发现财务造假或审计争议记录；主要治理折价来自生物识别隐私与政策依赖，而非诚信问题。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "盯四件事：续费、TSA政策、机场续约分成、CLEAR1真实收入。",
+      "claims": [
+        {
+          "text": "每会员年使用频次与粗留存若继续下滑（已有研究指出边际走弱），提价逻辑会被证伪。",
+          "kind": "未知",
+          "sources": [
+            "FactorsToday 研究"
+          ]
+        },
+        {
+          "text": "TSA若扩大免费生物识别通道或调整CLEAR运营规则，机场业务的价值主张直接受损。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "机场合同续约时分成比例上行会压缩利润率，14.7%的分成占比是关键监控线。",
+          "kind": "事实",
+          "sources": [
+            "AInvest 分析"
+          ]
+        },
+        {
+          "text": "CLEAR1若两年内仍不披露收入规模，应按纯期权估值，不为故事付费。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "CLEAR Q3 2026 8-K",
+      "url": "https://ir.clearme.com/sec-filings/all-sec-filings/content/0001856314-26-000053/0001856314-26-000053.pdf"
+    },
+    {
+      "title": "CLEAR Q3 2026 10-Q",
+      "url": "https://ir.clearme.com/sec-filings/all-sec-filings/content/0001856314-26-000055/0001856314-26-000055.pdf"
+    },
+    {
+      "title": "AInvest 分析",
+      "url": "https://www.ainvest.com/news/clears-46-point-7-million-members-are-not-the-number-that-matters-2612/"
+    },
+    {
+      "title": "FactorsToday 研究",
+      "url": "https://www.factorstoday.com/research/YOU"
+    },
+    {
+      "title": "RevenueMemo 所有权分析",
+      "url": "https://www.revenuememo.com/p/who-owns-clear"
+    },
+    {
+      "title": "StockSentinel 研究",
+      "url": "https://flash.stocksentinel.ai/research/YOU"
+    }
+  ],
+  "usage": [
+    {
+      "step": "深度研究撰写（Muse 自行核实公开来源）",
+      "model": "Muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

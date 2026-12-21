@@ -5,6 +5,7 @@ import {
   isDbConfigured,
   listStoredReports,
 } from "@/lib/db";
+import { getStaticReport, listStaticReports } from "@/lib/static-reports";
 
 export const runtime = "nodejs";
 
@@ -21,10 +22,12 @@ export async function GET(req: Request) {
   // 无 ticker：返回已存档报告列表（报告库）
   if (!ticker) {
     if (!isDbConfigured()) {
-      return NextResponse.json({ status: "ok", dbConfigured: false, reports: [] });
+      return NextResponse.json({ status: "ok", dbConfigured: false, reports: listStaticReports() });
     }
     try {
-      const reports = await listStoredReports();
+      const dbReports = await listStoredReports();
+      const seen = new Set(dbReports.map((r: { ticker: string }) => r.ticker));
+      const reports = [...dbReports, ...listStaticReports().filter((r) => !seen.has(r.ticker))].sort((a, b) => a.ticker.localeCompare(b.ticker));
       return NextResponse.json({ status: "ok", dbConfigured: true, reports });
     } catch (err) {
       const detail = err instanceof Error ? err.message : String(err);
@@ -41,11 +44,12 @@ export async function GET(req: Request) {
     );
   }
   if (!isDbConfigured()) {
+    const staticReport = getStaticReport(ticker);
     return NextResponse.json({
       status: "ok",
       dbConfigured: false,
-      report: null,
-      versions: [],
+      report: staticReport,
+      versions: staticReport ? [staticReport.generatedAt] : [],
     });
   }
   try {
@@ -53,11 +57,12 @@ export async function GET(req: Request) {
       getLatestReportFromDb(ticker),
       getReportVersionsFromDb(ticker),
     ]);
+    const finalReport = report ?? getStaticReport(ticker);
     return NextResponse.json({
       status: "ok",
       dbConfigured: true,
-      report,
-      versions,
+      report: finalReport,
+      versions: versions.length ? versions : finalReport ? [finalReport.generatedAt] : [],
     });
   } catch (err) {
     const detail = err instanceof Error ? err.message : String(err);

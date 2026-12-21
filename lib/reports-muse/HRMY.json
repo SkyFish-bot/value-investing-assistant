@@ -1,0 +1,393 @@
+{
+  "ticker": "HRMY",
+  "companyName": "Harmony Biosciences Holdings, Inc.",
+  "oneLiner": "单品 WAKIX 撑起近 10 亿美元营收的盈利孤儿药公司，估值便宜但 2027 年 2 月专利裁决与 orexin 新药竞争是两道生死题。",
+  "generatedAt": "2026-12-20T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$34.38",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$2.02B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "企业价值 EV",
+      "value": "$1.42B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "4.39x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "4.40x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "PE（TTM）",
+      "value": "11.30x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收（TTM）",
+      "value": "$989M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "19.8%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营业利润率",
+      "value": "22.2%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "自由现金流（TTM）",
+      "value": "$323M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "FCF利润率",
+      "value": "32.6%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC",
+      "value": "35.8%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "资产负债率口径 D/E",
+      "value": "0.158",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "利息覆盖倍数",
+      "value": "17.0x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    }
+  ],
+  "financialsNote": "财务指标为 SEC EDGAR XBRL 计算的 TTM 口径（截至 2026-09-30），股价与市值为 2026-12-14 筛选快照；EV 默认不含经营租赁，含租赁版单列。ROIC 为 NOPAT/投入资本，投入资本被回购或周期利润扭曲时需谨慎。报告由 Muse 人工研究成文，未使用 Gemini。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "现金流很强、股价很便宜，但便宜的原因是单品依赖加专利悬崖，关键看 2027 年 2 月禁令裁决。",
+      "claims": [
+        {
+          "text": "TTM 营收约 $989M、FCF $323M、FCF 利润率 32.7%，EV/FCF 仅 4.39x、PE 11.3x，在盈利生物科技里属于明显低估区。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "全部收入几乎来自一款发作性睡病药 WAKIX（pitolisant），2026 年指引 $1.0–1.04B，Q3 净收入 $268.9M、同比 +12%，平均用药患者约 9,350 人。",
+          "kind": [
+            "Nasdaq HRMY 分析"
+          ],
+          "sources": []
+        },
+        {
+          "text": "公司称专利保护可延至 2030 年 3 月，但仿制药厂商 AET、Sandoz 正在挑战专利，初步禁令听证定于 2027 年 1 月 26 日、裁决不晚于 2 月 14 日，这是近端最大的二元风险。",
+          "kind": [
+            "Breakout Biotech HRMY 分析"
+          ],
+          "sources": []
+        },
+        {
+          "text": "武田 orexin 激动剂 Orzeyful 已于 2026 年 8 月获批上市，是疗效更强的新机制竞品；WAKIX 处方是否被分流，要看 2026 年底起的处方数据。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "用分诊视角看：指标不像一次性——营收、患者数、FCF 连续多年增长；真正的折价来自未来事件而非当前数据失真，这与 NRIX、PAYS 那类一次性利润完全不同。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "生意简单：一款非管制类口服药，卖给约一万名发作性睡病患者，靠专科销售团队和患者支持服务变现。",
+      "claims": [
+        {
+          "text": "WAKIX 是组胺 H3 受体拮抗剂/反向激动剂，治疗成人及儿童发作性睡病的日间过度嗜睡与猝倒，2026 年 2 月新增儿童猝倒适应症。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "它最大的卖点是唯一非管制（non-scheduled）发作性睡病药物，医生开方和患者续方都避开了 oxybate 与兴奋剂的管制流程与污名。",
+          "kind": [
+            "Walnut HRMY 概览"
+          ],
+          "sources": []
+        },
+        {
+          "text": "管线包括缓释改良剂型 pitolisant GR（2027 年 4 月 1 日 PDUFA，可直接以治疗剂量起步免滴定，专利延至 2044 年）和一期 orexin 激动剂 BP-205。",
+          "kind": [
+            "Breakout Biotech HRMY 分析"
+          ],
+          "sources": []
+        },
+        {
+          "text": "收入结构极端集中：WAKIX 占营收近 100%，任何专利、支付方或竞品冲击都会直接打穿利润表，没有第二曲线对冲。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "现价 $34.38 对应每股 FCF 约 $5.50，市场已按专利提前失守定价了大半；下行保护来自逾 10 亿美元现金。",
+      "claims": [
+        {
+          "text": "保守情景 $20–26：假设 2027 年禁令被拒、仿制药在 2027–2028 年上市，WAKIX 收入快速萎缩，估值主要靠账上逾 $1.05B 现金与投资（2026-09-30）加残值。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "基准情景 $38–48：假设禁令获准、独占延至 2030 年前后，WAKIX 年收入维持 $1.0–1.2B、FCF 约 $300M/年，按 8–10 倍 FCF 加净现金定价。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "乐观情景 $55–70：假设 GR 剂型顺利切换延长专利寿命、orexin 竞品分流有限且 BP-205 数据积极，市场愿给 12 倍以上 FCF。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "现价位于保守与基准之间偏下：赔率取决于 2027 年 2 月裁决的胜率判断，本报告不给买卖建议。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "基本面",
+      "summary": "罕见病药的典型好账：高毛利、轻资产、强现金转化，杠杆低。",
+      "claims": [
+        {
+          "text": "TTM 营业利润率 22.2%、ROIC 35.8%，D/E 仅 0.158、利息覆盖 17.0x，资产负债表干净，现金及投资逾 $1.05B。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "营收增速 TTM +19.8%，但 Q3 单季降至 +12% 且低于预期、成本涨得更快，增长边际放缓是股价承压的直接原因。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "新的仿制药授权分成使产品成本升至约营收的 30%，毛利率中枢下移，后续要盯净价与分成比例变化。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "SBC 后 FCF 约 $285M，股权激励稀释可控，现金流质量高于多数同市值生物科技。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "费用端要盯销售与研发投入：为 GR 上市与 BP-205 推进，2026 年成本增速快于收入，若收入放缓而费用不收，营业利润率会从 22% 继续下探。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "护城河是专利加非管制定位加专科渠道，宽度中等、但有明确到期日。",
+      "claims": [
+        {
+          "text": "专利组合若守住，独占到 2030 年 3 月；GR 剂型专利延至 2044 年，是把护城河往后推的保险，但切换率未经验证。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "非管制属性是真实的渠道优势：睡眠专科医生开 WAKIX 不需要管制药登记流程，患者依从性与续方便利性更好。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "约 9,350 名在治患者与支付方覆盖、患者支持项目构成转换成本，但规模远小于 Jazz 的 oxybate 患者池。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "护城河不来自品牌或网络效应，专利一旦被攻破，仿制药可快速复制，届时只剩渠道残值。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "支付方覆盖是隐形护城河的一部分：罕见病药一旦进入主要支付方目录并建立事前授权流程，仿制药即使上市也要重新走一遍覆盖谈判，切换不会一夜完成。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "市场约 41 亿美元且在扩容，但 orexin 新机制正在重写竞争格局，Harmony 是被挑战的一方。",
+      "claims": [
+        {
+          "text": "发作性睡病治疗市场 2025 年约 $4.12B，预计 2035 年达 $9.31B；美国市场 2026 年约 $2.87B、年增约 6.8%，已开发市场主要被 oxybate 与 WAKIX 分割。",
+          "kind": [
+            "Emergen Research 美国发作性睡病市场"
+          ],
+          "sources": []
+        },
+        {
+          "text": "Jazz 的 Xywav Q3 2026 销售 $483M、在治患者 17,550 人，是品类龙头；Alkermes 旗下 Lumryz 为每晚一次 oxybate，与 WAKIX 错位竞争。",
+          "kind": [
+            "Nasdaq Jazz Q3 2026 要点"
+          ],
+          "sources": []
+        },
+        {
+          "text": "武田 Orzeyful 是首个 orexin-2 激动剂，分析师预期峰值销售 $1–2B；Axsome、Alkermes、礼来均有 orexin 管线跟进，Harmony 的 BP-205 还在一期，明显落后。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "结论：竞争潜力在 orexin 阵营而非 Harmony；HRMY 的 PE 11.3x 远低于成熟同业的常见倍数（行业平均 PE 无统一公开口径，标未知），便宜但便宜有原因——专利与机制双重折价。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "规模/对手",
+          "对 HRMY 的含义"
+        ],
+        "rows": [
+          [
+            "全球 TAM",
+            "2025 年约 $4.12B → 2035 年约 $9.31B",
+            "市场在扩容，不是零和萎缩"
+          ],
+          [
+            "已开发市场",
+            "美国 2026 年约 $2.87B",
+            "WAKIX 年销约 $1.0B，占美国市场约三分之一"
+          ],
+          [
+            "Jazz（Xywav）",
+            "Q3 销售 $483M，患者 17,550 人",
+            "龙头，管制药，与 WAKIX 错位"
+          ],
+          [
+            "武田 Orzeyful",
+            "2026 年 8 月获批，峰值预期 $1–2B",
+            "新机制正面冲击，需盯处方分流"
+          ],
+          [
+            "Alkermes（Lumryz）",
+            "每晚一次 oxybate",
+            "便利性升级的 oxybate 竞品"
+          ],
+          [
+            "行业平均 PE",
+            "未知（无统一公开口径）",
+            "—"
+          ],
+          [
+            "HRMY PE",
+            "11.3x（TTM）",
+            "显著低于成熟同业，含专利折价"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "商业化执行扎实、指引兑现记录尚可，未见诚信红旗；但资本配置偏保守。",
+      "claims": [
+        {
+          "text": "公司 2017 年从 Bioprojet 授权引进 pitolisant、2019 年在美国上市，把单品做到年销 10 亿美元量级，商业化能力已验证。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "2026 年多次重申 $1.0–1.04B 指引，Q2 患者净增约 450 人为历史次高，Q3 放缓后仍未下调指引。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "账上逾 $1.05B 现金尚未见大额并购或回购公告，管线投入以 GR 与 BP-205 为主，资本配置是否进取标未知。",
+          "kind": "未知",
+          "sources": []
+        },
+        {
+          "text": "未检索到财务造假、SEC 调查或高管异常离职等公开负面记录；此项为检索结论而非保证。",
+          "kind": "未知",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "未来 6 个月有三个可验证的时间点，盯住它们比盯股价有用。",
+      "claims": [
+        {
+          "text": "2027 年 1 月 26 日禁令听证、2 月 14 日前裁决：禁令被拒意味着仿制药可能 2027 年上市，是最大的价值变量。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Orzeyful 上市后 WAKIX 的季度净增患者数：若从约 400 人/季明显掉头，说明机制替代真实发生。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "2027 年 4 月 1 日 pitolisant GR 的 PDUFA 与上市后切换率，决定专利保险是否生效。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "BP-205 一期数据与现金用途公告，决定 2030 年后还有没有故事。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "股价对事件的敏感度本身是风险：裁决与处方数据公布前后波动会很大，仓位管理应按二元事件而非普通成长股处理。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nasdaq：HRMY 股价与 WAKIX 增长分析",
+      "url": "https://www.nasdaq.com/articles/hrmy-stock-gains-276-six-months-there-more-room-growth"
+    },
+    {
+      "title": "Breakout Biotech：HRMY pitolisant GR 与专利分析",
+      "url": "https://www.breakoutbiotechstocks.com/news/hrmy-pitolisant-gr-reformulation-pdufa-analysis"
+    },
+    {
+      "title": "Emergen Research：美国发作性睡病治疗市场",
+      "url": "https://www.emergenresearch.com/industry-report/us-narcolepsy-therapeutics-market"
+    },
+    {
+      "title": "Nasdaq：Jazz Q3 2026 业绩要点",
+      "url": "https://www.nasdaq.com/articles/jazz-pharmaceuticals-q3-earnings-call-highlights"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse 人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

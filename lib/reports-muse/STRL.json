@@ -1,0 +1,443 @@
+{
+  "ticker": "STRL",
+  "companyName": "Sterling Infrastructure, Inc.",
+  "oneLiner": "数据中心地基与电气承包商：订单近80亿美元口径，增长真实但客户与周期高度集中。",
+  "generatedAt": "2026-12-20T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$286.34",
+      "basis": "股价/市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$8.73B",
+      "basis": "股价/市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "18.27x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "18.42x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "PE",
+      "value": "15.76x",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "TTM 营收",
+      "value": "$4.31B",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "93.1%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "营业利润率",
+      "value": "18.2%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF（TTM）",
+      "value": "$471M",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF 利润率",
+      "value": "10.9%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "FCF（扣 SBC 后）",
+      "value": "$439M",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "ROIC",
+      "value": "43.2%",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "Debt/Equity",
+      "value": "0.06",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    },
+    {
+      "label": "利息覆盖",
+      "value": "—（无显著利息支出）",
+      "basis": "EDGAR TTM 截至 2026-09-30"
+    }
+  ],
+  "financialsNote": "口径：财务指标为 SEC EDGAR XBRL 计算的 TTM（截至各公司最近财报期），股价与市值为 2026-12-14 筛选快照；EV=市值+债务-现金（不含租赁），含租赁版另列；FCF=经营现金流-资本开支，扣 SBC 版为再减股权激励。ROIC 对回购多、净现金公司可能失真，需结合正文判断。本报告由 Muse 撰写，未调用 Gemini。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "执行力一流的周期成长股，现价已计入多年高增长，容错率低。",
+      "claims": [
+        {
+          "text": "2026年Q3营收$15.64亿、+127%（内生约+70%），净利润$2.149亿、+133%，全年指引上调至营收$46.3–47.3亿。",
+          "kind": "事实",
+          "sources": [
+            "Sterling Q3 2026 业绩公告（SEC）"
+          ]
+        },
+        {
+          "text": "已签订单$41.4亿、+61%，含未签约中标的合并订单$61.4亿，含设计中后续期次的在谈工作量近$80亿。",
+          "kind": "事实",
+          "sources": [
+            "Sterling Q3 2026 业绩公告（SEC）"
+          ]
+        },
+        {
+          "text": "现价$286.34对应PE 15.8x、EV/FCF 18.3x；按2026年调整后EPS指引约$21.8算约13x，便宜的前提是指引利润不是峰值。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "TTM营收增速93.1%含并购与周期双重放大，不可外推为常态增速。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "给数据中心和芯片厂做场地开发与电气施工，卖的是工期与确定性。",
+      "claims": [
+        {
+          "text": "E-Infrastructure分部占Q3营收约83%（$13.0亿、+212%），其中场地开发内生增长133%，并购的CEC电气业务贡献$4.256亿。",
+          "kind": "事实",
+          "sources": [
+            "BenchmarkAI 研究"
+          ]
+        },
+        {
+          "text": "CEC于2025年9月1日收购，2026年营收有望破$10亿，半导体是其最大终端市场，数据中心次之。",
+          "kind": "事实",
+          "sources": [
+            "BenchmarkAI 研究"
+          ]
+        },
+        {
+          "text": "其余业务为交通基础设施与住宅建筑解决方案，占比已降至次要位置。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "2026年6月收购Stone Ridge、12月宣布收购Birdsong，扩张仍在继续，整合节奏快。",
+          "kind": "事实",
+          "sources": [
+            "Zacks 行业报道"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "三情景跨度极大，因为利润基数正处周期陡坡。",
+      "claims": [
+        {
+          "text": "保守情景$170–220：hyperscaler资本开支2027–28年见顶回落、未签约订单转化不及预期、利润率回落至中双位数。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "基准情景$280–350：管理层20–30%内生利润增长框架兑现两到三年、订单转化顺畅。",
+          "kind": "推断",
+          "sources": [
+            "Deepval 研究"
+          ]
+        },
+        {
+          "text": "乐观情景$400–500：数据中心与半导体建设长周期延续、电气业务协同超预期、估值倍数扩张。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "以上为情景区间而非买卖建议；股价2026年内曾冲高后腰斩，预期差交易属性很强。",
+          "kind": "事实",
+          "sources": [
+            "Deepval 研究"
+          ]
+        }
+      ],
+      "table": {
+        "headers": [
+          "情景",
+          "假设",
+          "Fair value 区间"
+        ],
+        "rows": [
+          [
+            "保守",
+            "AI资本开支见顶、订单转化不及预期",
+            "$170–220"
+          ],
+          [
+            "基准",
+            "20–30%利润增长兑现2–3年",
+            "$280–350"
+          ],
+          [
+            "乐观",
+            "建设长周期延续、倍数扩张",
+            "$400–500"
+          ],
+          [
+            "现价（2026-12-14快照）",
+            "PE 15.8x、EV/FCF 18.3x",
+            "$286.34"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "基本面",
+      "summary": "利润与现金流都强，但应收账款增速是黄灯。",
+      "claims": [
+        {
+          "text": "TTM营收$43.1亿、营业利润率18.2%、ROIC 43.2%，对承包商是极高水平，含周期与并购红利。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "2026年前九个月经营现金流$4.271亿、资本开支$1.155亿，现金转换强于多数承包商。",
+          "kind": "事实",
+          "sources": [
+            "BenchmarkAI 研究"
+          ]
+        },
+        {
+          "text": "应收账款较2025年末增约145%，现金转换率从116%降至85%（对净利润），高速增长在占用营运资本。",
+          "kind": "事实",
+          "sources": [
+            "Jeewan Khadka 研究"
+          ]
+        },
+        {
+          "text": "资产负债表接近净现金（债务约$9,500万、现金约$2.17亿），快照Debt/Equity 0.06。",
+          "kind": "事实",
+          "sources": [
+            "Elendil Labs 分析"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "区域施工能力与客户关系构成软壁垒，无结构性护城河。",
+      "claims": [
+        {
+          "text": "场地开发是区域性生意，设备、班组与许可经验形成局部规模优势，但全国性对手可进入。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "与hyperscaler及开发商的框架关系、在谈近$80亿工作量构成短期能见度壁垒。",
+          "kind": "推断",
+          "sources": [
+            "Sterling Q3 2026 业绩公告（SEC）"
+          ]
+        },
+        {
+          "text": "场地+电气一体化投标是差异化，CEC并购正是为此；协同效果仍在验证期。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "周期下行时第一期场地工程是最先被砍的支出，业务的周期弹性高于电气与运维类承包商。",
+          "kind": "推断",
+          "sources": [
+            "Deepval 研究"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "对手更大更分散，Sterling赢在纯度与增速，输在客户集中。",
+      "claims": [
+        {
+          "text": "美国数据中心建设年化规模约$850亿量级且同比高增，TAM随hyperscaler资本开支浮动。",
+          "kind": "事实",
+          "sources": [
+            "Vestick 公司分析"
+          ]
+        },
+        {
+          "text": "已开发市场是近$80亿在谈工作量，其中约95%的E-Infrastructure机会来自数据中心、半导体与先进制造。",
+          "kind": "事实",
+          "sources": [
+            "Sterling Q3 2026 业绩公告（SEC）"
+          ]
+        },
+        {
+          "text": "竞争潜力判断：份额提升靠并购与产能，客户集中于少数hyperscaler是双刃剑。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "贵贱判断：PE 15.8x低于承包商同业约18–25x的常见区间（口径不一），相对便宜；但增速与利润率都处高位，横向便宜含周期折价。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "对象",
+          "定位",
+          "PE/估值参考"
+        ],
+        "rows": [
+          [
+            "TAM",
+            "美国数据中心建设年化约$850亿量级",
+            "—"
+          ],
+          [
+            "已开发市场",
+            "在谈工作量近$80亿，已签$41.4亿",
+            "—"
+          ],
+          [
+            "Quanta Services (PWR)",
+            "电网承包龙头，订单$637亿",
+            "约54x"
+          ],
+          [
+            "EMCOR (EME)",
+            "电气机械承包",
+            "约18.5x"
+          ],
+          [
+            "Comfort Systems (FIX)",
+            "暖通电气承包",
+            "约23.7x"
+          ],
+          [
+            "IES Holdings (IESC)",
+            "数据中心电气承包",
+            "约13.3x"
+          ],
+          [
+            "行业PE（承包商同业）",
+            "口径不一，约18–25x",
+            "—"
+          ],
+          [
+            "STRL 本股PE",
+            "EV/FCF 18.3x",
+            "15.8x"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "CEO转型成功、指引屡次上调，但内部人卖出与宣传风格需打折看。",
+      "claims": [
+        {
+          "text": "CEO Joe Cutillo自2017年执掌，把公司从公路承包转型为数据中心场地与电气承包，EPS六年复合增速约48%。",
+          "kind": "事实",
+          "sources": [
+            "Deepval 研究"
+          ]
+        },
+        {
+          "text": "Cutillo于2026年3–4月按10b5-1计划卖出约20万股（$408–498区间），股价大跌后未见内部人买入。",
+          "kind": "事实",
+          "sources": [
+            "Deepval 研究"
+          ]
+        },
+        {
+          "text": "公司年内回购$1.07亿、剩余授权$2.67亿，资本回报有实际行动。",
+          "kind": "事实",
+          "sources": [
+            "Deepval 研究"
+          ]
+        },
+        {
+          "text": "管理层对未签约订单的表述偏乐观（“这些都会发生”），阅读订单口径时应区分已签与未签。",
+          "kind": "推断",
+          "sources": [
+            "Elendil Labs 分析"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "盯未签约订单转化、应收账款、客户资本开支与政策四件事。",
+      "claims": [
+        {
+          "text": "已签订单环比降4.5%至$41.4亿，签约/消耗比0.9x，是Q3最弱的光学指标。",
+          "kind": "事实",
+          "sources": [
+            "Jeewan Khadka 研究"
+          ]
+        },
+        {
+          "text": "$20亿未签约中标若转化延迟，2027年增长框架要下修。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "得州数据中心许可政策与地方反对声浪是真实变量，CEC总部与最大增长区域都在得州。",
+          "kind": "事实",
+          "sources": [
+            "Deepval 研究"
+          ]
+        },
+        {
+          "text": "应收账款若继续快于营收增长，利润质量与现金转换要重新评估。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sterling Q3 2026 业绩公告（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000122/a20261028ex991earningsrele.htm"
+    },
+    {
+      "title": "Sterling Q3 2026 10-Q（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000125/strl-20260930.htm"
+    },
+    {
+      "title": "Zacks 行业报道",
+      "url": "https://www.zacks.com/stock/news/3046178/buy-2-top-ranked-engineering-rd-services-stocks-to-enhance-returns"
+    },
+    {
+      "title": "BenchmarkAI 研究",
+      "url": "https://www.benchmarkai.app/research/names/strl/2026-11-02/sources?publication=2026-11-02-d819d49d1103cee689f022b02587511f595ccbc0f4d54339757dc8cefb9dfe69%7Eresearch&report=r-44e1759b8f99"
+    },
+    {
+      "title": "Deepval 研究",
+      "url": "https://www.deepval.co/stock/STRL"
+    },
+    {
+      "title": "Jeewan Khadka 研究",
+      "url": "https://www.jeewankhadka.com/pages/strl.html"
+    }
+  ],
+  "usage": [
+    {
+      "step": "深度研究撰写（Muse 自行核实公开来源）",
+      "model": "Muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}
