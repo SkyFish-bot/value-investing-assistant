@@ -1,0 +1,353 @@
+{
+ "ticker": "GOLF",
+ "companyName": "Acushnet Holdings Corp.",
+ "oneLiner": "Titleist与FootJoy是真品牌护城河，但增速只有个位数、杠杆偏高，DCF下现价约为估值的1.9倍。",
+ "generatedAt": "2026-12-21T12:00:00.000Z",
+ "financials": [
+  {
+   "label": "股价",
+   "value": "$84.59",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "市值",
+   "value": "$4.84B",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "企业价值 EV",
+   "value": "$5.69B",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF",
+   "value": "23.90x",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF（含租赁）",
+   "value": "23.90x",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "PE（TTM）",
+   "value": "21.94x",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "营收（TTM）",
+   "value": "$2.70B",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "营收增速（TTM同比）",
+   "value": "6.8%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "营业利润率",
+   "value": "13.3%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "自由现金流（TTM）",
+   "value": "$238M",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "扣SBC后FCF（TTM）",
+   "value": "$207M",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "FCF利润率",
+   "value": "8.8%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC",
+   "value": "16.2%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC（含租赁）",
+   "value": "15.6%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "D/E",
+   "value": "0.984",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "利息覆盖倍数",
+   "value": "—（利息支出缺失/极低）",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  }
+ ],
+ "financialsNote": "财务指标为 SEC EDGAR XBRL 计算的 TTM 口径（截至 2026-09-30），股价与市值为 2026-12-14 筛选快照；EV 默认不含经营租赁，含租赁版单列。DCF 为 Garden Stage 模型（WACC 8.5%、永续增长2%、30%安全边际），基数用扣SBC后TTM FCF。报告由 Muse 人工研究成文，未使用 Gemini，不构成买卖建议。",
+ "sections": [
+  {
+   "dimension": "核心结论",
+   "summary": "品牌生意优质，但现价为DCF估值约1.9倍，安全边际为负，贵在确定性溢价。",
+   "claims": [
+    {
+     "text": "TTM营收27.0亿美元、增速6.8%，FCF 2.38亿美元、FCF利润率仅8.8%，PE 21.9倍、EV/FCF 23.9倍。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "D/E高达0.98，是本组杠杆最高者之一，EV比市值高出约8.6亿美元，股权价值被债务稀释。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "2026年指引营收26.5–26.75亿美元、固定汇率增速3.3–4.2%，且含约3,000万美元关税退款净收益。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "Titleist球是利润池核心：消耗品属性加职业巡回赛背书，使其更接近品牌消费品而非周期制造，估值溢价主要来自这里。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": null
+  },
+  {
+   "dimension": "生意与产品",
+   "summary": "卖给认真打球的人：Titleist球与杆、FootJoy鞋服、配件，渠道以球场专卖店与专业零售为主。",
+   "claims": [
+    {
+     "text": "Q3净销售6.492亿美元、固定汇率降0.6%；Titleist器材增1.2%，球类增4.0%，FootJoy降7.1%，配件降9.0%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "前九月销售增6.3%（固定汇率），Titleist器材增9.9%是主力，FootJoy与配件拖后腿。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "消费属性决定其周期：高尔夫参与度、天气、企业与高端消费景气都会传导到订单。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "FootJoy的下滑若是份额流失而非周期，集团增长将被单腿化，届时个位数增速都难以维持。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": null
+  },
+  {
+   "dimension": "股价与估值",
+   "summary": "Garden Stage DCF估值$44.78，70%安全边际价$31.35；现价$84.59为估值的1.89倍，高于估值、高于70%价。",
+   "claims": [
+    {
+     "text": "DCF口径（lib/dcf.ts）：WACC 8.5%、永续增长2%、前5年FCF增速3.4%（营收增速推导钳制）、后5年减半，基数用扣SBC后TTM FCF，净债务=EV-市值。估值$44.78，70%价$31.35，现价/估值=1.89，现价高于估值、高于70%安全边际价。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "保守情景$31.95：增速减半、WACC升至9.5%；基准情景$44.78：模型原参数；乐观情景$63.41：增速上浮50%（上限12%）、WACC降至7.5%。三情景均为假设驱动，不是预测。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "周期提示：高尔夫参与度处于高位且含关税退款，FCF基数可能高于中枢。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "本节只给估值区间与安全边际位置，不给买卖建议；是否行动取决于投资者自己的周期判断与仓位纪律。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": null
+  },
+  {
+   "dimension": "基本面",
+   "summary": "盈利质量中上：毛利率近50%，但FCF转化率只有调整后EBITDA的40–50%。",
+   "claims": [
+    {
+     "text": "Q3毛利率49.6%、同比升110个基点，FootJoy提价与鞋类结构改善贡献利润率。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "公司指引FCF转化率约40–50%，资本开支约9,500万美元，制造属性决定现金转化不如轻资产品牌。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "ROIC 16.2%尚可，但含关税退款与周期高位参与度，中枢水平需打折。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "杠杆是估值折价的放大器：EV/FCF 23.9倍与PE 21.9倍的差距正来自净债务，去杠杆速度直接决定股权价值释放。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": null
+  },
+  {
+   "dimension": "护城河",
+   "summary": "护城河是品牌与职业巡回赛心智：Pro V1在巡回赛的统治地位是几十年积累的。",
+   "claims": [
+    {
+     "text": "Titleist球在职业与业余高端市场的心智份额极难复制，球是消耗品、复购稳定。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "球场渠道与 fitting 服务网络构成线下壁垒，电商难以完全替代。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "但球杆与鞋服面对Callaway、TaylorMade、Nike、Adidas等强敌，FootJoy份额正被侵蚀（Q3降7.1%）。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "关税退款约3,000万美元占调整后EBITDA约6%，剔除后2026年盈利增速明显放缓，基数质量需打折。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": null
+  },
+  {
+   "dimension": "竞争矩阵",
+   "summary": "市场成熟、增速天花板低；相对消费品牌同行不便宜，确定性溢价已计入。",
+   "claims": [
+    {
+     "text": "高尔夫装备是成熟市场，总量随参与人口缓慢增长，TAM扩张有限（具体规模口径不一，未知）。",
+     "kind": "未知",
+     "sources": []
+    },
+    {
+     "text": "竞争者：Callaway、TaylorMade、Ping、Mizuno及运动巨头的鞋服线；行业平均PE无统一口径，标未知。",
+     "kind": "未知",
+     "sources": []
+    },
+    {
+     "text": "本股PE 21.9倍对个位数增速的消费制造股偏高，EV/FCF 23.9倍更说明现金流口径下不便宜。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "品牌竞争的胜负手在职业巡回赛与球场渠道的心智占有，这类资产积累以十年计，短期价格战难以改变格局。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": {
+    "headers": [
+     "项目",
+     "内容"
+    ],
+    "rows": [
+     [
+      "总潜在市场",
+      "全球高尔夫装备（成熟市场，规模口径不一，未知）"
+     ],
+     [
+      "已开发市场",
+      "年销售约26.5亿美元，Titleist器材占约2/3"
+     ],
+     [
+      "主要竞争者",
+      "Callaway、TaylorMade、Ping、Nike/Adidas鞋服"
+     ],
+     [
+      "行业平均PE",
+      "未知"
+     ],
+     [
+      "本股PE",
+      "21.94x"
+     ],
+     [
+      "结论",
+      "竞争潜力有限；相对同行偏贵"
+     ]
+    ]
+   }
+  },
+  {
+   "dimension": "管理层与诚信",
+   "summary": "管理层经营稳健、指引透明；杠杆与股东回报之间的平衡是治理观察点。",
+   "claims": [
+    {
+     "text": "全年指引维持销售、收窄EBITDA至区间上沿，Q4隐含EBITDA亏损也如实披露，口径坦率。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "季度股息0.26美元，在D/E近1的情况下仍持续分红回购，需看去杠杆速度。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "ERP系统切换造成配件业务短期扰动，执行风险已实际发生过一次。",
+     "kind": "事实",
+     "sources": []
+    }
+   ],
+   "table": null
+  },
+  {
+   "dimension": "风险与监控点",
+   "summary": "风险排序：高尔夫参与度回落、FootJoy持续失血、杠杆下的利率与关税成本。",
+   "claims": [
+    {
+     "text": "监控点一：Titleist球的量价与Pro V1换代周期，这是利润池核心。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "监控点二：FootJoy能否止跌，连续下滑说明品牌在鞋服的竞争力在流失。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "监控点三：净债务下降速度与关税政策，退款是一次性的、成本是持续的。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "高尔夫参与度在疫情后高位平台期已持续数年，若新参与者留存不及预期，器材替换周期将拉长。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": null
+  }
+ ],
+ "sources": [
+  {
+   "title": "Acushnet Q3 2026电话会纪要",
+   "url": "https://www.nasdaq.com/articles/acushnet-holdings-golf-q3-2026-earnings-call-transcript"
+  },
+  {
+   "title": "Acushnet Q3业绩解读",
+   "url": "https://www.nasdaq.com/articles/what-acushnet-golf-said-its-q3-earnings-call"
+  }
+ ],
+ "usage": [
+  {
+   "step": "Muse 人工研究成文",
+   "model": "muse",
+   "promptTokens": 0,
+   "outputTokens": 0,
+   "estimatedCostUsd": 0
+  }
+ ],
+ "totalEstimatedCostUsd": 0
+}

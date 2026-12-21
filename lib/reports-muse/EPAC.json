@@ -1,0 +1,296 @@
+{
+  "ticker": "EPAC",
+  "companyName": "Enerpac Tool Group Corp",
+  "oneLiner": "高压液压工具隐形冠军：20%营业利润率加并购扩张，估值已接近DCF中枢，好生意但不便宜。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价/市值",
+      "value": "$35.9 / $1.84B",
+      "basis": "EDGAR TTM，截至2026-08-31；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "TTM营收/增速",
+      "value": "$0.65B / 5.7%",
+      "basis": "EDGAR TTM，截至2026-08-31；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "营业利润率/FCF利润率",
+      "value": "19.8% / 20.0%",
+      "basis": "EDGAR TTM，截至2026-08-31；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "TTM FCF",
+      "value": "$130M",
+      "basis": "EDGAR TTM，截至2026-08-31；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "EV/FCF（不含/含租赁）",
+      "value": "14.28x / 14.58x",
+      "basis": "EDGAR TTM，截至2026-08-31；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "PE",
+      "value": "20.53x",
+      "basis": "EDGAR TTM，截至2026-08-31；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "ROIC（不含/含租赁）",
+      "value": "20.9% / 19.4%",
+      "basis": "EDGAR TTM，截至2026-08-31；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "D/E / 利息覆盖",
+      "value": "0.425 / —",
+      "basis": "EDGAR TTM，截至2026-08-31；股价/市值2026-12-14快照"
+    }
+  ],
+  "financialsNote": "数字来自EDGAR TTM快照（截至2026-08-31，股价市值2026-12-14）；DCF按lib/dcf.ts Garden Stage公式，估值仅供参考、非买卖建议。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "质量过硬，价格也已反映质量。",
+      "claims": [
+        {
+          "text": "FY2026营收$652M创纪录、营业利润率约20%、FCF约$120M，PE 20.5x、EV/FCF 14.3x。把数字放在一起看：20%营业利润率、约20%FCF利润率在工业工具里属第一梯队，PE 20.5x也是为质量付费的价格，DCF与现价重合说明市场定价并不离谱。增量来自SFE并表与协同：若FY2027指引兑现且毛利率企稳，每股FCF将上一个台阶，当前价格的安全边际会被增长补出来；若整合不顺或工业周期转弱，高倍数会先压缩。研究重点是SFE收入协同的证据、EMEA服务业务止跌信号，以及Cortland Biomedical能否保持20%+增长。长期画像是利基龙头靠并购滚雪球，成败在资本配置纪律而非单年周期。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "2026年10月以约$472M收购SFE Group，FY2027指引营收$825–845M。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "DCF估值与现价几乎重合，安全边际主要靠并购协同兑现。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "这类工具的购买决策由安全与停机成本驱动：一次事故或延误的损失远高于工具差价，因此客户对品牌溢价不敏感，这是高毛利率的结构性来源。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "为危险重活提供受控力量：液压、螺栓、重型吊装。",
+      "claims": [
+        {
+          "text": "IT&S占营收约96%，Enerpac/Hydratight等品牌服务100多个国家。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Cortland Biomedical（医疗纤维）仅占4%但有机增速23%，是隐藏的第二曲线。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "SFE带来管道预制、轨道焊接、便携加工等相邻品类，年营收约$170M。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "服务业务（Hydratight现场服务）与产品销售形成飞轮：服务带入产品规格，产品存量又产生校准与维修需求，EMEA服务下滑值得警惕但不改长期逻辑。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "Garden Stage DCF估值$36.49（WACC 8.5%、前5年FCF增速2.9%、后5年减半、永续2%、扣SBC后FCF为基数）",
+      "claims": [
+        {
+          "text": "DCF估值$36.49，70%安全边际价$25.54，现价$35.9为估值的98%。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "现价低于DCF估值，尚未低于70%安全边际价。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "三情景：保守$26.74（增速-3pp、WACC 9.5%）/ 基准$36.49 / 乐观$51.86（增速+3pp、WACC 7.5%），现价在区间内。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "失真警告：快照为SFE收购前口径（净债务、FCF均未含SFE），DCF未计收购带来的FCF增量与债务，估值与现价接近纯属巧合；并表后需重算。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "基本面",
+      "summary": "现金流强劲，毛利率短期承压。",
+      "claims": [
+        {
+          "text": "FY2026经营现金流$130M、FCF $120M同比+30%，回购$81M。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Q4毛利率降至47%（去年50.1%），因组合、激励与增长投入。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "收购前净债务/EBITDA约0.1x，收购后杠杆上升但仍可控（以最新报表为准）。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Cortland Biomedical虽小，但医疗材料客户粘性与毛利率高于工业工具，若持续20%+增长，组合估值中枢会缓慢上移。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "品牌、安全认证与分销网络构成窄而深的护城河。",
+      "claims": [
+        {
+          "text": "核电、风电、造船等场景对工具失效零容忍，品牌与认证形成溢价。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "全球分销加现场服务使竞品难以单点替代。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "Hi-Force等专业液压厂商与综合工具巨头在品类上持续竞争。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "工业周期下行时客户会推迟工具采购但不会取消安全刚需，需求韧性强于一般资本品，这是其穿越周期的底气。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "见下表。",
+      "claims": [
+        {
+          "text": "竞争格局、市场规模与贵贱结论见下表；行业平均PE无统一公开口径，故标未知不编造。",
+          "kind": "未知",
+          "sources": []
+        },
+        {
+          "text": "判断竞争潜力时更看份额变化与渠道/品牌心智，而非单年增速，因为并购与周期都会污染增速信号。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "与竞品相比，本股的相对便宜或昂贵必须结合利润质量（一次性成分、杠杆、租赁）一起看，单看PE会误判。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "市场",
+            "全球工业工具与服务，细分高压液压为利基市场"
+          ],
+          [
+            "已开发市场",
+            "FY2026营收$652M，SFE并表后约$825M+"
+          ],
+          [
+            "主要竞争者",
+            "Hi-Force、SPX FLOW相关业务、Stanley Black & Decker专业工具、区域液压厂商"
+          ],
+          [
+            "行业平均PE",
+            "未知（无统一口径）"
+          ],
+          [
+            "本股PE",
+            "20.5x"
+          ],
+          [
+            "结论",
+            "竞争潜力靠并购滚雪球；估值不便宜，贵贱取决于SFE协同"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "资本配置纪律是加分项。",
+      "claims": [
+        {
+          "text": "2019年重组以来聚焦工具主业，剥离非核心资产，记录清晰。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "SFE收购约10.6x EBITDA、协同后约9.5x，定价不算激进但需整合验证。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "管理层持股与激励结构本次未深入核实。",
+          "kind": "未知",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "盯SFE整合、服务业务、工业周期。",
+      "claims": [
+        {
+          "text": "监控：FY2027指引兑现度（营收$825–845M、调整EPS $2.00–2.15）。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "监控：EMEA服务活动与Hydratight重组效果。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "监控：能源/基建资本开支周期对工具需求的传导。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Enerpac FY2026 results 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/6955/0001171843-26-006921.txt"
+    },
+    {
+      "title": "Enerpac EPAC bull bear case",
+      "url": "https://walnutinvest.com/stocks/epac/is-it-a-buy-or-sell"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

@@ -1,0 +1,388 @@
+{
+  "ticker": "PGNY",
+  "companyName": "Progyny, Inc.",
+  "oneLiner": "美国领先的雇主生育福利管理商，客户留存近 100%、销售季创新高，但现价已把多年高增长提前计入、明显高于 DCF 估值。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$36.41",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$2.68B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "企业价值 EV",
+      "value": "$2.56B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "14.28x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "14.42x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "PE（TTM）",
+      "value": "29.46x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收（TTM）",
+      "value": "$1.34B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "5.5%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营业利润率",
+      "value": "9.4%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "自由现金流（TTM）",
+      "value": "$180M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "FCF利润率",
+      "value": "13.4%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC",
+      "value": "29.1%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "资产负债率口径 D/E",
+      "value": "0.000",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "利息覆盖倍数",
+      "value": "—（利息支出缺失/极低）",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    }
+  ],
+  "financialsNote": "财务指标为 SEC EDGAR XBRL 计算的 TTM 口径（截至 2026-09-30），股价与市值为 2026-12-14 筛选快照；EV 默认不含经营租赁，含租赁版单列。ROIC 为 NOPAT/投入资本，投入资本被回购、周期利润或客户资金扭曲时需谨慎。报告由 Muse 人工研究成文，未使用 Gemini，不构成买卖建议。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "结论先行：生意质量一流、增长确定性高，但 $36.41 的价格已透支乐观预期，估值是唯一硬伤。",
+      "claims": [
+        {
+          "text": "Progyny 为自保雇主管理生育与家庭组建福利，2026 年 9 月末有 607 个客户、约 718 万平均覆盖人数，客户留存率接近 100%。",
+          "kind": "事实",
+          "sources": [
+            "Progyny Q3 Earnings Call Highlights",
+            "Progyny, Inc. — Third Quarter 2026 Earnings Summary"
+          ]
+        },
+        {
+          "text": "最新销售季新增逾 85 个客户、130 万覆盖人数创纪录，2027 年客户将超 660 个、覆盖约 830 万人，增长能见度罕见地清晰。",
+          "kind": "事实",
+          "sources": [
+            "Progyny Q3 Earnings Call Highlights"
+          ]
+        },
+        {
+          "text": "但 TTM 营收增速仅 5.5%（受大客户流失拖累，剔除后约 10–12%），PE 29.46x 对这一增速并不便宜。",
+          "kind": "事实",
+          "sources": [
+            "Progyny, Inc. — Third Quarter 2026 Earnings Summary"
+          ]
+        },
+        {
+          "text": "好生意与好价格是两回事：当前定价要求 2027 年新客户顺利上线且利用率不降，容错空间小。换句话说，这只股票的问题从来不是生意好不好，而是为这份确定性支付的价格是否已经超过了它未来数年能兑现的现金流。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "向雇主打包出售生育福利管理加药品福利，按覆盖人数与治疗周期收费，轻资产、高留存。",
+      "claims": [
+        {
+          "text": "收入分两块：Q3 2026 生育福利服务 $2.23 亿增 10.6%，药品福利服务 $1.18 亿增 5.8%，总营收 $3.41 亿增 8.9%。",
+          "kind": "事实",
+          "sources": [
+            "Progyny, Inc. — Third Quarter 2026 Earnings Summary"
+          ]
+        },
+        {
+          "text": "产品覆盖 IVF 等辅助生殖、卵子冷冻、捐赠与代孕支持，并通过 Progyny Rx 提供生育药品，新客户药品附着率接近 100%。",
+          "kind": "事实",
+          "sources": [
+            "Progyny Q3 Earnings Call Highlights"
+          ]
+        },
+        {
+          "text": "Q3 完成 ART 周期 16,723 个（去年同期 15,981 个），会员利用率 0.56%，收入随覆盖人数与利用率双轮驱动。",
+          "kind": "事实",
+          "sources": [
+            "Progyny, Inc. — Third Quarter 2026 Earnings Summary"
+          ]
+        },
+        {
+          "text": "约 20% 现有客户为 2027 年扩充福利范围，300 多万覆盖人数将获得扩展产品，存量客户的钱包份额仍在加深。",
+          "kind": "事实",
+          "sources": [
+            "Progyny Q3 Earnings Call Highlights"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "Garden Stage DCF 估值 $19.62，现价为其 1.86 倍，高于估值与 70% 安全边际价两者。",
+      "claims": [
+        {
+          "text": "按 lib/dcf.ts 口径（WACC 8.5%、永续 2%、前 5 年 g 后 5 年 g/2、扣 SBC 的 FCF 优先）：现价 $36.41，DCF 估值 $19.62，70% 价 $13.73，现价/估值 1.86，高于估值与 70%。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "三情景区间：保守 $13.73–16（增速回落至个位数、利用率走弱）；基准 $19.62–24（覆盖人数增 15% 转化为约 10% 收入增长、利润率稳定）；乐观 $28–34（新客户全面上线、扩展产品放量、回购加速每股增长）。",
+          "kind": "推断",
+          "sources": [
+            "Progyny Q3 Earnings Call Highlights"
+          ]
+        },
+        {
+          "text": "DCF 偏低的部分原因是扣 SBC 后 FCF 仅约 $8,353 万、不足报表 FCF $1.80 亿一半，股权激励是真实的股东成本，不能无视。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "即便用乐观情景上限 $34，现价 $36.41 仍在其上，说明市场已按近乎完美的 2027 年定价。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "基本面",
+      "summary": "无债务、高 ROIC、现金流扎实，瑕疵是 SBC 偏高与大客户集中。",
+      "claims": [
+        {
+          "text": "TTM 营收 $13.4 亿、营业利润率 9.4%、FCF $1.80 亿、FCF 利润率 13.4%、ROIC 29.1%、D/E 为 0，资产负债表干净。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "2026 年指引营收 $13.65–13.85 亿、调整后 EBITDA $2.35–2.40 亿，Q3 经营现金流逾 $5,600 万、TTM 约 $2.07 亿。",
+          "kind": "事实",
+          "sources": [
+            "Progyny Q3 Earnings Call Highlights",
+            "Progyny, Inc. — Third Quarter 2026 Earnings Summary"
+          ]
+        },
+        {
+          "text": "此前一家大客户流失留下 $4,850 万过渡期收入的同比基数，剔除后 2026 年增速为 10.1–11.7%，真实动能好于表面 5.5%。",
+          "kind": "事实",
+          "sources": [
+            "Progyny, Inc. — Third Quarter 2026 Earnings Summary"
+          ]
+        },
+        {
+          "text": "SBC 约占 FCF 一半是主要利润质量扣分项；公司同时大额回购对冲稀释，净股数在收缩，但回购价格高时效率打折。若 SBC 占比不能随收入规模下降，报表利润与股东真实收益之间的裂口会长期存在，这也是 DCF 估值明显低于市价的重要原因之一。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "护城河来自临床网络、结果数据与雇主端的极高转换成本，留存率是最硬的证据。",
+      "claims": [
+        {
+          "text": "多年近 100% 的客户留存与纪录级新签，说明雇主把生育福利外包给 Progyny 后极少更换，销售周期长、决策黏性高。",
+          "kind": "事实",
+          "sources": [
+            "Progyny Q3 Earnings Call Highlights"
+          ]
+        },
+        {
+          "text": "专科诊所网络、打包付费设计与成功率/成本数据构成雇主采购时的比较优势，新进入者难以快速复制临床结果记录。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "药品福利与生育服务捆绑提高了客单价与黏性，95–96% 客户预计 2027 年带 Rx，交叉销售空间已被验证。",
+          "kind": "事实",
+          "sources": [
+            "Progyny Q3 Earnings Call Highlights"
+          ]
+        },
+        {
+          "text": "护城河的边界是雇主预算与健康计划捆绑：大型保险商若把生育福利打包进主计划，独立 carve-out 模式会被挤压。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "直接对手多为未上市的 Carrot、Maven、Kindbody，行业在整合、龙头份额在扩大。",
+      "claims": [
+        {
+          "text": "主要竞争者为 Carrot Fertility、Maven Clinic、Kindbody、WINFertility 及健康计划自营项目，模式分别为报销平台、虚拟女性健康、自营诊所与保险捆绑。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "管理层称行业正在理性化，有对手退出或收缩；Progyny 创纪录的销售季与近 100% 留存表明份额正向龙头集中。",
+          "kind": "事实",
+          "sources": [
+            "Progyny Q3 Earnings Call Highlights"
+          ]
+        },
+        {
+          "text": "美国雇主生育福利渗透率仍在上升（约四成雇主提供某种覆盖），已开发市场之外还有大量中型雇主未覆盖。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "贵贱结论：竞争地位强但 PE 29.46x、EV/FCF 14.28x 已计入龙头溢价，相对自身现金流偏贵。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容",
+          "判断"
+        ],
+        "rows": [
+          [
+            "TAM/已开发市场",
+            "美国雇主生育福利仍在渗透中；Progyny 覆盖约 718 万人、2027 年约 830 万人",
+            "空间大、龙头在扩份额"
+          ],
+          [
+            "主要竞争者",
+            "Carrot、Maven、Kindbody、WINFertility、健康计划自营",
+            "多为未上市公司"
+          ],
+          [
+            "行业平均 PE",
+            "未知（直接对手未上市，无可比行业 PE）",
+            "只能与自身现金流比"
+          ],
+          [
+            "本股 PE（TTM）",
+            "29.46x；EV/FCF 14.28x",
+            "龙头溢价明显"
+          ],
+          [
+            "竞争潜力",
+            "销售季新增 130 万人创纪录、留存近 100%、Rx 附着率近 100%",
+            "潜力强且已兑现"
+          ],
+          [
+            "贵贱结论",
+            "现价 $36.41 对 DCF $19.62、乐观情景上限约 $34",
+            "偏贵"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "管理层指引保守、披露坦率，大客户流失主动说明，未见诚信污点。",
+      "claims": [
+        {
+          "text": "CEO Pete Anevski 与 CFO Mark Livingston 多次上调 2026 年指引中枢，Q3 营收超指引中点，交付记录稳定。",
+          "kind": "事实",
+          "sources": [
+            "Progyny Q3 Earnings Call Highlights"
+          ]
+        },
+        {
+          "text": "大客户流失及其 $4,850 万过渡收入影响被主动量化披露，投资者能还原真实增速，透明度较好。",
+          "kind": "事实",
+          "sources": [
+            "Progyny, Inc. — Third Quarter 2026 Earnings Summary"
+          ]
+        },
+        {
+          "text": "公司以回购返还现金且无债务，资本配置纪律与轻资产模式匹配；但高价回购的每股价值创造效率需持续检验。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "SBC 规模偏高是治理上的主要扣分项，其未来占比变化未知，需在年报中跟踪。",
+          "kind": "未知",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "风险集中在利用率波动、大客户集中与药品政策，估值高使任何失望都被放大。",
+      "claims": [
+        {
+          "text": "收入取决于会员利用率（Q3 为 0.56%），夏季曾出现利用率走软，周期波动会直接传导到季度营收。",
+          "kind": "事实",
+          "sources": [
+            "Progyny, Inc. — Third Quarter 2026 Earnings Summary"
+          ]
+        },
+        {
+          "text": "大客户集中已被验证为真实风险：一家客户流失即可拖累全年增速数个百分点，科技行业客户占比需跟踪。",
+          "kind": "事实",
+          "sources": [
+            "Progyny, Inc. — Third Quarter 2026 Earnings Summary"
+          ]
+        },
+        {
+          "text": "联邦 IVF 药品价格政策可能压缩药品福利毛利，Progyny Rx 收入占比约三分之一，政策敞口不小。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "监控清单：2027 年新客户上线进度、覆盖人数、利用率、留存率、SBC 占收入比与回购价格。任何一项低于预期，在当前估值下都可能引发不成比例的股价反应。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Progyny Q3 Earnings Call Highlights",
+      "url": "https://www.nasdaq.com/articles/progyny-q3-earnings-call-highlights"
+    },
+    {
+      "title": "Progyny (PGNY) Q3 2026 Earnings Call Transcript",
+      "url": "https://www.nasdaq.com/articles/progyny-pgny-q3-2026-earnings-call-transcript"
+    },
+    {
+      "title": "Progyny, Inc. — Third Quarter 2026 Earnings Summary",
+      "url": "https://newsfilter.io/earnings/progyny-inc-third-quarter-2026-earnings-summary-2b10629466505fdca697958169c0833d/full-summary"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse 人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

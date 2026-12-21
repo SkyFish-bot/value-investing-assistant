@@ -1,0 +1,343 @@
+{
+ "ticker": "INVA",
+ "companyName": "Innoviva, Inc.",
+ "oneLiner": "GSK 呼吸药特许权年金加高速增长的医院抗生素平台，DCF 低于安全边际价；变量在特许权衰减与投资组合波动。",
+ "generatedAt": "2026-12-21T12:00:00.000Z",
+ "financials": [
+  {
+   "label": "股价",
+   "value": "$18.68",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "市值",
+   "value": "$1.33B",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF",
+   "value": "5.51x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF（含租赁）",
+   "value": "5.57x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "PE",
+   "value": "—x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "TTM 营收",
+   "value": "$438M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "营收增速",
+   "value": "12.8%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "营业利润率",
+   "value": "38.8%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "TTM FCF",
+   "value": "$183M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "FCF 利润率",
+   "value": "41.6%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC",
+   "value": "18.0%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC（含租赁）",
+   "value": "18.2%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "Debt/Equity",
+   "value": "0.228",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "利息覆盖",
+   "value": "8.6x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  }
+ ],
+ "financialsNote": "财务指标取自 2026-12-14 筛选快照（EDGAR TTM，截至 2026-09-30；股价/市值同日）。EV 与净债务不含租赁，与筛选口径一致；含租赁口径见 financials。DCF 为 Garden Stage 模型机械计算，非买卖建议。",
+ "sections": [
+  {
+   "dimension": "核心结论",
+   "summary": "两台发动机：一台年金，一台增长。",
+   "claims": [
+    {
+     "text": "TTM 营收 $438M、营业利润率 38.8%、FCF $183M、EV/FCF 5.5x。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "GSK 特许权收入每季约 $58–60M，近乎纯利润。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "医院专科药美国销售 Q3 增 45% 至 $43.3M。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "PE 为负（投资公允价值亏损），不能用 PE 看这家公司。Innoviva 的估值要分三块：特许权年金、IST 经营业务、投资组合，三块的折现率完全不同。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "生意与产品",
+   "summary": "收呼吸药的租，卖医院里的救命药。",
+   "claims": [
+    {
+     "text": "特许权来自 GSK 的 RELVAR/BREO 与 ANORO ELLIPTA 全球销售分成。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "IST 平台卖 GIAPREZA（脓毒性休克升压）、XACDURO（耐药鲍曼不动杆菌）、XERAVA 等。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "XACDURO 获 IDSA 指南优选推荐，Q3 美国销售 $16.1M 增约 89%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "另有约 $536M 战略医疗投资组合（Armata 等），波动大。XACDURO 的指南优选地位是抗生素领域罕见的定价权来源，医院为耐药菌治疗付费意愿强。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "股价与估值",
+   "summary": "DCF 高于现价，但未计投资组合也未计特许权到期。",
+   "claims": [
+    {
+     "text": "Garden Stage DCF：WACC 8.5%、永续增长 2%、前5年 FCF 增速 6.4%（后5年减半）、基数 FCF $169M（扣 SBC 口径优先），每股估值 $51.43，70% 安全边际价 $36.00，现价 $18.68 为估值的 36%；现价低于估值，低于安全边际价。",
+     "kind": "事实",
+     "sources": [
+      "lib/dcf.ts Garden Stage DCF"
+     ]
+    },
+    {
+     "text": "失真警告：DCF 只外推经营 FCF，未单独计入 $536M 投资组合价值（低估因素），也未建模特许权随专利/仿制衰减（高估因素）；Q3 特许权同比已降约 8%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "三情景：保守 $20–27（特许权加速衰减、投资减值）；基准 $34–46（IST 增长对冲特许权下滑）；乐观 $52–68（IST 放量+投资组合变现）。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "现价低于保守情景上沿，折价对应特许权与投资不确定性。DCF 同时低估投资组合、高估特许权永续性，两个误差方向相反，净效应取决于哪块先变。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "基本面",
+   "summary": "经营现金流强，报表利润被投资波动劫持。",
+   "claims": [
+    {
+     "text": "Q3 净亏损 $73.9M，主因投资公允价值下降，非经营恶化。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "FCF 利润率 41.6%，扣 SBC 后 FCF $169M。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "D/E 0.23、利息覆盖 8.6x，杠杆温和。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "特许权与产品应收款约 $102M，回款质量需跟踪。报表净利润对这家公司几乎无信息量，经营现金流与特许权回款才是真实体温。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "护城河",
+   "summary": "护城河是专利药组合与医院渠道。",
+   "claims": [
+    {
+     "text": "特许权资产无需投入、对手无法复制，是合同型护城河，但有期限。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "IST 的专科销售队伍与指南地位（XACDURO 优选推荐）构成渠道壁垒。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "抗生素市场小而专业，大药企兴趣低，竞争烈度低于大众药。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "护城河的衰减速度取决于特许权剩余期限（具体年份本次未核实，标未知）。特许权护城河的特殊之处在于零投入，但期限一到归零，衰减曲线比竞争更重要。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "竞争矩阵",
+   "summary": "两个市场都小而专，份额靠产品力。",
+   "claims": [
+    {
+     "text": "呼吸特许权对应全球哮喘/COPD 吸入药大市场（TAM 大），但 Innoviva 只分一杯羹。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "医院抗感染/重症细分市场规模中等，XACDURO 在 CRAB 领域近乎独占优选地位。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "竞品：GSK、阿斯利康（呼吸）；辉瑞、默沙东等抗感染厂商。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "行业平均 PE 无统一口径标未知；本股 PE 为负不适用，用 EV/FCF 5.5x 对比。结论：竞争潜力在 IST 放量；相对现金流偏便宜。IST 面对的是大药企看不上的小市场，这种被忽视恰恰是小公司建立地位的机会。",
+     "kind": "事实",
+     "sources": []
+    }
+   ],
+   "table": {
+    "headers": [
+     "项目",
+     "内容"
+    ],
+    "rows": [
+     [
+      "TAM",
+      "呼吸药大市场分成+医院抗感染细分"
+     ],
+     [
+      "已开发市场",
+      "特许权约$58M/季，IST美国销售年化约$170M"
+     ],
+     [
+      "主要竞品",
+      "GSK、阿斯利康、辉瑞、默沙东"
+     ],
+     [
+      "行业平均 PE",
+      "未知（本股PE为负不适用）"
+     ],
+     [
+      "本股 EV/FCF",
+      "5.5x"
+     ],
+     [
+      "结论",
+      "潜力在IST放量；相对现金流偏便宜"
+     ]
+    ]
+   }
+  },
+  {
+   "dimension": "管理层与诚信",
+   "summary": "管理层资本配置激进，投资组合是双刃剑。",
+   "claims": [
+    {
+     "text": "CEO Pavel Raifeld 推进 IST 扩张与战略投资并行。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "投资组合 $536M 占市值约四成，季度盈亏被其主导，透明度需持续检验。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "产品销售指引（2026 美国至少 $150M）兑现进度良好。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "诚信无已知重大问题，但投资估值方法值得跟踪（未知细节）。投资组合占市值四成意味着股东同时在买一只医疗创投基金，管理层的投资纪律需要单独评估。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "风险与监控点",
+   "summary": "盯特许权、IST 与投资三条线。",
+   "claims": [
+    {
+     "text": "GSK 特许权季度收入衰减速度。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "IST 美国销售增速与 XACDURO/GIAPREZA 放量。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "Armata 等投资公允价值与退出路径。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "新增授权引进的价格与稀释影响。下行情形是特许权加速衰减而 IST 增长放缓，两台发动机同时熄火。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Innoviva Q3 2026 业绩",
+   "url": "https://www.businesswire.com/news/home/20261104246173/en/Innoviva-Reports-Third-Quarter-2026-Financial-Results-Highlights-Recent-Company-Progress"
+  },
+  {
+   "title": "Innoviva Q2 2026 SEC 文件",
+   "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526335192/d228097dex991.htm"
+  }
+ ],
+ "usage": [
+  {
+   "step": "Muse 人工研究成文",
+   "model": "muse",
+   "promptTokens": 0,
+   "outputTokens": 0,
+   "estimatedCostUsd": 0
+  }
+ ],
+ "totalEstimatedCostUsd": 0
+}

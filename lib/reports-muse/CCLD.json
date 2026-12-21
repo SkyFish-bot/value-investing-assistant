@@ -1,0 +1,348 @@
+{
+ "ticker": "CCLD",
+ "companyName": "CareCloud, Inc.",
+ "oneLiner": "医疗 RCM 与 EHR 的拼装式增长叠加 AI 降本，利润创新高，但优先股转债务后快照 EV 口径失真，DCF 便宜结论不可直接采信。",
+ "generatedAt": "2026-12-21T12:00:00.000Z",
+ "financials": [
+  {
+   "label": "股价",
+   "value": "$2.13",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "市值",
+   "value": "$90.6M",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "企业价值 EV",
+   "value": "$90.6M",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF",
+   "value": "4.19x",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF（含租赁）",
+   "value": "4.45x",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "PE（TTM）",
+   "value": "9.38x",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "营收（TTM）",
+   "value": "$131.3M",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "营收增速（TTM同比）",
+   "value": "14.9%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "营业利润率",
+   "value": "9.6%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "自由现金流（TTM）",
+   "value": "$21.6M",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "扣SBC后FCF（TTM）",
+   "value": "$21.3M",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "FCF利润率",
+   "value": "16.5%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC",
+   "value": "53.5%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC（含租赁）",
+   "value": "27.3%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "D/E",
+   "value": "0.000",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "利息覆盖",
+   "value": "—",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  }
+ ],
+ "financialsNote": "财务指标为 SEC EDGAR TTM 口径（截至 2026-09-30），股价与市值为 2026-12-14 筛选快照；EV 不含租赁（另列含租赁口径）。DCF 为 Garden Stage 模型机械测算，假设见估值节。",
+ "sections": [
+  {
+   "dimension": "核心结论",
+   "summary": "利润纪录是真的，估值便宜要先修正资本结构再算。",
+   "claims": [
+    {
+     "text": "Q3 2026 营收 $33.7M 增 9%，GAAP 净利润 $4.7M、调整后 EBITDA $9.9M 均创纪录。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "2026 年 5 月以信贷额度赎回全部 B 类优先股 $41.6M，优先股息从每季约 $4M 降至 $0.54M。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "快照未计约 $34.2M 定期贷款，EV/FCF 4.19x 与 DCF 均被系统性美化。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "把资本结构修正后重看：企业价值应加上约 $34M 贷款与优先股索取权，修正后 EV/FCF 约翻倍，便宜程度从极端回到温和。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "生意与产品",
+   "summary": "卖医疗机构的回款与系统：RCM 服务费加 EHR 软件。",
+   "claims": [
+    {
+     "text": "业务含收入周期管理、诊所管理软件、Medsphere 住院 EHR 与 Empower 合规服务，靠并购拼图扩张。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "约 3,000 名离岸团队（巴基斯坦、斯里兰卡等）是成本结构核心，也是地缘风险源。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "AI 使人工理赔触点三月降 44%、零触点处理率升至 84%，效率故事有数据支撑。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "AI 降本的故事有运营数据背书而非口号，这是其区别于多数医疗 IT 小盘股的地方。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "股价与估值",
+   "summary": "名义 DCF 远高于现价，但扣真实净债务后安全边际大幅收窄。",
+   "claims": [
+    {
+     "text": "Garden Stage DCF 基准估值 $10.47/股（WACC 8.5%、前5年FCF增速 7.4%＝营收增速/2钳制0–8%、后5年减半、永续2%、起跳FCF取扣SBC后较低者）；安全边际价（估值70%）$7.33。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "现价 $2.13，现价/估值 0.20；低于估值，低于安全边际价（30%安全边际成立）。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "三情景：保守 $7.28（WACC 9.5%、增速减半）／基准 $10.47／乐观 $14.05（WACC 7.5%、增速+2个百分点封顶10%），区间宽窄本身即不确定性度量。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "严重警告：快照 EV=市值、D/E=0，未计约 $34M 定期贷款与剩余 A 类优先股，净债务被低估约 $30M+，DCF 每股估值显著高估；且增长含并购贡献，须打折看。 不构成买卖建议。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "基本面",
+   "summary": "增长含并购，利润率扩张靠 AI 与资本结构双驱动。",
+   "claims": [
+    {
+     "text": "前九月营收 $96.9M 增 13%，Medsphere 单季贡献 $6.3M，内生增速低于报表增速。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "TTM 营业利润率 9.6%、FCF 利润率 16.5%、ROIC 53.5%（含租赁 27.3%），ROIC 受小权益基数放大。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "权益因赎回优先股大幅缩水，杠杆真实水平高于快照 D/E=0 的显示。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "并购拼图使收入结构复杂，逐项拆分内生与外延是读这家公司财报的基本功。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "护城河",
+   "summary": "护城河是流程嵌入加离岸成本，AI 既是武器也是威胁。",
+   "claims": [
+    {
+     "text": "RCM 一旦嵌入诊所回款流程切换成本高，收入黏性真实。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "AI 自动化降本若被 Waystar 等对手同步实现，优势会被价格竞争传导给客户。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "离岸人力套利在地缘或合规冲击下可能逆转，公司文件明确提示该风险。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "离岸团队既是毛利率来源也是合规与地缘敞口，医疗数据出境的监管风向需持续跟踪。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "竞争矩阵",
+   "summary": "竞争潜力在交叉销售，贵贱需用修正后 EV 重估。",
+   "claims": [
+    {
+     "text": "向 Medsphere 客户交叉销售 RCM 与 AI 产品是明确增量路径。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "PE 9.38x 看似便宜，但优先股与债务索取权排在普通股之前，便宜程度被高估。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "与 Waystar、R1 相比规模劣势明显，差异化只能靠垂直深度与服务响应。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": {
+    "headers": [
+     "维度",
+     "内容",
+     "备注"
+    ],
+    "rows": [
+     [
+      "TAM",
+      "医疗收入周期管理与 EHR 市场",
+      "未知（口径宽）"
+     ],
+     [
+      "已开发市场",
+      "诊所与卫生系统的 RCM、EHR、合规服务",
+      "年营收指引 $128M–$132M"
+     ],
+     [
+      "主要竞争者",
+      "athenahealth、Waystar、R1 RCM、Oracle Health",
+      "规模与品牌差距大"
+     ],
+     [
+      "行业平均 PE",
+      "未知",
+      "—"
+     ],
+     [
+      "本股 PE",
+      "9.38x（TTM）",
+      "低估中含资本结构复杂折价"
+     ]
+    ]
+   }
+  },
+  {
+   "dimension": "管理层与诚信",
+   "summary": "资本结构清理是加分项，并购拼装的历史包袱仍在。",
+   "claims": [
+    {
+     "text": "赎回高息优先股、偿还债务 $7.4M，管理层在修复此前复杂的资本结构。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "公司经历过网络安全事件与客户扰动，医疗数据合规是持续考题。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "剩余 A 类优先股处置方案未定，普通股索取权仍有不确定性。",
+     "kind": "未知",
+     "sources": []
+    },
+    {
+     "text": "管理层主动去优先股、降债务，资本配置方向从融资驱动转向经营驱动。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "风险与监控点",
+   "summary": "监控点：真实净债务、内生增速、AI 降本可持续性、A 类优先股。",
+   "claims": [
+    {
+     "text": "每季核对定期贷款余额与优先股股息，修正 EV 后再看估值。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "若 AI 效率被客户以压价方式拿走，利润率扩张会停滞。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "并购整合与离岸团队稳定性是尾部风险。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "若 A 类优先股以不利条款解决，普通股价值会被再次稀释，条款公布前估值应留折扣。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "CareCloud Q3 2026 电话会",
+   "url": "https://www.nasdaq.com/articles/carecloud-ccld-q3-2026-earnings-call-transcript"
+  },
+  {
+   "title": "CareCloud Q3 2026 新闻稿",
+   "url": "https://money.tmx.com/quote/CCLDO:US/news/5552004482869475/CareCloud_Delivers_Most_Profitable_Quarter_in_Company_History_Record_GAAP_Net_Income_Record_GAAP_EPS_and_Record_adjusted_EBITDA"
+  }
+ ],
+ "usage": [
+  {
+   "step": "Muse 人工研究成文",
+   "model": "muse",
+   "promptTokens": 0,
+   "outputTokens": 0,
+   "estimatedCostUsd": 0
+  }
+ ],
+ "totalEstimatedCostUsd": 0
+}

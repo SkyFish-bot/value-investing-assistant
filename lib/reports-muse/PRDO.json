@@ -1,0 +1,296 @@
+{
+  "ticker": "PRDO",
+  "companyName": "PERDOCEO EDUCATION Corp",
+  "oneLiner": "无债的营利性大学现金牛：FCF利润率30%，但招生近乎停滞、Title IV监管悬顶，9倍PE的便宜有一半是应得折价。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价/市值",
+      "value": "$26.9 / $1.67B",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "TTM营收/增速",
+      "value": "$0.86B / 6.4%",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "营业利润率/FCF利润率",
+      "value": "24.9% / 30.6%",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "TTM FCF",
+      "value": "$264M",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "EV/FCF（不含/含租赁）",
+      "value": "5.6x / 5.8x",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "PE",
+      "value": "9.18x",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "ROIC（不含/含租赁）",
+      "value": "19.8% / 18.7%",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "D/E / 利息覆盖",
+      "value": "0.0 / 35.41x",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    }
+  ],
+  "financialsNote": "数字来自EDGAR TTM快照（截至2026-09-30，股价市值2026-12-14）；DCF按lib/dcf.ts Garden Stage公式，估值仅供参考、非买卖建议。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "现金流质量一流，增长与监管是定价核心。",
+      "claims": [
+        {
+          "text": "TTM营收$863M、营业利润率24.9%、FCF利润率30.6%，D/E为0，EV/FCF仅5.6x，是本批现金流最干净的一只。把数字放在一起看：EV/FCF 5.6x意味着市场只愿为每1美元自由现金流付5.6美元，隐含的预期是FCF将明显衰减或监管将重创业务；若招生只是低个位数增长而非衰退，这种定价就留有较大缓冲。反过来，若Title IV资格或助学金规模被实质削减，FCF可能台阶式下移三成以上，届时低倍数并不构成保护。因此这只股票的研究重点不在财务模型精度，而在政策与招生数据的边际变化——每季在校人数、留存与新生入学量比EPS更值得先看。South University交易若顺利交割，2027–2028年利润增厚可对冲核心业务停滞，但也把更多学生暴露在同一监管框架下，整合期的合规记录将直接影响估值倍数能否修复。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "2026Q3营收同比仅+1.9%，总在校生+1.6%至47,260人，增长已降至低个位数。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "便宜的前提是联邦助学金资格与招生不被监管打断，这正是市场不给高倍数的原因。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "从价值投资者视角，这类公司像一张被监管折价的年金：只要招生与学费不塌，现金会持续回流股东；真正的下行不是利润率小幅波动，而是资格或助学金规则的台阶式变化，因此仓位思维应按二元风险而非普通周期股处理。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "三所学校：CTU在线为主，AIU与健康科学的USAHS补位。",
+      "claims": [
+        {
+          "text": "CTU单季营收$117M占过半，在校31,870人基本持平；AIU在校+7.5%，USAHS营收+9.8%。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "收入主要是学费，高度依赖联邦学生资助（Title IV）拨付。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "已签约收购South University（约10,500名学生），最早2027年4月交割，需监管与认证批准。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "产品层面要区分学位的就业回报：健康科学（USAHS）与企业合作项目更贴近雇主需求，抗监管与抗周期能力强于纯在线通识学位，这也是组合向医疗倾斜的战略含义。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "Garden Stage DCF估值$69.23（WACC 8.5%、前5年FCF增速3.2%、后5年减半、永续2%、扣SBC后FCF为基数）",
+      "claims": [
+        {
+          "text": "DCF估值$69.23，70%安全边际价$48.46，现价$26.9为估值的39%。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "现价低于DCF估值，已低于70%安全边际价。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "三情景：保守$51.32（增速-3pp、WACC 9.5%）/ 基准$69.23 / 乐观$96.89（增速+3pp、WACC 7.5%），现价在区间外。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "失真警告：TTM FCF含营运资金与预收学费时点影响，且DCF默认FCF可永续增长——若监管收紧招生，FCF台阶式下移，估值会大幅高估；$69的DCF远高于现价主要反映30% FCF利润率被永续化，应打折看。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "基本面",
+      "summary": "利润率与现金储备强，顶线动能弱。",
+      "claims": [
+        {
+          "text": "2026年前三季营收+2.6%、营业利润+12.3%，利润增长靠成本与组合而非招生。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "2026-09-30现金及短期投资合计约$777M，无债，资产负债表是堡垒级。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "CTU法律费用上升已拖累其单季营业利润-6.1%，是需要盯的成本项。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "护城河的另一面是声誉：营利性教育历史上招生话术与就业数据争议不断，任何新的调查或集体诉讼都会同时打击招生与估值倍数。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "品牌与在线运营规模有壁垒，但护城河的钥匙在监管手里。",
+      "claims": [
+        {
+          "text": "在线成人教育需要招生获客、留存与合规体系，规模玩家成本占优。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "留存率处多年高位、企业合作招生扩张，是运营质量的证据。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "但学位价值与就业结果若被gainful-employment规则判定不合格，资格风险是结构性的。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "资本配置上，近$777M现金相对于$1.67B市值占比极高，市场实际上在为经营业务付很低的价格；现金用途（回购、收购或留存）将决定每股价值的释放速度。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "见下表。",
+      "claims": [
+        {
+          "text": "竞争格局、市场规模与贵贱结论见下表；行业平均PE无统一公开口径，故标未知不编造。",
+          "kind": "未知",
+          "sources": []
+        },
+        {
+          "text": "判断竞争潜力时更看份额变化与渠道/品牌心智，而非单年增速，因为并购与周期都会污染增速信号。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "与竞品相比，本股的相对便宜或昂贵必须结合利润质量（一次性成分、杠杆、租赁）一起看，单看PE会误判。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "市场",
+            "美国营利性/在线高等教育，TAM大但受监管总量约束"
+          ],
+          [
+            "已开发市场",
+            "CTU+AIU+USAHS在校约4.7万人，South University约1.05万人待并入"
+          ],
+          [
+            "主要竞争者",
+            "Grand Canyon Education、Strategic Education、American Public Education、非营利在线项目"
+          ],
+          [
+            "行业平均PE",
+            "未知（无统一口径）"
+          ],
+          [
+            "本股PE",
+            "9.2x"
+          ],
+          [
+            "结论",
+            "竞争潜力中等（靠并购与健康科学）；相对同业偏便宜，但折价含监管风险定价"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "资本回报积极，未见诚信红旗，但法律事项未结。",
+      "claims": [
+        {
+          "text": "持续分红加回购，现金堆积下仍克制扩张，收购South University属相邻整合。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "CTU相关法律费用与未决事项的最终代价未知。",
+          "kind": "未知",
+          "sources": []
+        },
+        {
+          "text": "管理层对Grad PLUS取消等政策变量在指引中已作提示，披露相对坦诚。",
+          "kind": "事实",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "盯招生、监管、法律三件事。",
+      "claims": [
+        {
+          "text": "监控：CTU在校人数是否转负、总招生增速、留存率。复核时点建议放在下一季财报与订单披露之后，用同一套DCF假设重算，避免因单季噪音频繁改结论。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "监控：Title IV/gainful-employment规则与Grad PLUS变化对学费支付能力的影响。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "监控：South University交割审批与整合后利润率，及法律费用走势。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Perdoceo Q3 2026 earnings summary",
+      "url": "https://www.gurufocus.com/news/9176403/perdoceo-education-corp-reports-q3-earnings-of-070-and-revenue-of-2159-million-surpassing-analyst-expectations"
+    },
+    {
+      "title": "Perdoceo earnings call highlights",
+      "url": "https://www.tipranks.com/news/company-announcements/perdoceo-earnings-call-highlights-growth-and-acquisition-plans"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

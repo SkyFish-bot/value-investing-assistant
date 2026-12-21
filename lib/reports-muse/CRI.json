@@ -1,0 +1,343 @@
+{
+ "ticker": "CRI",
+ "companyName": "Carters Inc",
+ "oneLiner": "婴童服饰龙头 PE 只有 5.4x，但 TTM 利润含约 $128M 关税退税一次性收益，DCF 估值严重失真，必须剔除后看。",
+ "generatedAt": "2026-12-21T12:00:00.000Z",
+ "financials": [
+  {
+   "label": "股价",
+   "value": "$32.55",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "市值",
+   "value": "$1.19B",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF",
+   "value": "4.10x",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF（含租赁）",
+   "value": "6.01x",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "PE",
+   "value": "5.4x",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "TTM 营收",
+   "value": "$2.97B",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "营收增速",
+   "value": "5.0%",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "营业利润率",
+   "value": "10.4%",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "TTM FCF",
+   "value": "$320M",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "FCF 利润率",
+   "value": "10.8%",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC",
+   "value": "20.7%",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC（含租赁）",
+   "value": "13.3%",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "Debt/Equity",
+   "value": "0.539",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "利息覆盖",
+   "value": "6.7x",
+   "basis": "EDGAR TTM 截至 2026-10-03；股价/市值 2026-12-14 快照"
+  }
+ ],
+ "financialsNote": "财务指标取自 2026-12-14 筛选快照（EDGAR TTM，截至 2026-10-03；股价/市值同日）。EV 与净债务不含租赁，与筛选口径一致；含租赁口径见 financials。DCF 为 Garden Stage 模型机械计算，非买卖建议。",
+ "sections": [
+  {
+   "dimension": "核心结论",
+   "summary": "便宜是真便宜，利润含水也是真含水。",
+   "claims": [
+    {
+     "text": "TTM 营收 $2.97B、PE 5.4x、EV/FCF 4.1x，静态看极便宜。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "但九个月营业利润含约 $128M 关税退税一次性收益，剔除后营业利润率约 4.7% 而非报表 10.9%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "FY26 指引营收 $2.91–2.93B、调整后营业利润 $178–187M。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "先把一次性收益剔掉，再谈估值。这家公司的分析顺序必须是先剔除一次性、再看 underlying 利润率、最后才看倍数，顺序错了结论全错。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "生意与产品",
+   "summary": "卖婴儿与童装，靠品牌与货架。",
+   "claims": [
+    {
+     "text": "Carter's、OshKosh B'gosh 及为 Walmart/Target/Amazon 做的专属品牌，约 1,068 家自营店加约 19,500 个批发网点。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "婴儿品类约占美国市场 21%，0–10 岁约 9%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "婴儿服是引擎，睡衣等品类拖累；正向大童与高端子品牌扩张。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "生产全部外包，约 75% 采购来自越南、孟加拉、柬埔寨、印度。婴儿服是刚需且品牌敏感，这是它穿越消费周期的底气；大童与睡衣则是与快时尚正面竞争的红海。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "股价与估值",
+   "summary": "DCF 数字不可直接用，这是本批失真最严重的一只。",
+   "claims": [
+    {
+     "text": "Garden Stage DCF：WACC 8.5%、永续增长 2%、前5年 FCF 增速 2.5%（后5年减半）、基数 FCF $307M（扣 SBC 口径优先），每股估值 $127.94，70% 安全边际价 $89.56，现价 $32.55 为估值的 25%；现价低于估值，低于安全边际价。",
+     "kind": "事实",
+     "sources": [
+      "lib/dcf.ts Garden Stage DCF"
+     ]
+    },
+    {
+     "text": "失真警告：TTM FCF $320M 含关税退税现金流入，把一次性 $130M 级别现金当永续现金流外推十年，必然严重高估；且含租赁 EV/FCF 6.0x、门店租赁负担未进净债务。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "三情景（剔除一次性后）：保守 $18–24（关税与促销战持续）；基准 $28–38（利润率修复至高个位数）；乐观 $42–55（份额回收+利润率回双位数）。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "现价在基准情景内，低于机械 DCF 不等于有安全边际。机械 DCF 在这里是反面教材：把退税现金当永续现金流，得到的是虚假的安全边际。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "基本面",
+   "summary": "现金流被退税美化， underlying 利润率承压。",
+   "claims": [
+    {
+     "text": "FY25 营业利润率从 9.0% 降至 5.0%，增量关税成本约 $60M。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "Q3 FY26 营收 $752.5M，美国零售同店 +0.4%，批发 -3.8%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "经营现金流指引约 $240–250M（含退税），资本开支约 $50M。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "D/E 0.54、利息覆盖 6.7x，杠杆可控但不低。关税是它利润率的第一变量，采购地分散只能缓解不能消除，政策反复会让指引反复。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "护城河",
+   "summary": "品牌与分销是真护城河，但货架是租来的。",
+   "claims": [
+    {
+     "text": "婴儿品类品牌信任与全渠道分销难以复制。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "但 Walmart/Target 自有品牌（Garanimals、Cat & Jack）持续侵蚀份额，童装份额已从约 11.9% 降至 8.3%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "专属品牌模式绑定大零售商，议价权在渠道方。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "竞品 The Children's Place 2026 年 11 月破产清仓，短期促销战、长期份额回收。自有品牌侵蚀是慢变量：份额每年丢一点，十年就是护城河的质变。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "竞争矩阵",
+   "summary": "市场大而分散，龙头份额也在被蚕食。",
+   "claims": [
+    {
+     "text": "美国 0–10 岁童装市场约 $29B（TAM），Carter's 约占 9%、婴儿约 21%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "竞品：Gap/Old Navy、Target Cat & Jack、Walmart Garanimals、The Children's Place（破产中）。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "行业平均 PE 无统一口径标未知；本股 PE 5.4x 含一次性收益，剔除后约双位数。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "结论：竞争潜力靠对手退出回收份额；表面便宜需剔除一次性后重估。The Children's Place 退出是份额回收的机会窗口，但清仓期的价格战会先伤害所有人的毛利率。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": {
+    "headers": [
+     "项目",
+     "内容"
+    ],
+    "rows": [
+     [
+      "TAM",
+      "美国0–10岁童装约 $29B"
+     ],
+     [
+      "已开发市场",
+      "婴儿约21%份额，整体约9%"
+     ],
+     [
+      "主要竞品",
+      "Old Navy、Cat & Jack、Garanimals、Children's Place"
+     ],
+     [
+      "行业平均 PE",
+      "未知（无统一口径）"
+     ],
+     [
+      "本股 PE",
+      "5.4x（含一次性退税）"
+     ],
+     [
+      "结论",
+      "潜力靠份额回收；便宜需剔除一次性重估"
+     ]
+    ]
+   }
+  },
+  {
+   "dimension": "管理层与诚信",
+   "summary": "管理层在做渠道整合与品类扩张，披露尚坦率。",
+   "claims": [
+    {
+     "text": "新设首席商务官整合零售、批发、电商。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "对关税成本与退税影响的拆分披露较具体。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "未知：高管薪酬与内部人交易本次未核实。",
+     "kind": "未知",
+     "sources": []
+    },
+    {
+     "text": "诚信无已知重大问题。管理层整合渠道与向大童扩张的方向合理，但执行期恰逢关税与消费双重压力。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "风险与监控点",
+   "summary": "盯剔除退税后的毛利率与同店。",
+   "claims": [
+    {
+     "text": "不含退税的毛利率是否守住 44% 附近。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "假日促销强度与 Q4 同店表现。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "关税政策再变与棉价（2027 下半年成本压力）。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "The Children's Place 清仓结束后份额回收证据。下行情形是关税再加码叠加促销战，underlying 营业利润率跌破 4%，便宜会变成价值陷阱。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Carter's 业务分析",
+   "url": "https://aistockvalue.com/en/companies/cri/business"
+  },
+  {
+   "title": "Carter's Q3 2026",
+   "url": "https://www.nasdaq.com/articles/carters-q3-earnings-call-highlights-cautious-holiday-outlook"
+  }
+ ],
+ "usage": [
+  {
+   "step": "Muse 人工研究成文",
+   "model": "muse",
+   "promptTokens": 0,
+   "outputTokens": 0,
+   "estimatedCostUsd": 0
+  }
+ ],
+ "totalEstimatedCostUsd": 0
+}

@@ -1,0 +1,362 @@
+{
+  "ticker": "ECG",
+  "companyName": "Everus Construction Group, Inc.",
+  "oneLiner": "数据中心电气承包商订单翻倍：现价刚跌破DCF安全边际，但周期位置在高位。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$81.49",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$4.16B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "企业价值 EV",
+      "value": "$4.75B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "15.06x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "15.49x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "PE（TTM）",
+      "value": "14.38x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收（TTM）",
+      "value": "$4664M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "33.5%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营业利润率",
+      "value": "8.2%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "自由现金流（TTM）",
+      "value": "$316M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "扣SBC后FCF（TTM）",
+      "value": "$306M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "FCF利润率",
+      "value": "6.8%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC",
+      "value": "19.3%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC（含租赁）",
+      "value": "22.2%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "D/E",
+      "value": "0.683",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "利息覆盖倍数",
+      "value": "18.7x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    }
+  ],
+  "financialsNote": "财务指标为 SEC EDGAR XBRL 计算的 TTM 口径，股价与市值取 2026-12-14 快照；EV 不含经营租赁（另列含租赁口径）。DCF 用 Garden Stage 模型：WACC 8.5%、永续增长 2%、前5年 FCF 增速由营收增速推导并钳制、后5年减半，起跳基数用扣 SBC 后 FCF，安全边际价为估值的 70%。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "订单爆发、价格回落：现价 $81.49 低于 DCF $118.31 与安全边际价 $82.81（贴线）。",
+      "claims": [
+        {
+          "text": "Everus 是 2024 年从 MDU 分拆的电气/机械与输配电承包商，2026Q3 营收 $1.38B、同比 +40.3%（有机 +35.8%），在手订单 $5.48B、同比 +86%。",
+          "kind": "事实",
+          "sources": [
+            "Everus Q3 综述"
+          ]
+        },
+        {
+          "text": "FY2026 指引年内三度上调至营收 $5.0–5.1B、EBITDA $485–495M，数据中心与高科技制造是主要驱动。",
+          "kind": "事实",
+          "sources": [
+            "Everus Q3 综述"
+          ]
+        },
+        {
+          "text": "DCF 估值 $118.31、70% 安全边际价 $82.81，现价 $81.49 为估值的 0.69 倍，低于两者——但仅贴线低于安全边际，且 DCF 用的是周期高位 FCF。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "分诊提示：ECG 指标被周期抬高——33.5% 营收增速与 86% 订单增长是超级周期读数，DCF 基数须按中周期打折理解。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "卖的是电工与项目管理，吃数据中心建设红利。",
+      "claims": [
+        {
+          "text": "电气与机械（E&M）约占收入八成：为数据中心装配电、开关柜、地下管线、消防与冷却系统；输配电（T&D）建维护电网线路与变电站。",
+          "kind": "事实",
+          "sources": [
+            "Everus 业务分析"
+          ]
+        },
+        {
+          "text": "2026 年收购 SE&M（$166M）与模块化厂商 Epsilon（$289M），预制/模块化产能是差异化抓手，订单中约 $742M 为收购带来。",
+          "kind": "事实",
+          "sources": [
+            "Deepval ECG 分析"
+          ]
+        },
+        {
+          "text": "客户集中度高：2026Q1 单一 E&M 客户占该分部收入 23.6%，超大云厂商资本开支节奏直接决定订单。",
+          "kind": "事实",
+          "sources": [
+            "Everus 业务分析"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "DCF $118.31，现价 $81.49 贴线双低，需打周期折扣看。",
+      "claims": [
+        {
+          "text": "Garden Stage DCF：扣 SBC 后 FCF $306M、前 5 年增速钳制 8.0%，估值 $118.31，安全边际价 $82.81；现价/估值 0.69，低于估值且刚低于安全边际价。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "三情景：保守 $85–104（数据中心资本开支降温、订单取消/推迟）；基准 $109–128（订单按计划转化、利润率守住）；乐观 $142–166（电网投资接力、模块化份额提升）。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "PE 14.4x、EV/FCF 15.1x，相对 EMCOR、Quanta、Comfort Systems 等同行明显折价，折价含周期与客户集中风险。",
+          "kind": "推断",
+          "sources": [
+            "Everus 估值分析"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "基本面",
+      "summary": "增长与利润率双升，营运资金是隐形杠杆。",
+      "claims": [
+        {
+          "text": "TTM 营收 $4.66B、增速 33.5%，营业利润率 8.2%，FCF $316M、FCF 利润率 6.8%，ROIC 19.3%，D/E 0.68，利息覆盖 18.7x。",
+          "kind": "事实",
+          "sources": [
+            "EDGAR 快照"
+          ]
+        },
+        {
+          "text": "Q3 毛利率 14.8%（+220bp），净利润 $91.9M、+61.2%，EBITDA 利润率 10.1%，经营杠杆在释放。",
+          "kind": "事实",
+          "sources": [
+            "TradingView ECG 对比"
+          ]
+        },
+        {
+          "text": "应收账款规模大、收购耗资 $380M 后债务上升，净杠杆约 0.7x 不高，但承包商的现金转换在下行期会迅速恶化。",
+          "kind": "推断",
+          "sources": [
+            "Everus 估值分析"
+          ]
+        },
+        {
+          "text": "订单 $5.48B 约为 TTM 营收的 1.2 倍，收入可见度在承包商中罕见地高，但订单取消与推迟条款未披露，质量待验证。",
+          "kind": "未知",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "护城河是熟练劳动力与客户关系，非资产。",
+      "claims": [
+        {
+          "text": "行业高度分散，胜负手是自有技工规模、预制产能与超大客户复购关系；Everus 有机增速 +36% 说明在抢份额。",
+          "kind": "事实",
+          "sources": [
+            "Deepval ECG 分析"
+          ]
+        },
+        {
+          "text": "T&D 分部订单同比 -1.2% 至 $371M、收入却 +14.4%，订单消耗快于新签，电网这条腿尚未接力。",
+          "kind": "事实",
+          "sources": [
+            "Everus 业务分析"
+          ]
+        },
+        {
+          "text": "承包商本质是人力生意，工资通胀与项目执行失误（固定价合同）是护城河的天然裂缝。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "赛道在超级周期，格局分散、强者恒强。",
+      "claims": [
+        {
+          "text": "竞争矩阵见下表：数据中心+电网投资构成大 TAM，竞争者包括 EMCOR、Quanta、Comfort Systems、MYR、IES 及 Rosendin 等非上市龙头。",
+          "kind": "事实",
+          "sources": [
+            "Deepval ECG 分析"
+          ]
+        },
+        {
+          "text": "同行远期 EV/EBITDA 中位数约 15x，Everus 约 11x，相对便宜；但其数据中心敞口与客户集中也最高。",
+          "kind": "事实",
+          "sources": [
+            "Everus 估值分析"
+          ]
+        },
+        {
+          "text": "竞争潜力大但周期性极强：订单 $5.48B 约等于一年收入，可见度高，然而订单质量（取消条款）未披露细节。",
+          "kind": "未知",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "潜在市场 TAM",
+            "数据中心+电网建设（超级周期）"
+          ],
+          [
+            "已开发市场",
+            "美国电气/机械与输配电承包"
+          ],
+          [
+            "主要竞争者",
+            "EMCOR、Quanta、Comfort Systems、MYR、IES、Rosendin"
+          ],
+          [
+            "行业平均 PE",
+            "未知（同行EV/EBITDA中位约15x）"
+          ],
+          [
+            "本股 PE",
+            "14.4x"
+          ],
+          [
+            "结论",
+            "竞争潜力大但周期强；相对同行便宜"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "分拆后管理层进取，并购节奏需盯。",
+      "claims": [
+        {
+          "text": "2026 年 1 月审计师由 Deloitte（MDU 遗留）换为 KPMG、无分歧披露；11 月授权 $100M 回购（至 2029 年）。",
+          "kind": "事实",
+          "sources": [
+            "Deepval ECG 分析"
+          ]
+        },
+        {
+          "text": "资本优先投向 9–10x 倍数的并购而非股东回报，整合与商誉风险随收购累积。",
+          "kind": "推断",
+          "sources": [
+            "Deepval ECG 分析"
+          ]
+        },
+        {
+          "text": "管理层持股与激励细节本次未核实，诚信项标未知；业绩披露与指引上调节奏透明。",
+          "kind": "未知",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "最大风险是把周期峰值当永续。",
+      "claims": [
+        {
+          "text": "监控点：订单增速与取消、单一客户占比、毛利率、应收账款周转、数据中心政策与云厂商资本开支指引。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "Q3 业绩后股价曾单周大跌约 29%，市场对数据中心依赖的定价极敏感，波动本身是风险的一部分。",
+          "kind": "事实",
+          "sources": [
+            "Everus 市场综述"
+          ]
+        },
+        {
+          "text": "价格纪律：现价 $81.49 贴线低于安全边际 $82.81，但 DCF 基数是高位 FCF；要求更厚安全垫或等订单质量验证——非买卖建议。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "与 STRL、IESC 等同批数据中心承包商相比，ECG 估值折价与客户集中度并存，横向比较时要同时看订单客户结构。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Everus Q3 综述",
+      "url": "https://thebuildout.co/company/ECG"
+    },
+    {
+      "title": "Deepval ECG 分析",
+      "url": "https://deepval.co/stock/ECG"
+    },
+    {
+      "title": "TradingView ECG 对比",
+      "url": "https://www.tradingview.com/news/zacks:959aa5f9e094b:0-sterling-vs-everus-which-data-center-stock-is-a-smarter-buy"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse 人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

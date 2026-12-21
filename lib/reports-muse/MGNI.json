@@ -1,0 +1,353 @@
+{
+ "ticker": "MGNI",
+ "companyName": "Magnite, Inc.",
+ "oneLiner": "独立卖方广告平台靠CTV 39%增速翻身，但政治广告是一次性顺风，DCF下现价明显高于估值。",
+ "generatedAt": "2026-12-21T12:00:00.000Z",
+ "financials": [
+  {
+   "label": "股价",
+   "value": "$31.15",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "市值",
+   "value": "$4.47B",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "企业价值 EV",
+   "value": "$4.44B",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF",
+   "value": "18.46x",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF（含租赁）",
+   "value": "18.72x",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "PE（TTM）",
+   "value": "24.73x",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "营收（TTM）",
+   "value": "$767M",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "营收增速（TTM同比）",
+   "value": "9.1%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "营业利润率",
+   "value": "18.4%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "自由现金流（TTM）",
+   "value": "$240M",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "扣SBC后FCF（TTM）",
+   "value": "$167M",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "FCF利润率",
+   "value": "31.4%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC",
+   "value": "15.3%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC（含租赁）",
+   "value": "14.6%",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "D/E",
+   "value": "0.372",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  },
+  {
+   "label": "利息覆盖倍数",
+   "value": "7.2x",
+   "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+  }
+ ],
+ "financialsNote": "财务指标为 SEC EDGAR XBRL 计算的 TTM 口径（截至 2026-09-30），股价与市值为 2026-12-14 筛选快照；EV 默认不含经营租赁，含租赁版单列。DCF 为 Garden Stage 模型（WACC 8.5%、永续增长2%、30%安全边际），基数用扣SBC后TTM FCF。报告由 Muse 人工研究成文，未使用 Gemini，不构成买卖建议。",
+ "sections": [
+  {
+   "dimension": "核心结论",
+   "summary": "CTV增长真实且强劲，但2026年数字被政治广告抬高，现价高于DCF估值、无安全边际。",
+   "claims": [
+    {
+     "text": "Q3营收2.042亿美元、同比增14%，Contribution ex-TAC增20%至2.006亿美元，CTV部分增39%至1.054亿美元、占53%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "2026年政治广告贡献预计超4,000万美元，远超年初1,500万美元预期，这部分2027年不会重复。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "TTM营收7.67亿美元、增速仅9.1%，FCF 2.40亿美元但扣SBC后仅1.67亿美元，SBC吃掉三成现金流。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "CTV占比过半是质变信号：公司从传统展示广告平台转型为流媒体广告基础设施，估值框架应从广告周期股向平台股迁移，但迁移需要非政治年份验证。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": null
+  },
+  {
+   "dimension": "生意与产品",
+   "summary": "全球最大独立卖方广告公司：帮媒体与流媒体平台用程序化方式卖广告库存，抽取分成。",
+   "claims": [
+    {
+     "text": "业务分CTV（联网电视）与DV+（展示、视频、音频等），CTV是增长引擎，DV+仅个位数增长。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "收入随广告主预算与媒体库存量波动，是典型的顺周期平台生意，而非订阅制。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "管理层预计CTV未来3–5年约25%年增速、2027年剔除政治广告后总增速超15%，属公司指引而非已实现。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "DV+仅增5%说明传统业务接近成熟，公司增长越来越单腿依赖CTV，集中度风险在业务结构层面上升。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": null
+  },
+  {
+   "dimension": "股价与估值",
+   "summary": "Garden Stage DCF估值$20.79，70%安全边际价$14.55；现价$31.15为估值的1.50倍，高于估值、高于70%价。",
+   "claims": [
+    {
+     "text": "DCF口径（lib/dcf.ts）：WACC 8.5%、永续增长2%、前5年FCF增速4.6%（营收增速推导钳制）、后5年减半，基数用扣SBC后TTM FCF，净债务=EV-市值。估值$20.79，70%价$14.55，现价/估值=1.50，现价高于估值、高于70%安全边际价。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "保守情景$15.83：增速减半、WACC升至9.5%；基准情景$20.79：模型原参数；乐观情景$28.20：增速上浮50%（上限12%）、WACC降至7.5%。三情景均为假设驱动，不是预测。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "周期警告：2026年FCF含政治广告高峰，DCF基数偏高，中周期估值应低于模型值。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "本节只给估值区间与安全边际位置，不给买卖建议；是否行动取决于投资者自己的周期判断与仓位纪律。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": null
+  },
+  {
+   "dimension": "基本面",
+   "summary": "盈利能力改善明显，EBITDA利润率走向38.5%，但现金流质量被SBC打折。",
+   "claims": [
+    {
+     "text": "公司上调2026年ex-TAC增速至约17%、调整后EBITDA增速约30%、FCF增速超60%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "营业利润率18.5%、FCF利润率31.4%看似优秀，但扣SBC后FCF利润率降至约22%，真实股东现金流要打折看。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "D/E 0.37、利息覆盖7.2倍，杠杆可控；ROIC 15.3%中规中矩，不算复利机器。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "自由现金流增速指引超60%部分来自营运资金与政治广告回款，现金流的周期高点特征明显，不宜年化。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": null
+  },
+  {
+   "dimension": "护城河",
+   "summary": "护城河是独立性与媒体关系：不与客户竞争库存，但面对Google与各大平台的挤压。",
+   "claims": [
+    {
+     "text": "作为独立卖方平台，不自营媒体库存，与出版商利益一致，这是对Google一体化模式的差异化卖点。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "与头部流媒体的长期合作与程序化基础设施形成规模壁垒，前十大CTV账户增速达40%中段。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "但广告主预算可快速迁移，DSP与围墙花园（Amazon、Roku、Google）都在争夺同一笔预算，护城河偏薄。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "Google广告技术反垄断救济若落地，独立卖方平台可能获得份额转移，这是未计入指引的期权价值，但时间与幅度都未知。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": null
+  },
+  {
+   "dimension": "竞争矩阵",
+   "summary": "CTV程序化渗透潜力大；本股估值不便宜，且2026年基数含政治广告水分。",
+   "claims": [
+    {
+     "text": "流媒体广告从直销转向程序化是结构性趋势，已开发市场快速扩大，竞争潜力大。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "竞争者包括Google Ad Manager、Amazon、Roku、The Trade Desk（买方）与各媒体自建平台；行业平均PE无统一口径，标未知。",
+     "kind": "未知",
+     "sources": []
+    },
+    {
+     "text": "本股PE 24.7倍、EV/FCF 18.5倍，对广告周期股不算便宜，且TTM利润含政治广告高峰。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "份额竞争的核心是头部流媒体的程序化预算分配，独立平台的价值随程序化渗透率上升而放大，反之则被直销与围墙花园挤压。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": {
+    "headers": [
+     "项目",
+     "内容"
+    ],
+    "rows": [
+     [
+      "总潜在市场",
+      "全球程序化广告，CTV为最快子集（规模口径不一，未知）"
+     ],
+     [
+      "已开发市场",
+      "CTV ex-TAC季度1.05亿美元、占公司53%"
+     ],
+     [
+      "主要竞争者",
+      "Google、Amazon、Roku、The Trade Desk、媒体自建"
+     ],
+     [
+      "行业平均PE",
+      "未知"
+     ],
+     [
+      "本股PE",
+      "24.73x"
+     ],
+     [
+      "结论",
+      "竞争潜力大；相对同行不便宜，基数含政治广告"
+     ]
+    ]
+   }
+  },
+  {
+   "dimension": "管理层与诚信",
+   "summary": "管理层指引上调有业绩支撑，Google反垄断救济是未计入的期权；SBC偏高是扣分项。",
+   "claims": [
+    {
+     "text": "2027年展望明确未计入Google广告技术案救济的潜在利好，口径相对克制。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "SBC规模大（FCF与扣SBC后FCF差约7,400万美元），管理层激励与股东稀释需持续监控。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "并购整合（SpotX、SpringServe等历史交易）的商誉与减值风险本报告未逐项核查，标未知。",
+     "kind": "未知",
+     "sources": []
+    }
+   ],
+   "table": null
+  },
+  {
+   "dimension": "风险与监控点",
+   "summary": "风险排序：广告周期下行、政治广告退潮后的增速台阶、Google与围墙花园挤压。",
+   "claims": [
+    {
+     "text": "监控点一：2027年剔除政治广告后的实际增速是否兑现超15%的指引。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "监控点二：CTV增速与前十大账户留存，若头部媒体转自建或独家合作，平台价值迅速缩水。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "监控点三：SBC占FCF比例与股本变化，现金流再好也要看每股口径。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "用每股口径看，SBC稀释使股东实际获得的现金流增速低于公司口径，长期复利要看股本是否净收缩。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": null
+  }
+ ],
+ "sources": [
+  {
+   "title": "Magnite Q3 2026业绩发布",
+   "url": "https://dotcom-edge-prod.ind7f52b.eas.morningstar.com/news/globe-newswire/9870532/magnite-reports-third-quarter-2026-results"
+  },
+  {
+   "title": "Magnite Q3电话会要点",
+   "url": "https://www.nasdaq.com/articles/magnite-q3-earnings-call-highlights"
+  }
+ ],
+ "usage": [
+  {
+   "step": "Muse 人工研究成文",
+   "model": "muse",
+   "promptTokens": 0,
+   "outputTokens": 0,
+   "estimatedCostUsd": 0
+  }
+ ],
+ "totalEstimatedCostUsd": 0
+}

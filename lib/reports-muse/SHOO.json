@@ -1,0 +1,296 @@
+{
+  "ticker": "SHOO",
+  "companyName": "Steven Madden, Ltd.",
+  "oneLiner": "时尚鞋履加Kurt Geiger高端化：并购驱动增速20%，但有机增长与关税敞口才是真实考题。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价/市值",
+      "value": "$32.39 / $2.37B",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "TTM营收/增速",
+      "value": "$2.83B / 20.4%",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "营业利润率/FCF利润率",
+      "value": "8.7% / 7.2%",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "TTM FCF",
+      "value": "$205M",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "EV/FCF（不含/含租赁）",
+      "value": "12.17x / 13.4x",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "PE",
+      "value": "—",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "ROIC（不含/含租赁）",
+      "value": "16.3% / 13.7%",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "D/E / 利息覆盖",
+      "value": "0.118 / —",
+      "basis": "EDGAR TTM，截至2026-09-30；股价/市值2026-12-14快照"
+    }
+  ],
+  "financialsNote": "数字来自EDGAR TTM快照（截至2026-09-30，股价市值2026-12-14）；DCF按lib/dcf.ts Garden Stage公式，估值仅供参考、非买卖建议。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "报表增速亮眼，内生动能刚修复。",
+      "claims": [
+        {
+          "text": "TTM营收$2.83B、增速20.4%主要来自2025年5月并入Kurt Geiger。把数字放在一起看：20.4%的TTM增速里并购贡献过半，有机增速刚在2026Q2转正至双位数，DCF取8%增长上限明显偏乐观，估值结论必须打折。EV/FCF 12.2x看似不贵，但营业利润率8.7%处于修复期，正常化利润率若回到双位数，倍数会更便宜；若关税升级或Kurt Geiger热度消退，利润率修复会被打断。研究重点是有机增速、私有品牌收缩节奏、中国产能转移进度与Kurt Geiger美国新店回报。长期画像是时尚命中率加高端化转型的组合，波动注定高于必需消费，仓位思维应预留品味周期反转的空间。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "2026Q2营收+19.1%，剔除Kurt Geiger仍+11.2%，有机增长转正。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "快照PE缺失（TTM净利润口径异常），EV/FCF 12.2x更可比。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "时尚鞋履的生意是命中率游戏：设计团队对趋势的判断速度决定当季成败，Steve Madden的快反供应链是其数十年立足之本。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "批发为体、DTC为翼，高端化是方向。",
+      "claims": [
+        {
+          "text": "Steve Madden主品牌加Kurt Geiger London，后者单季营收约$143M且中双位数增长。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "批发鞋类、批发配饰/服装、DTC三线，DTC毛利率约64%。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "自有品牌与授权品牌并行，private label业务在主动收缩。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Kurt Geiger把公司从中端批发带向高端DTC，客单价与毛利率结构改善，但也带来英国消费与租金成本的新敞口。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "Garden Stage DCF估值$49.51（WACC 8.5%、前5年FCF增速8.0%、后5年减半、永续2%、扣SBC后FCF为基数）",
+      "claims": [
+        {
+          "text": "DCF估值$49.51，70%安全边际价$34.65，现价$32.39为估值的65%。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "现价低于DCF估值，已低于70%安全边际价。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "三情景：保守$35.40（增速-3pp、WACC 9.5%）/ 基准$49.51 / 乐观$67.07（增速+3pp、WACC 7.5%），现价在区间外。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "失真警告（重要）：TTM营收增速20%含Kurt Geiger并表，DCF据此取8%增长上限且FCF含并购整合期波动，$49.51估值偏乐观；有机增速与正常化利润率才是估值锚。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "基本面",
+      "summary": "毛利率修复，杠杆可控。",
+      "claims": [
+        {
+          "text": "2026Q2批发毛利率35.2%、DTC 64.0%，均同比提升，靠提价与促销减少。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "D/E 0.12、含租赁EV/FCF 13.4x，资产负债表不紧张。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "营业利润率TTM 8.7%偏低，含并购整合与关税冲击期成本。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "中国产能占比约56%是关税敞口的核心，公司计划两年内降至50%以下，转移进度与成本是利润率的关键变量。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "快时尚设计与渠道速度是护城河，深度有限。",
+      "claims": [
+        {
+          "text": "快速跟款与批发渠道覆盖是其传统优势，DTC数据反馈缩短周期。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "Kurt Geiger提供高端品牌与英国/欧洲渠道，补齐组合短板。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "时尚品味易变，品牌热度需持续产品命中来维持。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "手袋品类（Steve Madden与Kensington系列）增速快于鞋类，配饰占比提升有助于平滑鞋类时尚周期。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "见下表。",
+      "claims": [
+        {
+          "text": "竞争格局、市场规模与贵贱结论见下表；行业平均PE无统一公开口径，故标未知不编造。",
+          "kind": "未知",
+          "sources": []
+        },
+        {
+          "text": "判断竞争潜力时更看份额变化与渠道/品牌心智，而非单年增速，因为并购与周期都会污染增速信号。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "与竞品相比，本股的相对便宜或昂贵必须结合利润质量（一次性成分、杠杆、租赁）一起看，单看PE会误判。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "市场",
+            "全球时尚鞋履与配饰，细分中高端女鞋/手袋"
+          ],
+          [
+            "已开发市场",
+            "TTM营收$2.83B，Kurt Geiger年化约$570M"
+          ],
+          [
+            "主要竞争者",
+            "Tapestry、Capri、Deckers、Skechers、快时尚与百货自有品牌"
+          ],
+          [
+            "行业平均PE",
+            "未知（无统一口径）"
+          ],
+          [
+            "本股PE",
+            "未知（快照缺失）"
+          ],
+          [
+            "结论",
+            "竞争潜力靠高端化与国际化；估值看似不贵，但增速含并购、利润率待修复"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "创始人色彩浓，执行记录以并购整合验证中。",
+      "claims": [
+        {
+          "text": "管理层对关税假设（10%后升至15%）在指引中明确披露。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Kurt Geiger美国开店与国际扩张按计划推进。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "历史上的创始人相关治理事项本次未核实最新状态。",
+          "kind": "未知",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "盯有机增长、关税、中国产能占比。",
+      "claims": [
+        {
+          "text": "监控：剔除并购的有机增速与private label收缩幅度。复核时点建议放在下一季财报与订单披露之后，用同一套DCF假设重算，避免因单季噪音频繁改结论。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "监控：中国采购占比（约56%）下降进度与关税实际税率。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "监控：Kurt Geiger美国新店四墙盈利与同店增速。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steve Madden Q2 2026 results",
+      "url": "https://investor.stevemadden.com/news-releases/steve-madden-announces-second-quarter-2026-results"
+    },
+    {
+      "title": "SHOO Q2 FY2026 earnings call",
+      "url": "https://backpack.exchange/stocks/SHOO/earnings/transcripts/fy2026-q2"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

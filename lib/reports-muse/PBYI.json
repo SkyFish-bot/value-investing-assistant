@@ -1,0 +1,342 @@
+{
+ "ticker": "PBYI",
+ "companyName": "Puma Biotechnology, Inc.",
+ "oneLiner": "单品 NERLYNX 撑起盈利、alisertib 决定第二曲线的肿瘤药公司，DCF 显示低于安全边际价，但单品与仿制药风险让估值必须打折看。",
+ "generatedAt": "2026-12-21T12:00:00.000Z",
+ "financials": [
+  {
+   "label": "股价",
+   "value": "$7.33",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "市值",
+   "value": "$379M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF",
+   "value": "7.32x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF（含租赁）",
+   "value": "7.43x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "PE",
+   "value": "15.9x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "TTM 营收",
+   "value": "$232M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "营收增速",
+   "value": "9.3%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "营业利润率",
+   "value": "11.3%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "TTM FCF",
+   "value": "$46M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "FCF 利润率",
+   "value": "19.9%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC",
+   "value": "19.7%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC（含租赁）",
+   "value": "19.4%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "Debt/Equity",
+   "value": "0.000",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "利息覆盖",
+   "value": "12.9x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  }
+ ],
+ "financialsNote": "财务指标取自 2026-12-14 筛选快照（EDGAR TTM，截至 2026-09-30；股价/市值同日）。EV 与净债务不含租赁，与筛选口径一致；含租赁口径见 financials。DCF 为 Garden Stage 模型机械计算，非买卖建议。",
+ "sections": [
+  {
+   "dimension": "核心结论",
+   "summary": "便宜有原因：现金流真实，但收入几乎全靠一款药。",
+   "claims": [
+    {
+     "text": "TTM 营收 $232M、FCF $46M、营业利润率 11.3%，已是盈利的商业化药企，不是烧钱型生物科技。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "产品收入全部来自 NERLYNX，另有少量特许权收入；单品依赖是核心风险，任何需求或专利变化都直接打穿利润表。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "2026 年公司指引产品收入 $206–208M、净利润 $20–22M，需求连续第二年增长，但特许权收入因中国仿制药竞争被下调。把这家公司看成两部分最清楚：一部分是正在产现金的 NERLYNX，另一部分是尚未证明的 alisertib 期权，两部分要用完全不同的折现率。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "生意与产品",
+   "summary": "卖的是 HER2 乳腺癌的强化辅助治疗，管线在赌 alisertib。",
+   "claims": [
+    {
+     "text": "NERLYNX（neratinib）用于 HER2 阳性早期乳腺癌曲妥珠单抗后的强化辅助治疗，及晚期联合卡培他滨治疗。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "Q3 2026 产品收入 $54.1M，美国需求瓶数同比 +5%，但环比 -3%，增长并不平滑。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "alisertib（极光激酶 A 抑制剂）在 HR+/HER2- 转移性乳腺癌与小细胞肺癌做 II 期，2027 上半年计划与监管沟通 III 期设计。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "管线成败是二元事件：在数据确证前，它只能算期权，不能算入确定性现金流。NERLYNX 的临床定位是强化辅助而非一线治疗，患者池天然有限，这决定了它很难靠放量实现二次增长，提价与净价管理更重要。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "股价与估值",
+   "summary": "DCF 估值高于现价且现价低于 70% 安全边际价，但前提是 NERLYNX 现金流不塌。",
+   "claims": [
+    {
+     "text": "Garden Stage DCF：WACC 8.5%、永续增长 2%、前5年 FCF 增速 4.7%（后5年减半）、基数 FCF $39M（扣 SBC 口径优先），每股估值 $14.09，70% 安全边际价 $9.86，现价 $7.33 为估值的 52%；现价低于估值，低于安全边际价。",
+     "kind": "事实",
+     "sources": [
+      "lib/dcf.ts Garden Stage DCF"
+     ]
+    },
+    {
+     "text": "失真警告：DCF 把 TTM FCF 外推十年，默认单品药现金流长期延续；专利到期、仿制药与竞品疗法升级都可能让 FCF 断崖式下降，这是本估值最大的脆弱点。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "三情景：保守 $7–10（NERLYNX 缓慢衰减、管线归零）；基准 $12–15（需求温和增长、管线部分计价）；乐观 $18–24（alisertib III 期成功并获批）。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "现价相对基准情景有折价，但折价对应的正是单品风险，不宜把 DCF 数字当作确定价值。估值上最敏感的不是 WACC，而是现金流持续年限：若 NERLYNX 现金流只维持五年而非十年，DCF 价值会接近腰斩。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "基本面",
+   "summary": "财务已转正，资产负债表干净。",
+   "claims": [
+    {
+     "text": "D/E 为 0、利息覆盖 12.9x，净现金状态，短期生存风险低。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "FCF 利润率 19.9%，扣 SBC 后 FCF $39M，现金转化质量尚可。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "ROIC 19.7%，对单品药企属不错，但分母小、波动大。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "研发费用随 alisertib 试验推进上升，利润率会被管线投入牵制。利润表质量的关键在扣除项：总收入与净产品收入之间的差额扩大，往往比需求瓶数更早暴露定价压力。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "护城河",
+   "summary": "护城河是专利与专科渠道，不是品牌。",
+   "claims": [
+    {
+     "text": "专利与适应症定位构成阶段性壁垒，但中国已出现仿制药并触发特许权收入调减，壁垒并非永久。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "专科药房与肿瘤医生渠道有粘性，需求连续两年增长说明临床定位仍成立。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "与罗氏、阿斯利康等大药企的 HER2 疗法相比，Puma 没有组合协同与研发规模优势。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "真正的护城河检验在 alisertib：若成为同类首创，壁垒重建；否则公司随 NERLYNX 生命周期衰减。专科渠道的粘性来自医生习惯与患者支持项目，但这类粘性在同类更优疗法出现时会被快速打破。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "竞争矩阵",
+   "summary": "市场大，但 Puma 只占一个窄缝。",
+   "claims": [
+    {
+     "text": "HER2 阳性乳腺癌治疗市场规模数百亿美元量级（TAM 大），但强化辅助这一细分已开发市场小得多。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "竞品包括罗氏 Herceptin/Perjeta/Kadcyla、阿斯利康 Enhertu、诺华 Tykerb 及仿制 neratinib。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "行业平均 PE 无统一公开口径，标未知；本股 PE 15.9x，低于多数盈利生物科技，但高于仿制药风险定价的水平。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "结论：竞争潜力取决于管线而非现有份额；相对竞品不算贵，但便宜对应单品与专利风险。竞争格局的真正变量是 HER2 疗法代际更替速度，Enhertu 等 ADC 药物向早期治疗前移会压缩强化辅助的空间。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": {
+    "headers": [
+     "项目",
+     "内容"
+    ],
+    "rows": [
+     [
+      "TAM",
+      "HER2 乳腺癌治疗数百亿美元量级"
+     ],
+     [
+      "已开发细分",
+      "强化辅助治疗，NERLYNX 年销约 $0.21B"
+     ],
+     [
+      "主要竞品",
+      "罗氏、阿斯利康 Enhertu、诺华 Tykerb、仿制药"
+     ],
+     [
+      "行业平均 PE",
+      "未知（无统一口径）"
+     ],
+     [
+      "本股 PE",
+      "15.9x"
+     ],
+     [
+      "结论",
+      "潜力在管线；价格不贵但单品风险定价"
+     ]
+    ]
+   }
+  },
+  {
+   "dimension": "管理层与诚信",
+   "summary": "创始人长期掌舵，执行纪律尚可，诚信无已知重大污点。",
+   "claims": [
+    {
+     "text": "董事长兼 CEO Alan Auerbach 长期领导，公司强调财务纪律并上调 2026 净利润指引。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "在收入指引下调时同步披露中国仿制药影响，信息披露相对坦率。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "管理层同时探索引进新管线以分散单品风险，方向正确但尚未落地。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "未知：内部人持股与薪酬细节本次未核实，不做判断。管理层把净利润指引上调而收入指引下调，说明利润来自费用控制而非增长，这种利润质量要打折。",
+     "kind": "未知",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "风险与监控点",
+   "summary": "监控点全在单品与管线两个变量上。",
+   "claims": [
+    {
+     "text": "NERLYNX 美国需求瓶数与净价（扣除项）变化，是每季第一指标。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "中国及其他市场仿制药份额扩大速度，决定特许权收入衰减曲线。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "alisertib ALISCA-Breast1/Lung 数据与 2027 年 III 期设计沟通结果。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "若引进新资产，价格与融资方式（是否稀释）需重点核查。最大的下行情形是仿制药在美国落地叠加管线失败，公司将只剩衰减中的单品现金流与净现金。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Puma Q2 2026 业绩",
+   "url": "https://www.pumabiotechnology.com/news/2026/20260806Q2.html"
+  },
+  {
+   "title": "Puma Q3 2026 电话会",
+   "url": "https://www.nasdaq.com/articles/puma-biotechnology-pbyi-q3-2026-earnings-call-transcript"
+  },
+  {
+   "title": "Zacks 分析",
+   "url": "https://www.zacks.com/stock/news/3038075/pbyi-stock-falls-19-in-a-month-heres-what-you-should-know"
+  }
+ ],
+ "usage": [
+  {
+   "step": "Muse 人工研究成文",
+   "model": "muse",
+   "promptTokens": 0,
+   "outputTokens": 0,
+   "estimatedCostUsd": 0
+  }
+ ],
+ "totalEstimatedCostUsd": 0
+}

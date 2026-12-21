@@ -1,0 +1,356 @@
+{
+  "ticker": "CVSA",
+  "companyName": "Covista Inc.",
+  "oneLiner": "美国最大医疗教育集团：招生连增13季，现价贴着DCF安全边际价，政策是最大变量。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$111.89",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$3.72B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "企业价值 EV",
+      "value": "$4.00B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "11.29x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "12.00x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "PE（TTM）",
+      "value": "14.47x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收（TTM）",
+      "value": "$2003M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "9.3%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营业利润率",
+      "value": "19.8%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "自由现金流（TTM）",
+      "value": "$355M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "扣SBC后FCF（TTM）",
+      "value": "$314M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "FCF利润率",
+      "value": "17.7%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC",
+      "value": "18.0%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC（含租赁）",
+      "value": "15.7%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "D/E",
+      "value": "0.355",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "利息覆盖倍数",
+      "value": "8.9x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    }
+  ],
+  "financialsNote": "财务指标为 SEC EDGAR XBRL 计算的 TTM 口径，股价与市值取 2026-12-14 快照；EV 不含经营租赁（另列含租赁口径）。DCF 用 Garden Stage 模型：WACC 8.5%、永续增长 2%、前5年 FCF 增速由营收增速推导并钳制、后5年减半，起跳基数用扣 SBC 后 FCF，安全边际价为估值的 70%。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "现金机器遇上政策定价：现价 $111.89 低于 DCF $159.01、略高于安全边际价 $111.30。",
+      "claims": [
+        {
+          "text": "Covista（原 Adtalem，2026 年 2 月更名）运营 Chamberlain 护理、Walden 在线、Ross/AUC 医学院与兽医学院，学生逾 10 万、年毕业医疗专业人员逾 2.4 万。",
+          "kind": "事实",
+          "sources": [
+            "Covista FY2027Q1 业绩"
+          ]
+        },
+        {
+          "text": "FY2027Q1 营收 $511.5M、同比 +10.7%，总招生 104,713 人、+7.6%，连续 13 季增长；上调 FY2027 指引至营收 $2.06–2.095B、调整后 EPS $9.00–9.20。",
+          "kind": "事实",
+          "sources": [
+            "Covista FY2027Q1 业绩"
+          ]
+        },
+        {
+          "text": "DCF 估值 $159.01、70% 安全边际价 $111.30，现价 $111.89 为估值的 0.70 倍：低于估值、但尚未低于安全边际价，差一口气。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "分诊提示：CVSA 现金流与利润率指标干净，主要失真风险不在报表而在政策——助学贷款与收入溢价测试决定招生天花板。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "卖的是医疗人才短缺的「产能」，学位即产品。",
+      "claims": [
+        {
+          "text": "Chamberlain 是美国护理教育龙头（24 个校区+在线），Walden 为在线研究生教育（护理、心理咨询、社工等），医/兽医学院在加勒比。",
+          "kind": "事实",
+          "sources": [
+            "Arberion Covista 分析"
+          ]
+        },
+        {
+          "text": "FY2026 营收 $1.954B、+9.3%，Walden +16.1% 为增长引擎，Chamberlain +3.4% 偏慢，学费上涨与招生双驱动。",
+          "kind": "事实",
+          "sources": [
+            "Arberion Covista 分析"
+          ]
+        },
+        {
+          "text": "与 Advocate Health 的护理合作已在威斯康星招生，雇主渠道招生是把「缺人」直接变生源的新打法。",
+          "kind": "事实",
+          "sources": [
+            "Covista FY2027Q1 业绩"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "DCF $159.01，现价低于估值、未低于安全边际 $111.30。",
+      "claims": [
+        {
+          "text": "Garden Stage DCF：扣 SBC 后 FCF $314M、前 5 年增速 4.6%，估值 $159.01，安全边际价 $111.30；现价/估值 0.70，低于估值但高于安全边际价。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "三情景：保守 $114–140（助学贷款上限与收入溢价测试收紧、招生转负）；基准 $146–172（招生中个位数增长、回购持续）；乐观 $191–223（雇主渠道与新校区放量、利润率扩张）。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "PE 14.5x、EV/FCF 11.3x，在教育股中不贵；市场折价主要来自监管风险而非当期盈利。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "基本面",
+      "summary": "利润率与现金流都强，回购力度大。",
+      "claims": [
+        {
+          "text": "TTM 营收 $2.00B、增速 9.3%，营业利润率 19.8%，FCF $355M、FCF 利润率 17.7%，ROIC 18.0%，D/E 0.36，利息覆盖 8.9x。",
+          "kind": "事实",
+          "sources": [
+            "EDGAR 快照"
+          ]
+        },
+        {
+          "text": "FY2026 调整后 EBITDA $521.7M、利润率 26.7%，调整后 EPS $8.25、+23.7%，回购对 EPS 贡献显著，剩余授权约 $662M。",
+          "kind": "事实",
+          "sources": [
+            "Covista 研究报告"
+          ]
+        },
+        {
+          "text": "隐忧：信用损失准备上升、Q1 经营现金流同比下降，TTM FCF 已从高点回落，现金质量需跟踪。",
+          "kind": "事实",
+          "sources": [
+            "Deepval CVSA 分析"
+          ]
+        },
+        {
+          "text": "Walden 招生 +12.8% 创新高、Chamberlain 仅 +1.3%，增长结构分化：在线研究生教育强、线下护理产能受限，分部要分开看。",
+          "kind": "事实",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "护城河是牌照、临床资源与规模，非品牌溢价。",
+      "claims": [
+        {
+          "text": "护理教育受临床实习名额与师资限制，传统院校产能封顶，Chamberlain 的校区网络与临床合作构成供给侧壁垒。",
+          "kind": "推断",
+          "sources": [
+            "Arberion Covista 分析"
+          ]
+        },
+        {
+          "text": "Walden 的在线规模与课程上新速度（新项目已招 2,000+ 人）是运营护城河，但与 WGU 等低价非营利对手正面竞争。",
+          "kind": "事实",
+          "sources": [
+            "Covista FY2027Q1 业绩"
+          ]
+        },
+        {
+          "text": "营利性教育的历史声誉包袱仍在，任何招生话术或就业数据争议都会被放大，信任护城河偏薄。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "需求结构性短缺，供给受牌照约束，格局有利。",
+      "claims": [
+        {
+          "text": "竞争矩阵见下表：医疗人才缺口是结构性 TAM，传统院校产能受限使溢出需求流向 Chamberlain 与加勒比医学院，竞争潜力中上。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "在线对手包括 Grand Canyon、Strategic Education、Perdoceo 与 WGU；本股 PE 14.5x 相对同行不贵，折价含政策风险。",
+          "kind": "事实",
+          "sources": [
+            "Deepval CVSA 分析"
+          ]
+        },
+        {
+          "text": "行业平均 PE 无统一口径标未知；贵贱判断主要依据自身 DCF 与现金流收益率。",
+          "kind": "未知",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "潜在市场 TAM",
+            "美国医疗人才缺口（结构性，口径不一）"
+          ],
+          [
+            "已开发市场",
+            "护理/医疗/兽医/行为健康学位教育"
+          ],
+          [
+            "主要竞争者",
+            "Grand Canyon、Strategic Education、Perdoceo、WGU、州立院校"
+          ],
+          [
+            "行业平均 PE",
+            "未知"
+          ],
+          [
+            "本股 PE",
+            "14.5x"
+          ],
+          [
+            "结论",
+            "竞争潜力中上；相对同行不贵，折价在政策"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "转型叙事清晰，CFO 交接中。",
+      "claims": [
+        {
+          "text": "公司由 DeVry 集团逐步剥离非医疗业务、2026 年更名为 Covista，组合聚焦医疗教育的战略执行连贯。",
+          "kind": "事实",
+          "sources": [
+            "Walnut Covista 分析"
+          ]
+        },
+        {
+          "text": "CFO Robert Phelan 宣布计划退休、留任至继任者确定，交接期财务口径与资本配置连续性需观察。",
+          "kind": "事实",
+          "sources": [
+            "Covista FY2027Q1 业绩"
+          ]
+        },
+        {
+          "text": "管理层以大额回购为主要资本配置，年回购约 8% 股份，激进程度在政策风险未明时值得商榷。",
+          "kind": "推断",
+          "sources": [
+            "Deepval CVSA 分析"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "政策变量压倒经营变量。",
+      "claims": [
+        {
+          "text": "2026 年 7 月起的联邦助学贷款上限已影响医/兽医学院招生；收入溢价（earnings premium）测试首批数据 2027 年初落地，Walden 是主要受测对象。",
+          "kind": "事实",
+          "sources": [
+            "Deepval CVSA 分析"
+          ]
+        },
+        {
+          "text": "监控点：分校招生增速（Chamberlain 仅 +1% 出头）、信用损失、FCF 走势、政策测试结果与新 CFO 人选。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "价格纪律：估值 $159.01、安全边际 $111.30，现价 $111.89 介于两者之间；政策明朗或价格跌破安全边际，赔率才清晰——非买卖建议。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "回购年耗约 8% 股份，若政策冲击导致招生转负，高回购加杠杆的组合会放大下行，资本配置纪律是监控重点。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Covista FY2027Q1 业绩",
+      "url": "https://www.earningswhispers.com/epsdetails/CVSA"
+    },
+    {
+      "title": "Arberion Covista 分析",
+      "url": "https://arberion.com/en/stocks/covista-cvsa-nyse/rvw70e98qq/synthesis"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse 人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

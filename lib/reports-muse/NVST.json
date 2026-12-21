@@ -1,0 +1,354 @@
+{
+  "ticker": "NVST",
+  "companyName": "Envista Holdings Corp",
+  "oneLiner": "牙科巨头Envista：5.9倍PE是假象（含一次性收益），真实估值在DCF之上。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$23.21",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$3.72B",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "企业价值 EV",
+      "value": "$3.99B",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "16.50x",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "17.15x",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "PE（TTM）",
+      "value": "5.87x",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收（TTM）",
+      "value": "$2878M",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "9.8%",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营业利润率",
+      "value": "25.4%",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "自由现金流（TTM）",
+      "value": "$242M",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "扣SBC后FCF（TTM）",
+      "value": "$202M",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "FCF利润率",
+      "value": "8.4%",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC",
+      "value": "20.2%",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC（含租赁）",
+      "value": "19.1%",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "D/E",
+      "value": "0.463",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "利息覆盖倍数",
+      "value": "—（利息支出缺失/极低）",
+      "basis": "EDGAR TTM，截至 2026-10-02；股价市值 2026-12-14 快照"
+    }
+  ],
+  "financialsNote": "财务指标为 SEC EDGAR XBRL 计算的 TTM 口径，股价与市值取 2026-12-14 快照；EV 不含经营租赁（另列含租赁口径）。DCF 用 Garden Stage 模型：WACC 8.5%、永续增长 2%、前5年 FCF 增速由营收增速推导并钳制、后5年减半，起跳基数用扣 SBC 后 FCF，安全边际价为估值的 70%。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "低 PE 是会计幻觉：现价 $23.21 高于 DCF $21.04 与安全边际 $14.73。",
+      "claims": [
+        {
+          "text": "Envista 旗下 30 多个牙科品牌（Nobel Biocare 种植、Ormco 正畸、Spark 隐形矫治、DEXIS 影像、Kerr 耗材），2026Q3 销售 $691.5M、核心增长 2.7%。",
+          "kind": "事实",
+          "sources": [
+            "Envista 2026Q3 业绩稿"
+          ]
+        },
+        {
+          "text": "Q3 GAAP 净利润 $508M 含约 $428M 非现金汇兑结转收益，TTM PE 5.9x 严重失真；调整后 EPS $0.40、同比 +25%，全年指引 $1.54–1.58。",
+          "kind": "事实",
+          "sources": [
+            "Envista 2026Q3 业绩稿"
+          ]
+        },
+        {
+          "text": "DCF 估值 $21.04、70% 安全边际价 $14.73，现价 $23.21 为估值的 1.10 倍，高于两者——按现金流看并不便宜。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "分诊提示：NVST 是典型指标失真样本——营业利润率与 PE 被一次性汇兑收益污染，必须用调整后 EPS 与 FCF 口径判断。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "卖种植体、矫治器与牙科设备，吃老龄化与美学需求。",
+      "claims": [
+        {
+          "text": "专科产品与技术（种植+正畸）Q3 销售 $443.7M、核心 +2.0%；设备与耗材 $247.8M、核心 +4.1%，两分部均正增长。",
+          "kind": "事实",
+          "sources": [
+            "Envista 2026Q3 业绩稿"
+          ]
+        },
+        {
+          "text": "种植销售中个位数增长、Spark 隐形矫治高个位数增长；传统托槽钢丝高个位数下滑，主因中国经销商为集采（VBP）去库存。",
+          "kind": "事实",
+          "sources": [
+            "Zacks NVST 点评"
+          ]
+        },
+        {
+          "text": "全年核心销售增长指引收窄至 3.75%–4.25%，调整后 EBITDA 增长 12.5%–14%，利润弹性大于收入。",
+          "kind": "事实",
+          "sources": [
+            "Envista 2026Q3 业绩稿"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "DCF $21.04，现价 $23.21 高于估值与安全边际 $14.73。",
+      "claims": [
+        {
+          "text": "Garden Stage DCF：扣 SBC 后 FCF $202M、前 5 年增速 4.9%，估值 $21.04，安全边际价 $14.73；现价/估值 1.10，不低于两者。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "三情景：保守 $15–19（中国集采扩围、种植增速停滞）；基准 $19–23（核心增长约 4%、利润率缓升）；乐观 $25–29（Spark 份额加速、种植恢复高个位数）。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "EV/FCF 16.5x、按调整后 EPS 约 15x PE，对 4% 核心增长的牙科资产属合理偏贵，与 DCF 结论一致。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "基本面",
+      "summary": "利润率在修复，现金转换约 100%。",
+      "claims": [
+        {
+          "text": "TTM 营收 $2.88B、增速 9.8%（含口径因素），营业利润率 25.4% 受一次性收益抬高，FCF $242M、FCF 利润率 8.4%，ROIC 20.2%，D/E 0.46。",
+          "kind": "事实",
+          "sources": [
+            "EDGAR 快照"
+          ]
+        },
+        {
+          "text": "Q3 调整后 EBITDA $106M、利润率 15.3%（+80bp），经营现金流 $78M、FCF $63M，公司指引全年 FCF 转换约 100%。",
+          "kind": "事实",
+          "sources": [
+            "Envista 2026Q3 业绩稿"
+          ]
+        },
+        {
+          "text": "FCF 利润率仅 8.4% 是短板：种植与设备业务营运资金占用高，现金质量弱于利润表观感。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "调整后 EBITDA 利润率 15.3% 且同比扩张，核心经营在改善；问题不在经营趋势，而在价格已计入改善。",
+          "kind": "事实",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "品牌组合宽，但每个赛道都有更强对手。",
+      "claims": [
+        {
+          "text": "Nobel Biocare 是种植体开创者、Ormco 是正畸先驱、DEXIS 影像装机量大，一站式目录对诊所采购有黏性。",
+          "kind": "事实",
+          "sources": [
+            "Envista 2026Q3 业绩稿"
+          ]
+        },
+        {
+          "text": "但种植面对 Straumann、隐形矫治面对 Align 的 Invisalign、综合面对 Dentsply Sirona 与 Henry Schein，Envista 在各细分都不是绝对龙头。",
+          "kind": "推断",
+          "sources": [
+            "TradingView 牙科Q3综述"
+          ]
+        },
+        {
+          "text": "Spark 高个位数增长证明挑战者打法有效，份额故事是护城河能否变宽的关键变量。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "赛道稳健增长，格局是多强并立。",
+      "claims": [
+        {
+          "text": "竞争矩阵见下表：全球牙科市场随老龄化与美学需求稳增，TAM 口径不一标未知；已开发市场由 Straumann、Align、Dentsply、Envista 等分割。",
+          "kind": "未知",
+          "sources": []
+        },
+        {
+          "text": "本股报表 PE 5.9x 失真，调整后约 15x；相对 Align 等成长同行不贵，相对自身现金流不便宜。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "Q3 同行对比：Align 营收 $1.01B、+1.9%，Dentsply $836M、-7.6%，Envista 增速居中偏上，竞争位置在改善。",
+          "kind": "事实",
+          "sources": [
+            "Dental Tribune 牙科厂商综述"
+          ]
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "潜在市场 TAM",
+            "未知（口径不一）"
+          ],
+          [
+            "已开发市场",
+            "全球种植/正畸/影像/耗材"
+          ],
+          [
+            "主要竞争者",
+            "Straumann、Align、Dentsply Sirona、Henry Schein"
+          ],
+          [
+            "行业平均 PE",
+            "未知"
+          ],
+          [
+            "本股 PE",
+            "5.9x（失真）/调整后约15x"
+          ],
+          [
+            "结论",
+            "竞争潜力中等；按现金流不便宜"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "Danaher 分拆出身，运营纪律在、资本配置待证。",
+      "claims": [
+        {
+          "text": "Envista 由 Danaher 分拆独立，管理层以精益运营与组合修剪（停产部分品牌）为主线，利润率修复是其成绩单。",
+          "kind": "推断",
+          "sources": [
+            "Envista 2026Q3 业绩稿"
+          ]
+        },
+        {
+          "text": "一次性汇兑收益的披露透明、调整后口径连贯，未见粉饰迹象；但 GAAP 与调整后差距巨大，投资者须自己盯口径。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "管理层持股与激励结构本次未核实，诚信结论留待年报细查，标未知。",
+          "kind": "未知",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "风险在中国集采与增长天花板。",
+      "claims": [
+        {
+          "text": "中国托槽集采去库存若扩至种植体，专科分部增速将承压；监控中国区销售与 VBP 政策范围。",
+          "kind": "事实",
+          "sources": [
+            "Zacks NVST 点评"
+          ]
+        },
+        {
+          "text": "监控点：核心销售增速、Spark 与种植份额、FCF 利润率、调整后 EBITDA 利润率。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "价格纪律：DCF $21.04、安全边际 $14.73，现价 $23.21 在其上；低 PE 幻觉消退前不追——非买卖建议。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "牙科需求与消费者自付能力相关，种植与隐形矫治属可选消费，经济下行时患者会推迟治疗，周期敏感度高于一般医疗。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Envista 2026Q3 业绩稿",
+      "url": "https://investors.envistaco.com/2026-11-04-Envista-Reports-Third-Quarter-2026-Results?asPDF=1"
+    },
+    {
+      "title": "Zacks NVST 点评",
+      "url": "https://www.zacks.com/stock/news/3040426/why-is-envista-nvst-down-73-since-last-earnings-report"
+    },
+    {
+      "title": "Dental Tribune 牙科厂商综述",
+      "url": "https://www.dental-tribune.com/news/dental-manufacturers-report-diverse-results/"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse 人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

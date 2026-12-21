@@ -1,0 +1,399 @@
+{
+  "ticker": "GPOR",
+  "companyName": "Gulfport Energy Corp",
+  "oneLiner": "阿巴拉契亚天然气生产商，5 倍 PE 是周期股的常态定价而非便宜，TTM 现金流尖峰外推出的 DCF 估值严重失真、不可当真。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$145.36",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$2.53B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "企业价值 EV",
+      "value": "$3.59B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "4.42x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "4.45x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "PE（TTM）",
+      "value": "5.25x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收（TTM）",
+      "value": "$1.52B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "20.3%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营业利润率",
+      "value": "44.3%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "自由现金流（TTM）",
+      "value": "$812M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "FCF利润率",
+      "value": "53.4%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC",
+      "value": "18.1%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "资产负债率口径 D/E",
+      "value": "0.562",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "利息覆盖倍数",
+      "value": "10.86x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    }
+  ],
+  "financialsNote": "财务指标为 SEC EDGAR XBRL 计算的 TTM 口径（截至 2026-09-30），股价与市值为 2026-12-14 筛选快照；EV 默认不含经营租赁，含租赁版单列。ROIC 为 NOPAT/投入资本，投入资本被回购、周期利润或客户资金扭曲时需谨慎。报告由 Muse 人工研究成文，未使用 Gemini，不构成买卖建议。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "结论先行：GPOR 是天然气价格的杠杆化表达，低 PE 与低 EV/FCF 都是周期高点利润的镜像，不是安全边际。",
+      "claims": [
+        {
+          "text": "快照显示 PE 5.25x、EV/FCF 4.42x、FCF 利润率 53.4%，这些数字建立在 TTM 天然气高价与产量爬坡之上，周期回落时会同步恶化。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "Q3 2026 公司调整后自由现金流仅 $8,900 万，年化约 $3.6 亿，远低于快照 TTM FCF $8.12 亿，尖峰不可外推。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy Reports Third Quarter 2026 Financial and Operating Results"
+          ]
+        },
+        {
+          "text": "股价 2026 年已跌约三成、接近 52 周低位，市场在为气价与资本开支上升重新定价，而非错杀一只复利股。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy Broke a Floor It Held Six Times. Its 5x P/E Is the Trap."
+          ]
+        },
+        {
+          "text": "真正要判断的是中周期气价下每股现金流与回购力度，而不是 TTM 倍数看起来多便宜。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "生意很简单：在俄亥俄 Utica/Marcellus 与俄克拉荷马 SCOOP 钻井卖天然气、天然气液与少量原油。",
+      "claims": [
+        {
+          "text": "Q3 2026 日产量 1,057 MMcfe，其中 Utica/Marcellus 889.5、SCOOP 167.7；产品以天然气为主，液体占比升至约 13%。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy Reports Third Quarter 2026 Financial and Operating Results"
+          ]
+        },
+        {
+          "text": "下半年投产的富液湿气 Utica 井组使液体产量环比增 67% 至 23.5 MBbl/日，产量环比增约 10%，收入结构略有改善。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy Reports Third Quarter 2026 Financial and Operating Results"
+          ]
+        },
+        {
+          "text": "公司签下 50,000 MMBtu/日的中西部供应协议，溢价合同约占预计净产量 10%，并有三至四成产量在产区内销售、对接数据中心与发电需求。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy Reports Third Quarter 2026 Financial and Operating Results",
+            "Gulfport Energy (GPOR) Q3 2026 Earnings Call Transcript"
+          ]
+        },
+        {
+          "text": "2026 年指引产量 1.030–1.055 Bcfe/日、基础资本开支约 $4.3 亿；2027 年拟转入阿巴拉契亚双钻机连续作业，增长要等到 2028 年。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy Reports Third Quarter 2026 Financial and Operating Results",
+            "Gulfport Energy (GPOR) Q3 2026 Earnings Call Transcript"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "Garden Stage DCF 给出 $940 的荒谬估值，这是周期 FCF 尖峰被当作永续现金流外推的失真结果，必须明确警告不可当真。",
+      "claims": [
+        {
+          "text": "按 lib/dcf.ts 口径（WACC 8.5%、永续 2%、前 5 年 g 后 5 年 g/2、扣 SBC 的 FCF 优先）：现价 $145.36，DCF 估值 $940.34，70% 价 $658.24，现价/估值 0.15，形式上低于估值与 70% 两者。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "警告：该 DCF 把 TTM FCF $8.12 亿（利润率 53%）当作可永续增长的基数，而 Q3 调整后 FCF 年化仅约 $3.6 亿、维持产量还需每年数亿美元资本开支，$940 完全不可当真。",
+          "kind": "推断",
+          "sources": [
+            "Gulfport Energy Reports Third Quarter 2026 Financial and Operating Results"
+          ]
+        },
+        {
+          "text": "三情景区间（按中周期气价与正常化 FCF 推断）：保守 $70–100（气价长期 $2.5 以下、FCF 被资本开支吞没）；基准 $120–160（气价约 $3、回购延续）；乐观 $180–220（气价持续 $4 以上、液体占比与溢价合同兑现）。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "现价 $145.36 落在基准区间内，PE 5.25x 与同业 CNX 的 5.24x 几乎一致，说明这是行业周期定价而非个股折价。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy Broke a Floor It Held Six Times. Its 5x P/E Is the Trap."
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "基本面",
+      "summary": "资产负债表已修复、盈利能力强，但现金流被资本开支大幅吸收，质量远逊于筛选指标表面。",
+      "claims": [
+        {
+          "text": "TTM 营收 $15.2 亿、增速 20.3%、营业利润率 44.3%、ROIC 18.1%、利息覆盖 10.86x，周期高点的基本面确实亮眼。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "D/E 0.562、净债务约 $10.6 亿约为 EBITDA 一倍，公司 2021 年破产重组后已把杠杆压回安全区，这是真实的改善。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy Broke a Floor It Held Six Times. Its 5x P/E Is the Trap."
+          ]
+        },
+        {
+          "text": "但资本开支吸收了绝大部分经营现金流：有报道测算 TTM 经营现金流约 $8.12 亿、资本项目支出约 $7.42 亿，真实自由现金流远薄于快照 FCF 口径。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy Broke a Floor It Held Six Times. Its 5x P/E Is the Trap."
+          ]
+        },
+        {
+          "text": "2026 年还有约 $1.4 亿土地收购支出，2027 年双钻机计划进一步抬高投入，回购与钻井正在争夺同一笔现金。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy Reports Third Quarter 2026 Financial and Operating Results",
+            "Gulfport Energy (GPOR) Q3 2026 Earnings Call Transcript"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "没有品牌或网络护城河，只有 acreage 质量、成本位置与产区内需求三样可贬值的优势。",
+      "claims": [
+        {
+          "text": "天然气是同质商品，售价由 Henry Hub 与区域基差决定，公司对价格毫无定价权，这是与消费/软件生意最根本的区别。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "相对优势在 Utica 富液区块与长横向井的成本效率，公司目标 2028 年前把钻完井每英尺成本再降 20%，并转用电驱压裂车队。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy (GPOR) Q3 2026 Earnings Call Transcript"
+          ]
+        },
+        {
+          "text": "阿巴拉契亚库存约可支撑双钻机连续开发 13 年，资源寿命不短；但库存价值随气价与服务成本浮动，不是固定护城河。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy (GPOR) Q3 2026 Earnings Call Transcript"
+          ]
+        },
+        {
+          "text": "产区内数据中心与发电需求若持续增长，区域基差改善是潜在的结构性利好，但兑现程度目前未知。",
+          "kind": "未知",
+          "sources": [
+            "Gulfport Energy (GPOR) Q3 2026 Earnings Call Transcript"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "对手是规模大得多的阿巴拉契亚同行，GPOR 的倍数与同业一致，便宜只是行业属性。",
+      "claims": [
+        {
+          "text": "主要同行包括 EQT、Expand Energy、Antero、Range、CNX，规模与单位成本普遍优于 Gulfport，CNX 的 PE 5.24x 与 GPOR 几乎相同。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy Broke a Floor It Held Six Times. Its 5x P/E Is the Trap."
+          ]
+        },
+        {
+          "text": "天然气需求市场巨大（发电、LNG 出口、数据中心），但供给端页岩产能弹性同样大，价格中枢由边际成本而非需求故事决定。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "竞争潜力在液体占比提升与溢价合同：液体收入对气价的对冲有限，溢价合同仅覆盖约一成产量。",
+          "kind": "推断",
+          "sources": [
+            "Gulfport Energy Reports Third Quarter 2026 Financial and Operating Results"
+          ]
+        },
+        {
+          "text": "贵贱结论：相对同业不便宜、相对自身周期高点利润便宜；把周期利润当永续利润才会得出便宜结论。",
+          "kind": "推断",
+          "sources": [
+            "Gulfport Energy Broke a Floor It Held Six Times. Its 5x P/E Is the Trap."
+          ]
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容",
+          "判断"
+        ],
+        "rows": [
+          [
+            "TAM/已开发市场",
+            "美国天然气年消费约 90+ Bcf/日量级，GPOR 产量约 1.06 Bcfe/日，份额约 1%",
+            "市场大、份额小、无定价权"
+          ],
+          [
+            "主要竞争者",
+            "EQT、Expand Energy、Antero、Range Resources、CNX",
+            "规模与成本均处下风"
+          ],
+          [
+            "行业平均 PE",
+            "未知（未查到权威行业均值）；可比同行 CNX 约 5.24x",
+            "低 PE 是行业常态"
+          ],
+          [
+            "本股 PE（TTM）",
+            "5.25x；EV/FCF 4.42x（周期尖峰口径）",
+            "与同业一致，非折价"
+          ],
+          [
+            "竞争潜力",
+            "液体占比升至 13%、溢价合同约一成产量、成本再降目标",
+            "边际改善，非结构优势"
+          ],
+          [
+            "贵贱结论",
+            "现价 $145.36 在基准情景区间内；DCF $940 为失真外推",
+            "中性，不可按 DCF 判断便宜"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "新 CEO 2026 年 5 月上任，资本纪律与回购记录可查，但扩张投入正在抬头。",
+      "claims": [
+        {
+          "text": "Domenic Dell'Osso 于 2026 年 5 月 28 日出任 CEO，此前公司经历数月主席办公室过渡，管理层稳定性需要时间验证。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy (GPOR) Q3 2026 Earnings Call Transcript"
+          ]
+        },
+        {
+          "text": "公司自 2022 年以来回购逾 $11 亿、股数持续收缩，2026 年回购授权提高至 $20 亿，股东回报执行力有记录可查。",
+          "kind": "推断",
+          "sources": [
+            "Gulfport Energy Broke a Floor It Held Six Times. Its 5x P/E Is the Trap."
+          ]
+        },
+        {
+          "text": "同时土地收购、双钻机连续作业等扩张计划增加，管理层在回购与再投资之间的平衡将决定每股价值。",
+          "kind": "推断",
+          "sources": [
+            "Gulfport Energy Reports Third Quarter 2026 Financial and Operating Results"
+          ]
+        },
+        {
+          "text": "未见财务造假或审计争议的公开报道；破产重组是 2021 年旧事，现资本结构已正常化。",
+          "kind": "事实",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "风险几乎全部来自气价、基差与资本开支，监控点应盯现金流而非利润倍数。",
+      "claims": [
+        {
+          "text": "Henry Hub 价格与阿巴拉契亚基差决定收入，套期保值只能平滑不能消除周期，Q3 实现价已受衍生品结算显著影响。",
+          "kind": "事实",
+          "sources": [
+            "Gulfport Energy Reports Third Quarter 2026 Financial and Operating Results"
+          ]
+        },
+        {
+          "text": "维持约 1 Bcfe/日产量需要持续高额资本开支，页岩井产量衰减快，停钻即减产，这是现金流质量的先天短板。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "2027 年双钻机与土地支出若叠加弱气价，自由现金流与回购会同时受压，净债务/EBITDA 可能回升。",
+          "kind": "推断",
+          "sources": [
+            "Gulfport Energy (GPOR) Q3 2026 Earnings Call Transcript"
+          ]
+        },
+        {
+          "text": "监控清单：气价期货曲线、季度调整后 FCF、资本开支指引、回购金额、液体占比与溢价合同覆盖率。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gulfport Energy Reports Third Quarter 2026 Financial and Operating Results",
+      "url": "https://files.quartr.com/reports/cd84a8ac9fc35c780a12551c73eff459-2026-11-04-21-18-40.pdf?ref=dGlwcmFua3M="
+    },
+    {
+      "title": "Gulfport Energy (GPOR) Q3 2026 Earnings Call Transcript",
+      "url": "https://www.nasdaq.com/articles/gulfport-energy-gpor-q3-2026-earnings-call-transcript"
+    },
+    {
+      "title": "Gulfport Energy Broke a Floor It Held Six Times. Its 5x P/E Is the Trap.",
+      "url": "https://www.ainvest.com/news/gulfport-energy-broke-a-floor-it-held-six-times-its-5x-p-e-is-the-trap-2612/"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse 人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

@@ -1,0 +1,347 @@
+{
+ "ticker": "NRDS",
+ "companyName": "Nerdwallet, Inc.",
+ "oneLiner": "个人金融比价平台现金流强劲、DCF 大幅高于现价，但 Google AI 与流量下滑正在侵蚀它赖以生存的免费流量，估值失真风险高。",
+ "generatedAt": "2026-12-21T12:00:00.000Z",
+ "financials": [
+  {
+   "label": "股价",
+   "value": "$7.70",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "市值",
+   "value": "$488M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF",
+   "value": "2.84x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF（含租赁）",
+   "value": "2.89x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "PE",
+   "value": "9.1x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "TTM 营收",
+   "value": "$884M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "营收增速",
+   "value": "11.3%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "营业利润率",
+   "value": "8.2%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "TTM FCF",
+   "value": "$146M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "FCF 利润率",
+   "value": "16.5%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC",
+   "value": "19.5%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC（含租赁）",
+   "value": "18.5%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "Debt/Equity",
+   "value": "0.000",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "利息覆盖",
+   "value": "121.7x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  }
+ ],
+ "financialsNote": "财务指标取自 2026-12-14 筛选快照（EDGAR TTM，截至 2026-09-30；股价/市值同日）。EV 与净债务不含租赁，与筛选口径一致；含租赁口径见 financials。DCF 为 Garden Stage 模型机械计算，非买卖建议。",
+ "sections": [
+  {
+   "dimension": "核心结论",
+   "summary": "账面极便宜，生意模式却在被 AI 搜索改写。",
+   "claims": [
+    {
+     "text": "TTM 营收 $885M、FCF $146M、EV/FCF 仅 2.8x、PE 9.1x，静态指标是全场最便宜的一档。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "但 Q3 2026 营收低于公司指引区间，Q4 指引同比约 -13%，主因汽车保险线索量走弱。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "有机搜索流量持续受压，信用卡与 SMB 收入已连续多季承压。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "便宜与恶化同时存在，关键是 FCF 衰减速度，而非当前倍数。这家公司的核心问题不是贵不贵，而是十年后它还在不在：流量入口被 AI 改写时，历史 FCF 的参考价值迅速下降。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "生意与产品",
+   "summary": "靠内容与比价工具把用户卖给金融机构。",
+   "claims": [
+    {
+     "text": "收入来自银行、贷款机构、保险公司支付的线索与获客费用，覆盖存款、个人贷款、信用卡、保险与 SMB 金融。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "2026 年起按 Consumer 与 SMB 两组披露；Q1 Consumer +10%，存款与个人贷款增长抵消信用卡下滑。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "公司在推进垂直整合（自营保险/投资等交易业务），试图从导流转向自有交易。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "模式本质是流量套利：流量成本与转化率决定利润。内容资产的价值取决于搜索分发，分发被平台收回时，内容再好也变不成收入，这是模式的结构性脆弱。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "股价与估值",
+   "summary": "DCF 估值远高于现价，但这是最需要打折的一个。",
+   "claims": [
+    {
+     "text": "Garden Stage DCF：WACC 8.5%、永续增长 2%、前5年 FCF 增速 5.6%（后5年减半）、基数 FCF $115M（扣 SBC 口径优先），每股估值 $35.27，70% 安全边际价 $24.69，现价 $7.70 为估值的 22%；现价低于估值，低于安全边际价。",
+     "kind": "事实",
+     "sources": [
+      "lib/dcf.ts Garden Stage DCF"
+     ]
+    },
+    {
+     "text": "失真警告：DCF 假设 TTM FCF 持续增长，而公司刚指引营收双位数下滑、销售费用大增；若免费流量被 AI 搜索持续分流，FCF 基数可能系统性下移，DCF 会严重高估。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "三情景：保守 $8–12（流量衰减、FCF 腰斩后企稳）；基准 $16–24（垂直整合部分对冲）；乐观 $30–40（自营交易跑通、恢复增长）。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "现价低于保守情景下沿附近，说明市场已按衰退定价，DCF 数字只能作上限参考。DCF 在这里只能当上限：任何把 TTM FCF 当永续基数的算法，都会系统性低估流量衰减的速度。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "基本面",
+   "summary": "无债、现金流强，但利润率被获客成本吃掉。",
+   "claims": [
+    {
+     "text": "D/E 为 0、利息覆盖极高，资产负债表无压力。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "毛利率约 94%，但营业利润率仅 8.3%，销售与营销是主要成本，Q3 该项同比 +28%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "FCF 利润率 16.5%，扣 SBC 后 FCF $115M，仍可观。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "回购在放缓、现金下降，资本配置空间收窄。毛利率 94% 容易误导，真正的成本在销售费用；看这家公司要看获客成本占收入比，而非毛利率。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "护城河",
+   "summary": "品牌与内容有积累，但没有网络效应护城河。",
+   "claims": [
+    {
+     "text": "NerdWallet 品牌信任与内容库是资产，用户有事会想到它。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "但比价本身无转换成本，用户与金融机构都可多栖，Credit Karma 依托 Intuit 生态与免费信用监控粘性更强。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "Google AI Overviews 与 AI 聊天直接回答金融问题，绕过点击，削弱其 SEO 护城河。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "护城河在变窄，这是估值折价的根本原因。品牌信任是它少数能穿越周期考验的资产，用户主动搜索 NerdWallet 的比例比被动流量更值得跟踪。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "竞争矩阵",
+   "summary": "赛道大，赢家通吃倾向明显，NerdWallet 不是最强者。",
+   "claims": [
+    {
+     "text": "美国个人金融产品分销市场规模巨大（信用卡、贷款、保险、存款的获客预算），已开发市场即各金融机构营销预算。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "竞品：Intuit Credit Karma、LendingTree（含 ValuePenguin 等）、Bankrate，以及 Google 本身。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "行业平均 PE 无统一口径标未知；本股 PE 9.1x 明显低于平台型公司常见水平。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "结论：竞争潜力受制于流量入口；价格便宜但对应结构性逆风，不能只看倍数。与 Credit Karma 的差距在用户关系：对方有免费信用监控带来的高频打开，NerdWallet 多是低频决策型访问。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": {
+    "headers": [
+     "项目",
+     "内容"
+    ],
+    "rows": [
+     [
+      "TAM",
+      "美国金融产品获客预算，市场巨大"
+     ],
+     [
+      "已开发市场",
+      "信用卡/贷款/保险/存款线索分销"
+     ],
+     [
+      "主要竞品",
+      "Credit Karma、LendingTree、Bankrate、Google AI"
+     ],
+     [
+      "行业平均 PE",
+      "未知（无统一口径）"
+     ],
+     [
+      "本股 PE",
+      "9.1x"
+     ],
+     [
+      "结论",
+      "潜力受流量入口制约；便宜但逆风结构性"
+     ]
+    ]
+   }
+  },
+  {
+   "dimension": "管理层与诚信",
+   "summary": "创始人 Tim Chen 掌舵，转向垂直整合的判断待验证。",
+   "claims": [
+    {
+     "text": "管理层公开承认有机搜索压力，并把资源投向自营交易业务，方向坦率。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "但 Q3 营收低于自身指引、费用大增，执行与预测可信度打折。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "未知：内部人交易与薪酬细节本次未核实。",
+     "kind": "未知",
+     "sources": []
+    },
+    {
+     "text": "诚信层面无已知重大问题，主要风险是商业模式而非人。管理层转向自营交易是正确方向，但自营业务的资本占用与合规成本会改变公司的资产轻重属性。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "风险与监控点",
+   "summary": "盯流量、费用与自营业务三条线。",
+   "claims": [
+    {
+     "text": "有机搜索流量与信用卡/SMB 收入是否止跌。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "汽车保险线索量与 Q4 指引兑现情况。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "销售费用率：若靠买量维持收入，FCF 质量恶化。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "自营保险/投资业务的收入规模与单位经济。下行情形是搜索流量加速下滑而买量成本上升，FCF 可能在两三年内降至当前的一半以下。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "NerdWallet Q1 2026 业绩",
+   "url": "https://investors.nerdwallet.com/news-releases/news-release-details/nerdwallet-reports-first-quarter-results"
+  },
+  {
+   "title": "NRDS 分析",
+   "url": "https://frontierpicks.com/dossiers/NRDS/"
+  },
+  {
+   "title": "AI 时代生存评估",
+   "url": "https://willitsurvive.net/c/nerdwallet/"
+  }
+ ],
+ "usage": [
+  {
+   "step": "Muse 人工研究成文",
+   "model": "muse",
+   "promptTokens": 0,
+   "outputTokens": 0,
+   "estimatedCostUsd": 0
+  }
+ ],
+ "totalEstimatedCostUsd": 0
+}

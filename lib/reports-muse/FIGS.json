@@ -1,0 +1,356 @@
+{
+  "ticker": "FIGS",
+  "companyName": "FIGS, Inc.",
+  "oneLiner": "医护服饰的品牌溢价已兑现：增速26%很强，但50倍PE把未来几年增长都提前收了费。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$21.96",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$3.64B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "企业价值 EV",
+      "value": "$3.56B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "24.10x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "24.55x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "PE（TTM）",
+      "value": "50.24x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收（TTM）",
+      "value": "$749M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "28.9%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营业利润率",
+      "value": "10.8%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "自由现金流（TTM）",
+      "value": "$148M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "扣SBC后FCF（TTM）",
+      "value": "$123M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "FCF利润率",
+      "value": "19.7%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC",
+      "value": "17.5%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC（含租赁）",
+      "value": "15.2%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "D/E",
+      "value": "0.000",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "利息覆盖倍数",
+      "value": "—（利息支出缺失/极低）",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    }
+  ],
+  "financialsNote": "财务指标为 SEC EDGAR XBRL 计算的 TTM 口径，股价与市值取 2026-12-14 快照；EV 不含经营租赁（另列含租赁口径）。DCF 用 Garden Stage 模型：WACC 8.5%、永续增长 2%、前5年 FCF 增速由营收增速推导并钳制、后5年减半，起跳基数用扣 SBC 后 FCF，安全边际价为估值的 70%。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "增长真实、估值透支：现价 $21.96 为 DCF 估值 $16.53 的 1.33 倍。",
+      "claims": [
+        {
+          "text": "FIGS 以 DTC 模式卖高端医护服（scrubs 为主），2026Q3 营收 $190.7M、同比 +25.7%，连续四季增速超 25%，上调全年增速指引至约 23.5%。",
+          "kind": "事实",
+          "sources": [
+            "Nasdaq FIGS Q3 电话会报道"
+          ]
+        },
+        {
+          "text": "活跃客户近 320 万、同比 +14%，客单价 $126、每活跃客户年收入 $236 创新高，品牌定价权有数据支撑。",
+          "kind": "事实",
+          "sources": [
+            "Nasdaq FIGS Q3 电话会报道"
+          ]
+        },
+        {
+          "text": "DCF 估值 $16.53、70% 安全边际价 $11.57，现价 $21.96 两者都高于——市场在为多年高增长预付，任何增速放缓都会被放大定价。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "分诊提示：FIGS 指标不失真但估值极端，EV/FCF 24x 与 50x PE 意味着容错率接近于零，任何一季增速跌破 20% 都可能触发估值压缩。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "把工作服做成时尚品牌，靠复购与品类扩张赚钱。",
+      "claims": [
+        {
+          "text": "scrubwear 占 Q3 收入 83%、增速 24%；非 scrub（内搭、外套、鞋、配饰）增速 34.6%，品类扩张是第二曲线。",
+          "kind": "事实",
+          "sources": [
+            "Nasdaq FIGS Q3 电话会报道"
+          ]
+        },
+        {
+          "text": "国际收入 $36.8M、同比 +51.4%，占近 20%，已进入 85 个市场；TEAMS 机构业务拿下 Bupa Dental 约 400 家与 European Wax Center 约 1,000 家门店。",
+          "kind": "事实",
+          "sources": [
+            "Nasdaq FIGS Q3 电话会报道"
+          ]
+        },
+        {
+          "text": "竞争对手 Scrubs & Beyond 关闭 100 多家美国门店，管理层将其视为份额机会，线下渠道退潮利好 DTC 龙头。",
+          "kind": "事实",
+          "sources": [
+            "Finviz FIGS Q3 点评"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "DCF $16.53，现价 $21.96 高于估值与安全边际价 $11.57。",
+      "claims": [
+        {
+          "text": "Garden Stage DCF：扣 SBC 后 FCF $123M 起跳，前 5 年增速钳制在 8.0%、后 5 年减半，WACC 8.5%，估值 $16.53，安全边际价 $11.57；现价/估值 1.33，不低于两者中任何一个。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "三情景：保守 $12–15（增速回落至 12–15%、供应链成本抬升）；基准 $15–18（20% 出头增速维持两年后渐降）；乐观 $20–23（国际与 TEAMS 持续超预期、利润率扩张）。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "PE 50.2x、EV/FCF 24.1x，是本批最贵的之一；即便生意优秀，这个价格要求的执行近乎完美。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "基本面",
+      "summary": "现金流健康、无债，库存是当前瓶颈。",
+      "claims": [
+        {
+          "text": "TTM 营收 $749M、增速 28.9%，营业利润率 10.8%，FCF $148M、FCF 利润率 19.7%，D/E 为 0，ROIC 17.5%。",
+          "kind": "事实",
+          "sources": [
+            "EDGAR 快照"
+          ]
+        },
+        {
+          "text": "约旦供应商切换导致 Q3 后段缺货，库存同比 -20% 至 $121M，影响预计持续至 2027Q2；越南替代产能关税与面料成本更高。",
+          "kind": "事实",
+          "sources": [
+            "Nasdaq FIGS Q3 电话会报道"
+          ]
+        },
+        {
+          "text": "需求大于供给是短期好消息也是风险：缺货损失的销售无法追回，且加急空运会侵蚀毛利率。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "每活跃客户年收入 $236 创新高，说明增长一半靠人均消费提升；复购频率仍低于疫情前水平，管理层认为仍有恢复空间。",
+          "kind": "事实",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "护城河是品牌与社群，弱于专利、强于普通服装。",
+      "claims": [
+        {
+          "text": "医护人员把 FIGS 当身份表达，社交粉丝增速近 40%、搜索量双位数增长，获客成本结构优于传统制服商。",
+          "kind": "事实",
+          "sources": [
+            "GuruFocus FIGS Q3 纪要"
+          ]
+        },
+        {
+          "text": "但产品本身无专利壁垒，Jaanuu、Mandala、Fabletics 等数字品牌以时尚与价格跟进，品牌热度需要持续营销投入维持。",
+          "kind": "推断",
+          "sources": [
+            "InTickers FIGS 分析"
+          ]
+        },
+        {
+          "text": "TEAMS 机构合同若能规模化，将把个人品牌转化为 B2B 经常性收入，护城河质量会上一个台阶；目前占比仍小。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "品类在扩、对手在退，份额故事成立但价格已反映。",
+      "claims": [
+        {
+          "text": "竞争矩阵见下表：全球医护服饰 TAM 无统一公开口径标未知；美国市场由 Barco、Landau 等传统商与 DTC 新品牌分割，FIGS 是增速最快的份额夺取者。",
+          "kind": "未知",
+          "sources": []
+        },
+        {
+          "text": "本股 PE 50.2x 远高于服装零售同行，贵贱结论明确：相对竞争者显著偏贵，买的是增长持续性而非便宜。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "管理层称医疗岗位未来十年占新增就业 37%，从业人数增长是品类顺风；该数字为公司引用口径，未独立核实。",
+          "kind": "未知",
+          "sources": [
+            "GuruFocus FIGS Q3 纪要"
+          ]
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "潜在市场 TAM",
+            "未知（口径不一）"
+          ],
+          [
+            "已开发市场",
+            "美国医护服饰，传统制服商+零售连锁+DTC"
+          ],
+          [
+            "主要竞争者",
+            "Barco、Landau、Scrubs & Beyond、Jaanuu、Mandala、Fabletics"
+          ],
+          [
+            "行业平均 PE",
+            "未知"
+          ],
+          [
+            "本股 PE",
+            "50.2x"
+          ],
+          [
+            "结论",
+            "竞争潜力大；相对同行显著偏贵"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "创始人主导、执行记录强，供应链是其新考题。",
+      "claims": [
+        {
+          "text": "联合创始人兼 CEO Trina Spear 主导品牌与渠道，连续四季 beat 并上调指引，执行可信度在上升。",
+          "kind": "事实",
+          "sources": [
+            "Finviz FIGS Q3 点评"
+          ]
+        },
+        {
+          "text": "收购 Vcoterie 改版为配饰品牌 Charmacy 首发售罄、等候名单约 1 万人，小额并购试水品类扩张，金额风险低。",
+          "kind": "事实",
+          "sources": [
+            "Finviz FIGS Q3 点评"
+          ]
+        },
+        {
+          "text": "创始人持股与投票权结构、内部人交易细节本次未核实，列为未知，不据此下诚信结论。",
+          "kind": "未知",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "风险集中在估值、供应链与品牌热度三处。",
+      "claims": [
+        {
+          "text": "监控点：活跃客户增速（现 +14%）、每客户收入、国际增速、库存恢复进度与毛利率、TEAMS 大客户续约。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "供应链影响至 2027Q2 若延长，或关税成本超预期，利润率指引有下修风险。",
+          "kind": "事实",
+          "sources": [
+            "Nasdaq FIGS Q3 电话会报道"
+          ]
+        },
+        {
+          "text": "价格纪律：DCF 估值 $16.53、安全边际价 $11.57，现价 $21.96 均在其上；等待价格或盈利追赶，而非追高——非买卖建议。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "线下 Community Hubs 年底达 9 家，实体店对 DTC 品牌是获客与试穿场景，但也引入租金与人力固定成本，单店模型未披露。",
+          "kind": "未知",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nasdaq FIGS Q3 电话会报道",
+      "url": "https://www.nasdaq.com/articles/what-figs-figs-said-its-q3-earnings-call"
+    },
+    {
+      "title": "Finviz FIGS Q3 点评",
+      "url": "https://finviz.com/news/418105/figs-beats-and-raises-for-a-fourth-straight-call-but-a-jordan-supply-squeeze-caps-near-term-upside"
+    },
+    {
+      "title": "GuruFocus FIGS Q3 纪要",
+      "url": "https://www.gurufocus.com/news/9180340/figs-inc-figs-q3-2026-earnings-call-highlights-revenue-surges-26-as-international-sales-jump-51"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse 人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

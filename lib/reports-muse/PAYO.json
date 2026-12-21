@@ -1,0 +1,403 @@
+{
+  "ticker": "PAYO",
+  "companyName": "Payoneer Global Inc.",
+  "oneLiner": "跨境中小企业支付平台已被 Nuvei 以每股 $7.40 现金收购锁定，现价 $7.20 本质是并购套利而非长期复利标的，独立经营的取费率仍在下滑。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价",
+      "value": "$7.20",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "市值",
+      "value": "$2.45B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "企业价值 EV",
+      "value": "$2.09B",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF",
+      "value": "10.36x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "10.36x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "PE（TTM）",
+      "value": "48.04x",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收（TTM）",
+      "value": "$866M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营收增速（TTM同比）",
+      "value": "9.0%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "营业利润率",
+      "value": "11.7%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "自由现金流（TTM）",
+      "value": "$202M",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "FCF利润率",
+      "value": "23.3%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "ROIC",
+      "value": "21.7%",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "资产负债率口径 D/E",
+      "value": "0.000",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    },
+    {
+      "label": "利息覆盖倍数",
+      "value": "—（利息支出缺失/极低）",
+      "basis": "EDGAR TTM，截至 2026-09-30；股价市值 2026-12-14 快照"
+    }
+  ],
+  "financialsNote": "财务指标为 SEC EDGAR XBRL 计算的 TTM 口径（截至 2026-09-30），股价与市值为 2026-12-14 筛选快照；EV 默认不含经营租赁，含租赁版单列。ROIC 为 NOPAT/投入资本，投入资本被回购、周期利润或客户资金扭曲时需谨慎。报告由 Muse 人工研究成文，未使用 Gemini，不构成买卖建议。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "结论先行：PAYO 已不是普通价值股，而是 $7.40 现金收购的交割概率工具，独立估值只在交易破裂时才重新重要。",
+      "claims": [
+        {
+          "text": "2026 年 6 月 12 日 Payoneer 与 Nuvei 签署合并协议，每股换 $7.40 现金，股东已于 9 月 14 日批准，公司目标 2027 年年中交割。",
+          "kind": "事实",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results",
+            "Payoneer 10-Q Note 1 – Proposed Acquisition by Nuvei (SEC)"
+          ]
+        },
+        {
+          "text": "现价 $7.20 距收购价仅差 $0.20（约 2.8%），剩余收益主要补偿约半年等待与监管审批风险，上行被收购价封顶。",
+          "kind": "推断",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        },
+        {
+          "text": "独立经营面并不强劲：Q3 2026 营收仅同比增 2% 至 $2.77 亿，交易量增 13% 却被取费率下降和利息收入减少吃掉大半。",
+          "kind": "事实",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        },
+        {
+          "text": "因此核心问题不是护城河多深，而是各国支付牌照控制权变更审批能否按期通过；破裂时股价要回到独立基本面定价。",
+          "kind": "推断",
+          "sources": [
+            "Payoneer 10-Q Note 1 – Proposed Acquisition by Nuvei (SEC)"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "生意是帮跨境中小企业收款、付款、换汇与发卡的持牌通道网络，客户资金利息是重要利润来源。",
+      "claims": [
+        {
+          "text": "平台服务 190 多个国家和地区的中小企业，提供多币种账户、应收应付、卡、营运资金与全球用工管理，2026 年 9 月末客户资金约 $75 亿。",
+          "kind": "事实",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        },
+        {
+          "text": "Q3 交易量 $253 亿同比增 13%：B2B 量 $50 亿增 59%、Checkout 量增 48%、企业代付增 14%，但电商平台卖家量 $126 亿仅增 1%。",
+          "kind": "事实",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        },
+        {
+          "text": "收入结构在换挡：B2B 收入 $7,000 万增 13%、Checkout 收入增 60%，平台卖家收入 $1.15 亿反而降 5%，利息收入 $5,470 万降 8%。",
+          "kind": "事实",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        },
+        {
+          "text": "SMB 客户取费率由去年同季 121 个基点降至 111 个基点，大客户占比提升带来量增、却压低单位变现，这是结构性而非一季波动。",
+          "kind": "推断",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "Garden Stage DCF 估值 $7.71 与收购价 $7.40 互相印证，现价低于估值但未低于 70% 安全边际价。",
+      "claims": [
+        {
+          "text": "按 lib/dcf.ts 口径（WACC 8.5%、永续增长 2%、前 5 年 g 后 5 年 g/2、优先扣 SBC 的 FCF）：现价 $7.20，DCF 估值 $7.71，70% 价 $5.40，现价/估值 0.93，低于估值但未低于 70%。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "三情景区间：保守 $4.80–5.50（交易破裂、回到签约前独立定价且取费率续降）；基准 $7.00–7.71（按期交割或独立 DCF）；乐观 $7.40–7.71（交割确定性上升，收购价封顶、无更高出价假设）。",
+          "kind": "推断",
+          "sources": [
+            "Payoneer 10-Q Note 1 – Proposed Acquisition by Nuvei (SEC)"
+          ]
+        },
+        {
+          "text": "PE 48.04x 看似极贵、EV/FCF 10.36x 却不贵，差异来自利息收入、SBC 与低 GAAP 净利：扣 SBC 后 FCF 约 $1.29 亿，明显低于报表 FCF $2.02 亿。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "估值判断的前提是交易完成；若只看独立经营，9% 营收增速与下滑取费率支撑不起远高于收购价的估值。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "基本面",
+      "summary": "现金流与资产负债表干净，但增长已降至个位数，利润质量依赖客户资金利息。",
+      "claims": [
+        {
+          "text": "TTM 营收 $8.66 亿、增速 9.0%、营业利润率 11.7%、FCF $2.02 亿、FCF 利润率 23.3%、ROIC 21.7%，筛选指标整体达标。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "D/E 为 0.000、无净债务压力，EV $20.9 亿低于市值 $24.5 亿，说明账上净现金较厚（不含客户资金口径需另行核对）。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "Q3 净利 $1,490 万、调整后 EBITDA $6,830 万同比降 4%，剔除利息收入后 EBITDA 仅 $1,360 万，核心支付业务利润池远薄于表面。",
+          "kind": "事实",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        },
+        {
+          "text": "降息周期会直接压低客户余额利息收入，Q3 已同比降 8%；这部分利润与支付主业竞争力无关，估值时应单独打折。",
+          "kind": "推断",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "护城河是二十年攒下的牌照与银行伙伴网络，真实但只够守成、不足以提价。",
+      "claims": [
+        {
+          "text": "全球支付牌照、本地银行伙伴与数千条贸易走廊需要逐国审批，新进入者靠写 API 无法复制，这是 Nuvei 愿意付 $7.40 的主要资产。",
+          "kind": "推断",
+          "sources": [
+            "Payoneer Competitors and Alternatives: 7 Rivals from Its 10-K (2026)"
+          ]
+        },
+        {
+          "text": "2026 年新增加拿大与以色列支付牌照，监管基础设施仍在扩张，合规能力本身是中小企业客户的信任门槛。",
+          "kind": "事实",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        },
+        {
+          "text": "但取费率连续下滑说明定价权不在 Payoneer 手里：大客户议价、Wise 与 Airwallex 的低费率走廊都在压缩单位收入。",
+          "kind": "推断",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results",
+            "Payoneer Competitors and Alternatives: 7 Rivals from Its 10-K (2026)"
+          ]
+        },
+        {
+          "text": "平台卖家业务量仅增 1%、收入降 5%，显示其在电商平台生态中的份额正被平台自营支付与新对手侵蚀。",
+          "kind": "推断",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "赛道巨大但巨头林立，Payoneer 规模远小于 PayPal、Stripe、Wise，靠细分走廊与牌照生存。",
+      "claims": [
+        {
+          "text": "10-K 点名的对手包括 PayPal、蚂蚁集团、Airwallex、Wise、Bill.com、Adyen、Stripe 等，覆盖走廊、收单与 B2B 付款各环节。",
+          "kind": "事实",
+          "sources": [
+            "Payoneer Competitors and Alternatives: 7 Rivals from Its 10-K (2026)"
+          ]
+        },
+        {
+          "text": "规模差距悬殊：Wise 一年跨境量约 $2,435 亿、Airwallex 年化收入已超 Payoneer，Payoneer 年交易量约千亿美元量级。",
+          "kind": "事实",
+          "sources": [
+            "Payoneer Competitors and Alternatives: 7 Rivals from Its 10-K (2026)"
+          ]
+        },
+        {
+          "text": "竞争潜力来自 B2B 与 Checkout 的高增速及向大客户上移，ARPU 已连续九个季度同比增 20% 以上；但量增价跌使收入转化打折。",
+          "kind": "推断",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        },
+        {
+          "text": "贵贱结论：独立看 PE 48x 偏贵、EV/FCF 10.4x 中性；有收购价锚定时，贵贱只剩交割概率与时间成本之问。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容",
+          "判断"
+        ],
+        "rows": [
+          [
+            "TAM/已开发市场",
+            "全球跨境 B2B 与中小企业支付为万亿美元级市场；Payoneer 年交易量约 $900–1,000 亿，已开发份额很小",
+            "空间大但份额低"
+          ],
+          [
+            "主要竞争者",
+            "Wise、Airwallex、PayPal、蚂蚁集团、Stripe、Adyen、Bill.com",
+            "巨头与新锐双面夹击"
+          ],
+          [
+            "行业平均 PE",
+            "未知（同业口径差异大，未查到可比行业均值）",
+            "不做伪精确比较"
+          ],
+          [
+            "本股 PE（TTM）",
+            "48.04x；EV/FCF 10.36x",
+            "PE 贵、现金流口径中性"
+          ],
+          [
+            "竞争潜力",
+            "B2B 量 +59%、Checkout +48%，牌照网络持续扩张；取费率 121→111 基点",
+            "量有潜力、价无定价权"
+          ],
+          [
+            "贵贱结论",
+            "现价 $7.20 对收购价 $7.40、DCF $7.71",
+            "不贵但上行封顶"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "管理层已选择出售公司，诚信无重大污点，但股东回报路径就此终结于现金对价。",
+      "claims": [
+        {
+          "text": "董事会一致批准 Nuvei 合并并建议股东通过，股东大会已批准，流程披露完整，未见财务造假或审计争议报道。",
+          "kind": "事实",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results",
+            "Payoneer 10-Q Note 1 – Proposed Acquisition by Nuvei (SEC)"
+          ]
+        },
+        {
+          "text": "签约后公司停止回购并暂停业绩指引、取消季度电话会，信息透明度下降，这是待交割公司的常态而非诚信问题。",
+          "kind": "推断",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        },
+        {
+          "text": "CEO John Caplan 推动向大客户上移的战略在 B2B 数据上得到验证，但平台业务萎缩与取费率下滑也是其任内未解的问题。",
+          "kind": "推断",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        },
+        {
+          "text": "管理层激励在交割后与 Nuvei 整合绑定，细节未在公开材料中充分披露，标为未知。",
+          "kind": "未知",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "最大风险是监管审批拖延或交易破裂，其次是独立经营面的取费率与利息收入双降。",
+      "claims": [
+        {
+          "text": "交割尚需多国货币传输与支付牌照控制权变更审批，美国 HSR 等待期已于 2026 年 7 月 28 日提前终止，其余审批进度是核心监控点。",
+          "kind": "事实",
+          "sources": [
+            "Payoneer 10-Q Note 1 – Proposed Acquisition by Nuvei (SEC)"
+          ]
+        },
+        {
+          "text": "合并协议设有终止日期（2027 年 6 月 12 日，可因监管延期），拖过目标交割时点将放大套利价差与破裂概率。",
+          "kind": "事实",
+          "sources": [
+            "Payoneer 10-Q Note 1 – Proposed Acquisition by Nuvei (SEC)"
+          ]
+        },
+        {
+          "text": "若交易破裂，公司回到平台收入下滑、利息收入随降息收缩、取费率承压的独立局面，股价下行空间远大于 $0.20 的套利收益。",
+          "kind": "推断",
+          "sources": [
+            "Payoneer Reports Third Quarter 2026 Financial Results"
+          ]
+        },
+        {
+          "text": "监控清单：各国牌照审批公告、B2B 量与取费率、利息收入、客户资金规模；任何一项恶化都要重估交割概率。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Payoneer Reports Third Quarter 2026 Financial Results",
+      "url": "https://tools.prnewswire.com:443/en-us/live/13929/release/20261105NY89146?rkey=20261105C3932&filter=13929"
+    },
+    {
+      "title": "Payoneer 10-Q Note 1 – Proposed Acquisition by Nuvei (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1845815/000110465926091988/R8.htm"
+    },
+    {
+      "title": "Payoneer Competitors and Alternatives: 7 Rivals from Its 10-K (2026)",
+      "url": "https://www.bankingnewsai.com/fintech/payoneer/competitors"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse 人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

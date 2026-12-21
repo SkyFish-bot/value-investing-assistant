@@ -1,0 +1,343 @@
+{
+ "ticker": "IBEX",
+ "companyName": "IBEX Ltd",
+ "oneLiner": "客服外包商靠离岸与 AI 合作保持双位数增长，但现价高于 DCF 估值，AI 自动化既是卖点也是替代威胁。",
+ "generatedAt": "2026-12-21T12:00:00.000Z",
+ "financials": [
+  {
+   "label": "股价",
+   "value": "$62.09",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "市值",
+   "value": "$828M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF",
+   "value": "24.53x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF（含租赁）",
+   "value": "26.50x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "PE",
+   "value": "16.9x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "TTM 营收",
+   "value": "$668M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "营收增速",
+   "value": "15.2%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "营业利润率",
+   "value": "8.9%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "TTM FCF",
+   "value": "$32M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "FCF 利润率",
+   "value": "4.8%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC",
+   "value": "33.8%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC（含租赁）",
+   "value": "24.8%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "Debt/Equity",
+   "value": "0.009",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "利息覆盖",
+   "value": "64.9x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  }
+ ],
+ "financialsNote": "财务指标取自 2026-12-14 筛选快照（EDGAR TTM，截至 2026-09-30；股价/市值同日）。EV 与净债务不含租赁，与筛选口径一致；含租赁口径见 financials。DCF 为 Garden Stage 模型机械计算，非买卖建议。",
+ "sections": [
+  {
+   "dimension": "核心结论",
+   "summary": "增长真实，价格已把好消息计入大半。",
+   "claims": [
+    {
+     "text": "TTM 营收 $668M、增速 15.3%、ROIC 33.8%，是经营质量不错的外包商。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "但 EV/FCF 24.5x、FCF 利润率仅 4.8%，现金转化弱于利润表。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "FY26 营收 $644M 增 15.4%，FY27 指引 $700–715M，增速放缓。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "现价高于 DCF 估值，安全边际不足。外包生意的本质是卖人头，AI 代理卖的是结果；IBEX 能否从前者切换到后者，决定它十年后的估值体系。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "生意与产品",
+   "summary": "替大企业接客服电话，并把 AI 客服一起卖。",
+   "claims": [
+    {
+     "text": "ibex Connect 做全渠道客服与后台，Digital 做获客，CX 做体验测量，服务 140+ 企业客户。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "与 Sierra 合作部署 AI 对话代理，人工处理溢出与复杂问题。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "HealthTech 是增长引擎，FY26 收入 $114M，Q4 增 42%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "离岸交付占收入约 50%，是利润率扩张来源。HealthTech 的高增长来自合规壁垒：医疗客服不能随便自动化，这给人工加 AI 的混合模式留了空间。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "股价与估值",
+   "summary": "DCF 低于现价，说明市场在为 AI 转型付费。",
+   "claims": [
+    {
+     "text": "Garden Stage DCF：WACC 8.5%、永续增长 2%、前5年 FCF 增速 7.6%（后5年减半）、基数 FCF $24M（扣 SBC 口径优先），每股估值 $41.07，70% 安全边际价 $28.75，现价 $62.09 为估值的 151%；现价高于估值，高于安全边际价。",
+     "kind": "事实",
+     "sources": [
+      "lib/dcf.ts Garden Stage DCF"
+     ]
+    },
+    {
+     "text": "失真警告：DCF 基数用扣 SBC 后 FCF $24M，基数低导致估值保守；若 AI 部署带来更高利润率与 FCF 转化，DCF 会低估。反之若 AI 直接替代坐席收入，DCF 仍可能高估。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "三情景：保守 $30–38（坐席收入被自动化侵蚀）；基准 $40–50（AI 与人工混合模式成立）；乐观 $58–72（HealthTech 与 AI 代理放量、利润率上台阶）。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "现价接近乐观情景下沿，容错率低。现价高于 DCF 并不必然意味着贵，若 FCF 转化率从 5% 提升到 8%，估值结论会完全反转。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "基本面",
+   "summary": "利润率薄、现金转化是短板。",
+   "claims": [
+    {
+     "text": "营业利润率 8.9%，外包行业典型水平。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "FCF $32M 对 $668M 营收偏低，营运资金与资本开支吃掉利润。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "D/E 0.009、近净现金，杠杆风险小。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "客户与收入留存率 99%+，收入可见度好。看这家公司的财务要盯营运资金：客户账期与员工工资的错配决定了 FCF 的季节性与真实水平。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "护城河",
+   "summary": "护城河是交付能力与客户关系，不是技术。",
+   "claims": [
+    {
+     "text": "大客户留存与 NPS 71 说明服务质量与切换成本存在。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "但 AI 核心技术来自 Sierra 而非自有，合作方可能直销或转投大竞品。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "Teleperformance、Concentrix 规模约十倍且自研 AI 平台。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "护城河中等且面临技术代际风险。离岸占比提升是利润率的确定性来源，但也带来地缘与汇率敞口，菲律宾等交付地的稳定性是隐含假设。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "竞争矩阵",
+   "summary": "市场巨大，但巨头与 AI 新贵两面夹击。",
+   "claims": [
+    {
+     "text": "全球 CX 外包市场数千亿美元量级（TAM 大），已开发市场为企业客服外包预算。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "竞品：Teleperformance、Concentrix、TTEC、TaskUs，及 Sierra、Decagon 等 AI 代理厂商。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "行业平均 PE 无统一口径标未知；本股 PE 16.9x，高于传统 BPO 常见水平。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "结论：竞争潜力靠垂直行业与 AI 整合；相对同行偏贵。巨头自研 AI 与新贵直销 AI 是两种不同威胁：前者抢份额，后者抢品类定义权。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": {
+    "headers": [
+     "项目",
+     "内容"
+    ],
+    "rows": [
+     [
+      "TAM",
+      "全球 CX 外包数千亿美元量级"
+     ],
+     [
+      "已开发市场",
+      "企业客服外包，IBEX 营收 $0.67B"
+     ],
+     [
+      "主要竞品",
+      "Teleperformance、Concentrix、TTEC、AI 代理厂商"
+     ],
+     [
+      "行业平均 PE",
+      "未知（无统一口径）"
+     ],
+     [
+      "本股 PE",
+      "16.9x"
+     ],
+     [
+      "结论",
+      "潜力靠垂直+AI整合；相对同行偏贵"
+     ]
+    ]
+   }
+  },
+  {
+   "dimension": "管理层与诚信",
+   "summary": "管理层押注 BPO 3.0，执行记录尚可。",
+   "claims": [
+    {
+     "text": "连续六季双位数增长并上调指引，交付可信。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "主动与 AI 厂商合作而非对抗，判断务实。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "未知：员工人数披露与第三方数据曾有出入的说法，本次未核实。",
+     "kind": "未知",
+     "sources": []
+    },
+    {
+     "text": "诚信无已知重大问题。管理层选择与 Sierra 合作而非自研，是承认技术代差的务实之举，但也把命门交到合作方手里。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "风险与监控点",
+   "summary": "盯 AI 替代率与 FCF 转化。",
+   "claims": [
+    {
+     "text": "AI 代理部署数与 containment 率，及对坐席收入的净影响。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "HealthTech 增速能否维持 40% 附近。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "离岸占比与营业利润率走势。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "FCF/净利润转化率是否改善。下行情形是 AI containment 率快速提升而合同仍按坐席计价，收入随自动化成功而缩水。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IBEX 研究报告",
+   "url": "https://flash.stocksentinel.ai/research/IBEX"
+  },
+  {
+   "title": "IBEX AI 时代评估",
+   "url": "https://willitsurvive.net/c/ibex/"
+  }
+ ],
+ "usage": [
+  {
+   "step": "Muse 人工研究成文",
+   "model": "muse",
+   "promptTokens": 0,
+   "outputTokens": 0,
+   "estimatedCostUsd": 0
+  }
+ ],
+ "totalEstimatedCostUsd": 0
+}

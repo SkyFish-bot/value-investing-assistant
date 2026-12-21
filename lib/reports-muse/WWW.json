@@ -1,0 +1,296 @@
+{
+  "ticker": "WWW",
+  "companyName": "Wolverine World Wide Inc /De/",
+  "oneLiner": "Saucony与Merrell双引擎的品牌组合：转型见效、债务大降，但利润含关税退税且小品牌在收缩。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价/市值",
+      "value": "$24.43 / $2.01B",
+      "basis": "EDGAR TTM，截至2026-10-03；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "TTM营收/增速",
+      "value": "$1.99B / 7.3%",
+      "basis": "EDGAR TTM，截至2026-10-03；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "营业利润率/FCF利润率",
+      "value": "11.1% / 10.6%",
+      "basis": "EDGAR TTM，截至2026-10-03；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "TTM FCF",
+      "value": "$212M",
+      "basis": "EDGAR TTM，截至2026-10-03；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "EV/FCF（不含/含租赁）",
+      "value": "12.07x / 12.72x",
+      "basis": "EDGAR TTM，截至2026-10-03；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "PE",
+      "value": "13.46x",
+      "basis": "EDGAR TTM，截至2026-10-03；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "ROIC（不含/含租赁）",
+      "value": "16.3% / 15.3%",
+      "basis": "EDGAR TTM，截至2026-10-03；股价/市值2026-12-14快照"
+    },
+    {
+      "label": "D/E / 利息覆盖",
+      "value": "1.025 / —",
+      "basis": "EDGAR TTM，截至2026-10-03；股价/市值2026-12-14快照"
+    }
+  ],
+  "financialsNote": "数字来自EDGAR TTM快照（截至2026-10-03，股价市值2026-12-14）；DCF按lib/dcf.ts Garden Stage公式，估值仅供参考、非买卖建议。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "转型是真的，报表好看程度要打折。",
+      "claims": [
+        {
+          "text": "TTM营收$1.99B、增速7.3%、营业利润率11.1%，PE 13.5x、EV/FCF 12.1x。把数字放在一起看：PE 13.5x、EV/FCF 12.1x低于运动品牌大牌，但TTM利润含关税退税，正常化后倍数更高；净债务一年降26%说明现金流真实存在，不全是会计利润。价值变量在于Saucony热度持续性与Merrell的稳健增长能否覆盖Sweaty Betty与Wolverine品牌的收缩，以及DTC能否从2%增速提速。鞋服公司的估值陷阱通常是品牌降温时库存先爆，因此库存与全价销售占比是最值得逐季盯的指标。长期看，这是组合管理能力的考题：两个强品牌加两个待修复品牌，管理层资源分配决定整体回报。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "2026Q3营收+7.5%，Saucony+19.4%、Merrell+6.5%连续九季增长。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Q3毛利率含约640bp关税退税增厚，TTM利润含一次性成分。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "鞋服品牌组合的价值在于单品牌热度不可预测、组合能平滑：Saucony的爆发与Sweaty Betty的收缩同时发生，正是组合管理的意义。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "运动户外为核，工装与服饰为辅。",
+      "claims": [
+        {
+          "text": "Active Group（Merrell+Saucony）约占营收四分之三。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Saucony靠Endorphin系列与生活方式线双增长，促销低于市场。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Sweaty Betty-7%、Wolverine品牌-4%，组合内部冷热分明。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "批发与DTC的平衡决定毛利率质量：批发放量快但议价弱，DTC毛利高但获客贵，当前批发+9%、DTC+2.2%的结构说明增长仍靠渠道推力。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "Garden Stage DCF估值$30.99（WACC 8.5%、前5年FCF增速3.7%、后5年减半、永续2%、扣SBC后FCF为基数）",
+      "claims": [
+        {
+          "text": "DCF估值$30.99，70%安全边际价$21.69，现价$24.43为估值的79%。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "现价低于DCF估值，尚未低于70%安全边际价。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "三情景：保守$20.78（增速-3pp、WACC 9.5%）/ 基准$30.99 / 乐观$46.76（增速+3pp、WACC 7.5%），现价在区间内。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "失真警告：TTM FCF与利润含关税退税（Q3约$33–35M），DCF基数偏高；且鞋服品牌热度周期性强，永续增长假设需谨慎。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "基本面",
+      "summary": "去杠杆成效显著。",
+      "claims": [
+        {
+          "text": "净债务同比-26%至$399M，杠杆1.6x，循环贷已清零。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "D/E 1.03仍为本批偏高，含租赁EV/FCF 12.7x。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "全年指引上调至营收$20.0–20.1亿，连续三次上调。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "库存下降4.9%与全价销售占比提升，说明转型不是靠清仓换增长，库存健康度是鞋服公司最诚实的先行指标。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "品牌心智是护城河，但时尚周期决定其宽度。",
+      "claims": [
+        {
+          "text": "Merrell在美国徒步品类份额提升，Moab系列长青。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Saucony在竞速跑鞋的专业口碑转化为生活方式溢价。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "与Nike、adidas、Hoka、On相比规模与营销投入差距悬殊。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "去杠杆完成后资本配置的选择（回购、品牌投入或并购）将决定下一阶段每股价值，管理层目前表态偏稳健。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "见下表。",
+      "claims": [
+        {
+          "text": "竞争格局、市场规模与贵贱结论见下表；行业平均PE无统一公开口径，故标未知不编造。",
+          "kind": "未知",
+          "sources": []
+        },
+        {
+          "text": "判断竞争潜力时更看份额变化与渠道/品牌心智，而非单年增速，因为并购与周期都会污染增速信号。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "与竞品相比，本股的相对便宜或昂贵必须结合利润质量（一次性成分、杠杆、租赁）一起看，单看PE会误判。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "项目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "市场",
+            "全球运动鞋服为万亿级市场，跑步/徒步为高增长细分"
+          ],
+          [
+            "已开发市场",
+            "TTM营收$1.99B，国际收入过半"
+          ],
+          [
+            "主要竞争者",
+            "Nike、adidas、Deckers(Hoka)、On、Skechers、Columbia"
+          ],
+          [
+            "行业平均PE",
+            "未知（无统一口径）"
+          ],
+          [
+            "本股PE",
+            "13.5x"
+          ],
+          [
+            "结论",
+            "竞争潜力在细分品类份额；估值低于大牌同业，但含退税水分与品牌集中风险"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "转型执行力已验证，资本配置转向股东回报。",
+      "claims": [
+        {
+          "text": "CEO Chris Hufnagel主导品牌建设模型，连续八季营收增长。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "去杠杆后开始考虑回购，顺序合理。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "关税退税在披露中单独说明，未掩盖一次性性质。",
+          "kind": "事实",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "盯Saucony增速、关税、DTC。",
+      "claims": [
+        {
+          "text": "监控：Saucony对高基数的增速与新品（Endorphin Zenith）表现。复核时点建议放在下一季财报与订单披露之后，用同一套DCF假设重算，避免因单季噪音频繁改结论。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "监控：关税与运费对毛利率的净影响（退税消退后）。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "监控：DTC增速（仅+2.2%）与Sweaty Betty美国重置。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wolverine Q3 2026 earnings",
+      "url": "https://www.nasdaq.com/articles/wolverine-q3-earnings-beat-saucony-growth-2026-outlook-raised"
+    },
+    {
+      "title": "Wolverine earnings call signals growth",
+      "url": "https://www.tipranks.com/news/company-announcements/wolverine-world-wide-earnings-call-signs-stronger-growth"
+    }
+  ],
+  "usage": [
+    {
+      "step": "Muse人工研究成文",
+      "model": "muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

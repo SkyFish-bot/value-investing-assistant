@@ -1,0 +1,387 @@
+{
+  "ticker": "ALRM",
+  "companyName": "Alarm.com Holdings, Inc.",
+  "oneLiner": "安防经销商背后的云平台收费站：95% 收入留存、SaaS 占比近七成、无债高 ROIC，现价略低于 DCF 估值但未到安全边际。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价 / 市值",
+      "value": "$67.52 / $3.31B",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "营收 TTM / 增速",
+      "value": "$1.08B / 9.3%",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "营业利润率 / FCF 利润率",
+      "value": "13.2% / 17.7%",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "FCF TTM",
+      "value": "$191.3M（扣 SBC 后 $161.1M）",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "14.51x（14.91x）",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "PE / ROIC（含租赁）",
+      "value": "快照缺失（外部口径约 27–29x）/ 30.6%（25.3%）",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "负债/权益 / 利息覆盖",
+      "value": "0.0 / 9.47x",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    }
+  ],
+  "financialsNote": "财务数字取自本站 2026-12-14 EDGAR 筛选快照（TTM 截至 2026-09-30）；股价市值为快照时点。快照 PE 缺失，报告中 PE 采用外部公开口径并已标注。报告由 Muse 撰写，未使用 Gemini。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "**一门收过路费的好生意，价格接近合理、安全边际未到。**",
+      "claims": [
+        {
+          "text": "TTM 营收 $1.08B（+9.3%）、FCF $191.3M、FCF 利润率 17.7%，负债/权益为 0、ROIC 30.6%。它不装报警器、不跑监控中心，只向数千家独立经销商收平台 SaaS 费，是典型的轻资产收费站模式。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "2026 年 Q3 总营收增长 9.0% 至 $279.4M，SaaS 与许可收入增长 9.0% 至 $191.2M 并超指引，公司上调全年 SaaS 指引至 $756.1M–$756.3M、调整后 EBITDA 至 $227M–$229M。",
+          "kind": "事实",
+          "sources": [
+            "https://walnutinvest.com/stocks/alrm/is-it-a-buy-or-sell"
+          ]
+        },
+        {
+          "text": "Garden Stage DCF（WACC 8.5%、永续增长 2%）估值 $69.29，现价 $67.52 为其 0.97 倍，略低于估值中枢，但远未到 70% 安全边际价 $48.51。回报将主要来自盈利与 FCF 的稳健复利，而非估值修复。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "最大变量是第一大客户 ADT（占收入 15%–20%）的平台迁移风险与 DIY 阵营的长期侵蚀，两者决定 9% 左右的增速能守多久。",
+          "kind": "未知",
+          "sources": [
+            "https://mungbeans.io/stocks/alrm/"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "**B2B2C 平台：经销商拥有客户，Alarm.com 拥有操作系统。**",
+      "claims": [
+        {
+          "text": "收入两条线：SaaS 与许可收入约占 68%（2025 年 $689.4M），按账户向经销商收月费；硬件与其他收入约占三成，毛利薄且受关税与元器件成本摆布。投资者真正买的是前者。",
+          "kind": "事实",
+          "sources": [
+            "https://mungbeans.io/stocks/alrm/"
+          ]
+        },
+        {
+          "text": "平台覆盖入侵报警、视频、门禁、温控、灯光与能源管理，连接设备超过 1.7 亿台，并把报警信号中继给约 1,000 家第三方中央监控站；经销商负责安装、获客与客户关系，Alarm.com 负责软件与云。",
+          "kind": "事实",
+          "sources": [
+            "https://mungbeans.io/stocks/alrm/"
+          ]
+        },
+        {
+          "text": "增长引擎在横向扩张：商业安防（Alarm.com for Business、OpenEye 企业视频、CHeKT）、多户住宅（PointCentral）、公用事业能源调度（EnergyHub），2026 年又收购门禁与视频对讲厂商 CellGate 切入大门安防。",
+          "kind": "事实",
+          "sources": [
+            "https://walnutinvest.com/stocks/alrm/is-it-a-buy-or-sell"
+          ]
+        },
+        {
+          "text": "国际订阅用户已突破 100 万且增速快于整体，但管理层承认慢于自身目标；住宅核心市场在北美，约 3,000 万户有专业监控，渗透天花板与 DIY 分流共同约束增速。",
+          "kind": "事实",
+          "sources": [
+            "https://walnutinvest.com/stocks/alrm/is-it-a-buy-or-sell"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "**EV/FCF 14.5 倍对 95% 留存的 SaaS 不贵，但也不便宜到有安全边际。**",
+      "claims": [
+        {
+          "text": "快照价 $67.52、市值 $3.31B，EV/FCF 14.51x（含租赁 14.91x）；快照 PE 缺失，外部口径 TTM PE 约 27–29x。扣 SBC 后 FCF 为 $161.1M，以此计 EV/FCF 约 17x，更接近真实股东口径。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Garden Stage DCF 基准值 $69.29（WACC 8.5%、永续 2%），现价/估值比 0.97，70% 安全边际价 $48.51。估值成立的前提是 SaaS 维持高个位数增长、留存率守住约 95%。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "三情景区间（假设见表）：保守情景假设 ADT 迁移加速、SaaS 增速降至中个位数；基准情景假设 SaaS 约 9% 增长、商业与能源业务补位；乐观情景假设商业、国际与 AI 视频分析打开第二曲线。区间仅为估值参照，不构成买卖建议。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "与自身历史相比，当前 PE 明显低于过去十年 40 倍以上的常态区间，反映增速从 2021 年的 21% 降至个位数后市场下调了预期；估值争议本质是增速中枢之争。",
+          "kind": "推断",
+          "sources": [
+            "https://walnutinvest.com/stocks/alrm/is-it-a-buy-or-sell"
+          ]
+        }
+      ],
+      "table": {
+        "headers": [
+          "情景",
+          "关键假设",
+          "每股价值区间"
+        ],
+        "rows": [
+          [
+            "保守",
+            "ADT 迁移加速，SaaS 增速降至中个位数，WACC 9.5%",
+            "$48–$56"
+          ],
+          [
+            "基准",
+            "SaaS 约 9% 增长，留存约 95%，WACC 8.5%、永续 2%",
+            "约 $69"
+          ],
+          [
+            "乐观",
+            "商业/国际/AI 视频超预期，增速重回双位数，WACC 7.5%",
+            "$82–$90"
+          ],
+          [
+            "现价 / 70% 安全边际价",
+            "快照价 $67.52（比值 0.97）",
+            "$67.52 / $48.51"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "基本面",
+      "summary": "**现金流质量上乘，利润率的噪音主要来自硬件线。**",
+      "claims": [
+        {
+          "text": "TTM 营收 $1.08B（+9.3%）、营业利润率 13.2%、FCF 利润率 17.7%、FCF $191.3M；SaaS 毛利率约 87%–88%（核心口径），资本开支低于收入 2%，是软件生意的标准财务形态。",
+          "kind": "事实",
+          "sources": [
+            "https://mungbeans.io/stocks/alrm/"
+          ]
+        },
+        {
+          "text": "2026 年 1 月以现金偿还 $500M 到期债券后负债/权益为 0，利息覆盖 9.47x，资产负债表干净；Q3 单季回购约 $13.5M，年内累计回购约 $58.5M，股东回报以回购为主。",
+          "kind": "事实",
+          "sources": [
+            "https://walnutinvest.com/stocks/alrm/is-it-a-buy-or-sell"
+          ]
+        },
+        {
+          "text": "SaaS 增速逐季放缓值得盯：2026 年 Q1 约 10.8%、Q2 约 11.1%、Q3 9.0%，Q4 指引约 8%；硬件线则受关税与内存成本挤压，Q4 硬件毛利率指引约 20.5%，管理层已预警 2027 年 EBITDA 利润率约 20.5%。",
+          "kind": "事实",
+          "sources": [
+            "https://walnutinvest.com/stocks/alrm/is-it-a-buy-or-sell"
+          ]
+        },
+        {
+          "text": "收入留存率约 95% 是基本面的锚：只要留存不破，存量账户的复利加新账户净增就能托住高个位数增长；留存一旦下滑，估值逻辑需重估。",
+          "kind": "推断",
+          "sources": [
+            "https://mungbeans.io/stocks/alrm/"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "**经销商网络加平台锁定，是这门生意最深的护城河。**",
+      "claims": [
+        {
+          "text": "数千家独立经销商与集成商把自有品牌建在 Alarm.com 平台上，经销商与住户签 3–5 年合同、与平台年年续约；更换平台意味着重训技工、迁移账户、冒客户流失风险，转换成本真实存在。",
+          "kind": "事实",
+          "sources": [
+            "https://mungbeans.io/stocks/alrm/"
+          ]
+        },
+        {
+          "text": "95% 左右的收入留存率与 1.7 亿台连接设备构成规模与数据壁垒：视频分析、能源调度等新功能可向存量账户加售，边际成本低，这是纯硬件厂商难以复制的。",
+          "kind": "推断",
+          "sources": [
+            "https://mungbeans.io/stocks/alrm/"
+          ]
+        },
+        {
+          "text": "护城河的缺口同样清楚：它不拥有终端客户关系，经销商（尤其 ADT 这类大客户）有议价权与自建/迁移平台的选项；DIY 阵营（Ring、Nest、SimpliSafe）从入口端分流新用户，长期压缩专业安防的新增池。",
+          "kind": "事实",
+          "sources": [
+            "https://mungbeans.io/stocks/alrm/"
+          ]
+        },
+        {
+          "text": "判断：护城河为「渠道锁定型」中上水平，守成能力强、进攻靠横向品类扩张；其耐久性取决于经销商生态的健康度而非消费者品牌。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "**专业安防软件的龙头，夹在 DIY 巨头与大客户之间。**",
+      "claims": [
+        {
+          "text": "全球家庭安防系统市场 2025 年约 $58.7B，预计 2035 年约 $137.8B（CAGR 约 8.9%）；已开发市场以北美专业监控为核心，DIY 增速更快（约 11.5% CAGR），增量份额向自装自监控倾斜。",
+          "kind": "事实",
+          "sources": [
+            "https://www.emergenresearch.com/industry-report/home-security-systems-market"
+          ]
+        },
+        {
+          "text": "竞争者三层：DIY/科技巨头 Amazon Ring、Google Nest、SimpliSafe、Arlo；专业渠道 Resideo、NAPCO、Johnson Controls；垂直一体化运营商 ADT、Verisure、Vivint——ADT 既是最大客户也是潜在竞争者。",
+          "kind": "事实",
+          "sources": [
+            "https://www.emergenresearch.com/industry-report/home-security-systems-market"
+          ]
+        },
+        {
+          "text": "行业 PE 参照：应用软件行业平均 PE 约 29x（2026 年 12 月口径），ALRM 外部口径 TTM PE 约 27–29x，与行业均值基本持平；但其增速低于典型 SaaS，倍数靠留存与现金流质量支撑。",
+          "kind": "事实",
+          "sources": [
+            "https://fullratio.com/pe-ratio-by-industry"
+          ]
+        },
+        {
+          "text": "结论：ALRM 在专业安防软件层位置最优、财务质量高于多数同业；竞争风险不在正面份额战，而在入口端被 DIY 分流与大客户迁移的双重慢变量。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "维度",
+          "情况"
+        ],
+        "rows": [
+          [
+            "TAM",
+            "全球家庭安防系统 2025 年约 $58.7B，预计 2035 年约 $137.8B（CAGR 约 8.9%）"
+          ],
+          [
+            "已开发市场",
+            "北美专业监控为核心（约 3,000 万户），DIY 增速更快并分流新增用户"
+          ],
+          [
+            "主要竞争者",
+            "Ring/Nest/SimpliSafe/Arlo（DIY）、Resideo/NAPCO（专业渠道）、ADT/Verisure（运营商）"
+          ],
+          [
+            "行业 PE",
+            "应用软件平均约 29x"
+          ],
+          [
+            "本股 PE 与结论",
+            "约 27–29x（外部口径，快照缺失），与行业持平；位置最优，风险在慢变量侵蚀"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "**创始人 CEO 执掌二十余年，内部人持股高，利益绑定深。**",
+      "claims": [
+        {
+          "text": "CEO Stephen Trundle 自 2003 年任职至今，内部人持股约 8.4%、Trundle 本人约 6.6%，管理层与股东利益绑定程度在美股小盘中属上乘，长任期也意味着经销商关系与战略连续性强。",
+          "kind": "事实",
+          "sources": [
+            "https://walnutinvest.com/stocks/alrm/is-it-a-buy-or-sell"
+          ]
+        },
+        {
+          "text": "资本配置记录稳健：以现金偿还 $500M 债券实现无债，持续小额回购，并购以 CellGate、OpenEye、CHeKT 等补品类的小步收购为主，未见大额跨界豪赌。",
+          "kind": "事实",
+          "sources": [
+            "https://walnutinvest.com/stocks/alrm/is-it-a-buy-or-sell"
+          ]
+        },
+        {
+          "text": "披露方面，管理层对硬件毛利压力、关税一次性收益（Q3 含约 $3.8M 临时关税成本回收）、国际增速不及目标均有明确提示，未只报喜不报忧。",
+          "kind": "事实",
+          "sources": [
+            "https://walnutinvest.com/stocks/alrm/is-it-a-buy-or-sell"
+          ]
+        },
+        {
+          "text": "待观察项：对 ADT 集中度与迁移进展的披露颗粒度有限，投资者难以从公开信息精确建模该风险敞口；少数股权投资多家经销商的治理边界也值得持续跟踪。",
+          "kind": "未知",
+          "sources": [
+            "https://mungbeans.io/stocks/alrm/"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "**风险都是慢变量：客户集中、DIY 分流、增速中枢下移。**",
+      "claims": [
+        {
+          "text": "客户集中风险：ADT 占收入 15%–20%，其与 Google 的合作及自有平台战略可能导致账户逐步迁移；监控 ADT 相关收入披露与 SaaS 增速的季度变化。",
+          "kind": "事实",
+          "sources": [
+            "https://mungbeans.io/stocks/alrm/"
+          ]
+        },
+        {
+          "text": "DIY 与科技巨头风险：Ring、Nest、SimpliSafe 以低价自装分流新用户，Apple 亦在进入智能家居；若专业安防新增池持续萎缩，经销商生态与平台增长将同步承压。",
+          "kind": "推断",
+          "sources": [
+            "https://walnutinvest.com/stocks/alrm/is-it-a-buy-or-sell"
+          ]
+        },
+        {
+          "text": "利润率风险：硬件线关税、内存等元器件成本上升，2027 年调整后 EBITDA 利润率指引约 20.5%；SBC 稀释使扣 SBC 后 FCF 比报表 FCF 低约 $30M，读现金流时需用股东口径。",
+          "kind": "事实",
+          "sources": [
+            "https://walnutinvest.com/stocks/alrm/is-it-a-buy-or-sell"
+          ]
+        },
+        {
+          "text": "监控清单：SaaS 增速与留存率、ADT 敞口变化、商业与能源业务占比、国际订阅数、硬件毛利率、回购力度与股本变化。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Is ALRM a Good Stock to Buy? Bull and Bear Case (Walnut Invest)",
+      "url": "https://walnutinvest.com/stocks/alrm/is-it-a-buy-or-sell"
+    },
+    {
+      "title": "Home Security Systems Market Size & Trends (Emergen Research)",
+      "url": "https://www.emergenresearch.com/industry-report/home-security-systems-market"
+    },
+    {
+      "title": "Alarm.com (ALRM) Analysis (Mungbeans)",
+      "url": "https://mungbeans.io/stocks/alrm/"
+    },
+    {
+      "title": "PE Ratio by Industry (FullRatio)",
+      "url": "https://fullratio.com/pe-ratio-by-industry"
+    }
+  ],
+  "usage": [
+    {
+      "step": "深度研究撰写（Muse）",
+      "model": "Muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}

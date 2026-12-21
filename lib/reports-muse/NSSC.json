@@ -1,0 +1,343 @@
+{
+ "ticker": "NSSC",
+ "companyName": "Napco Security Technologies, Inc",
+ "oneLiner": "报警通讯器把硬件生意做成 90% 毛利的订阅年金，生意质量一流，但现价高于 DCF 估值，便宜谈不上。",
+ "generatedAt": "2026-12-21T12:00:00.000Z",
+ "financials": [
+  {
+   "label": "股价",
+   "value": "$32.39",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "市值",
+   "value": "$1.16B",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF",
+   "value": "20.65x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "EV/FCF（含租赁）",
+   "value": "20.75x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "PE",
+   "value": "26.4x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "TTM 营收",
+   "value": "$203M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "营收增速",
+   "value": "8.8%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "营业利润率",
+   "value": "22.7%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "TTM FCF",
+   "value": "$50M",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "FCF 利润率",
+   "value": "24.7%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC",
+   "value": "53.9%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "ROIC（含租赁）",
+   "value": "48.4%",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "Debt/Equity",
+   "value": "0.000",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  },
+  {
+   "label": "利息覆盖",
+   "value": "—x",
+   "basis": "EDGAR TTM 截至 2026-09-30；股价/市值 2026-12-14 快照"
+  }
+ ],
+ "financialsNote": "财务指标取自 2026-12-14 筛选快照（EDGAR TTM，截至 2026-09-30；股价/市值同日）。EV 与净债务不含租赁，与筛选口径一致；含租赁口径见 financials。DCF 为 Garden Stage 模型机械计算，非买卖建议。",
+ "sections": [
+  {
+   "dimension": "核心结论",
+   "summary": "好生意，价格不便宜。",
+   "claims": [
+    {
+     "text": "TTM 营收 $203M、营业利润率 22.7%、ROIC 53.9%、无债。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "经常性服务收入约占一半、毛利率超 90%，是利润主体。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "PE 26.4x、EV/FCF 20.7x，为质量付了价。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "现价高于 DCF 估值且远高于 70% 安全边际价。把 Napco 拆开看：一半是 90% 毛利的订阅年金，一半是普通硬件生意，市场给的是混合定价。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "生意与产品",
+   "summary": "卖报警通讯器，收月费收到天荒地老。",
+   "claims": [
+    {
+     "text": "StarLink 蜂窝通讯器连接报警/消防面板与监控中心，安装商买硬件，之后按月付服务费。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "FY26 服务收入 $97.5M 增 13%，年化运行率约 $106M；Q1 FY27 服务收入 $26.1M 占 52%。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "安装基数约 75% 为商业建筑强制要求的消防通讯器，留存极强。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "另有门锁、门禁（Alarm Lock、Continental、Marks）等设备业务。消防通讯器的强制规范属性使需求与经济周期脱钩，这是它区别于消费安防的根本。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "股价与估值",
+   "summary": "DCF 低于现价，差距来自订阅资产的定价方式。",
+   "claims": [
+    {
+     "text": "Garden Stage DCF：WACC 8.5%、永续增长 2%、前5年 FCF 增速 4.4%（后5年减半）、基数 FCF $49M（扣 SBC 口径优先），每股估值 $27.50，70% 安全边际价 $19.25，现价 $32.39 为估值的 118%；现价高于估值，高于安全边际价。",
+     "kind": "事实",
+     "sources": [
+      "lib/dcf.ts Garden Stage DCF"
+     ]
+    },
+    {
+     "text": "失真警告：DCF 用总 FCF 外推，未区分 90% 毛利服务收入与周期性设备收入；若服务收入保持双位数增长十年，DCF 低估；若激活放缓，设备端先恶化。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "三情景：保守 $20–25（激活放缓、设备拖累）；基准 $27–34（服务收入稳增）；乐观 $38–48（消防通讯器渗透与门禁订阅放量）。",
+     "kind": "推断",
+     "sources": []
+    },
+    {
+     "text": "现价在基准情景上沿，安全边际薄。DCF 低估订阅资产的常见原因是增速假设太保守：服务收入若保持 12% 增长十年，价值远高于机械外推。",
+     "kind": "推断",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "基本面",
+   "summary": "现金奶牛，增长靠激活量。",
+   "claims": [
+    {
+     "text": "FCF $50M、FCF 利润率 24.7%，现金与有价证券约 $135M、无债。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "Q1 FY27 总营收仅增 1.7%：服务 +11.5%，设备 -7.3%（分销商去库存、关税抢单基数）。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "消防通讯器激活同比 +8% 以上，是未来服务收入的先行指标。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "多米尼加工厂成本低、关税敞口小。设备收入的波动会掩盖服务收入的稳定增长，单看总营收增速会误判生意质量。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "护城河",
+   "summary": "护城河是安装基数与经销商关系。",
+   "claims": [
+    {
+     "text": "已装设备每月收费，转换需换硬件与重新布线，粘性强。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "约 2,200 家活跃客户、无单一客户超 10%，渠道分散健康。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "Alarm.com 模式相似但规模约五倍，是最直接的对标与竞争。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "消防强制规范构成需求刚性，是隐性壁垒。安装基数越大，服务收入越像债券票息；激活量就是这张债券的发行速度。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "竞争矩阵",
+   "summary": "细分市场不大，但 Napco 份额与利润率领先。",
+   "claims": [
+    {
+     "text": "美国报警通讯与门锁/门禁市场规模中等（TAM 有限），已开发市场为商用消防与安防安装。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "竞品：Alarm.com、Resideo、Johnson Controls、Allegion（门锁）等。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "行业平均 PE 无统一口径标未知；本股 PE 26.4x 明显高于硬件同行，接近订阅软件定价。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "结论：竞争潜力在服务收入渗透；价格已计入质量，不便宜。Alarm.com 的存在说明模式可规模化，也说明 Napco 的天花板取决于它能否把服务模式扩展到门禁等新品类。",
+     "kind": "推断",
+     "sources": []
+    }
+   ],
+   "table": {
+    "headers": [
+     "项目",
+     "内容"
+    ],
+    "rows": [
+     [
+      "TAM",
+      "美国报警通讯/门锁门禁，中等规模"
+     ],
+     [
+      "已开发市场",
+      "商用消防通讯器，服务收入运行率 $106M"
+     ],
+     [
+      "主要竞品",
+      "Alarm.com、Resideo、Allegion 等"
+     ],
+     [
+      "行业平均 PE",
+      "未知（无统一口径）"
+     ],
+     [
+      "本股 PE",
+      "26.4x"
+     ],
+     [
+      "结论",
+      "潜力在订阅渗透；质量已计入价格"
+     ]
+    ]
+   }
+  },
+  {
+   "dimension": "管理层与诚信",
+   "summary": "家族式长期经营，资本配置保守。",
+   "claims": [
+    {
+     "text": "管理层长期专注本业，分红与回购并行，现金堆积未乱并购。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "对关税与分销商库存的披露具体。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "未知：继任与内部人持股细节本次未核实。",
+     "kind": "未知",
+     "sources": []
+    },
+    {
+     "text": "诚信无已知重大问题。现金堆积是双刃剑：证明赚钱能力，也考验管理层不乱花钱的纪律。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "dimension": "风险与监控点",
+   "summary": "盯激活、服务收入与设备修复。",
+   "claims": [
+    {
+     "text": "消防通讯器激活增速能否保持 8% 以上。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "服务收入运行率每季增量。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "门锁分销商补库存与设备毛利率（指引 26–27%）。",
+     "kind": "事实",
+     "sources": []
+    },
+    {
+     "text": "现金用途：大额并购或特别分红的信号。下行情形是蜂窝网络代际切换迫使大规模换机，或激活增速跌至个位数中段，订阅故事降温。",
+     "kind": "事实",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Napco FY26 业绩",
+   "url": "https://investor.napcosecurity.com/2026-08-24-NAPCO-Security-Technologies,-Inc-Reports-Fiscal-Q4-and-Full-Year-2026-Results?asPDF=1"
+  },
+  {
+   "title": "Napco 分析",
+   "url": "https://www.ainvest.com/news/napco-security-why-the-radio-slowdown-matters-more-than-the-90-percent-margin-2612/"
+  }
+ ],
+ "usage": [
+  {
+   "step": "Muse 人工研究成文",
+   "model": "muse",
+   "promptTokens": 0,
+   "outputTokens": 0,
+   "estimatedCostUsd": 0
+  }
+ ],
+ "totalEstimatedCostUsd": 0
+}

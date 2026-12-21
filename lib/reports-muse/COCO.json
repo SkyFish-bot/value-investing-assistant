@@ -1,0 +1,377 @@
+{
+  "ticker": "COCO",
+  "companyName": "The Vita Coco Company, Inc.",
+  "oneLiner": "椰子水品类龙头正处需求爆发期：品牌加自有品牌双轮高增、无债高 ROIC，但现价已略高于 DCF 估值，安全边际尚未出现。",
+  "generatedAt": "2026-12-21T12:00:00.000Z",
+  "financials": [
+    {
+      "label": "股价 / 市值",
+      "value": "$55.72 / $3.18B",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "营收 TTM / 增速",
+      "value": "$767.5M / 26.0%",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "营业利润率 / FCF 利润率",
+      "value": "19.9% / 18.8%",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "FCF TTM",
+      "value": "$144.0M（扣 SBC 后 $130.0M）",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "EV/FCF（含租赁）",
+      "value": "21.02x（21.12x）",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "PE / ROIC（含租赁）",
+      "value": "26.39x / 42.7%（55.6%）",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    },
+    {
+      "label": "负债/权益 / 利息覆盖",
+      "value": "0.0 / 不适用（无有息债务口径）",
+      "basis": "EDGAR TTM 截至 2026-09-30，2026-12-14 快照"
+    }
+  ],
+  "financialsNote": "财务数字取自本站 2026-12-14 EDGAR 筛选快照（TTM 截至 2026-09-30）；股价市值为快照时点。报告由 Muse 撰写，未使用 Gemini。",
+  "sections": [
+    {
+      "dimension": "核心结论",
+      "summary": "**生意质量与增速都强，争议只在高增长能持续多久、以及为此付的价格。**",
+      "claims": [
+        {
+          "text": "TTM 营收 $767.5M、增速 26.0%，营业利润率 19.9%、FCF $144.0M 且无有息债务，ROIC 高达 42.7%。这是轻资产品牌生意在品类顺风期的典型财务画像：增长、利润率、现金流三者同时在线，财务风险很低，主要风险是估值与增速预期。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "2026 年 Q3 净销售同比增长 34% 至 $244M，其中有机增长 18%，7 月底收购的 Copra 贡献 $29M；公司上调全年指引至净销售 $810M–$820M、调整后 EBITDA $170M–$175M。",
+          "kind": "事实",
+          "sources": [
+            "https://www.nasdaq.com/articles/what-vita-coco-coco-said-its-q3-earnings-call"
+          ]
+        },
+        {
+          "text": "Garden Stage DCF（WACC 8.5%、永续增长 2%）估值 $51.97，现价 $55.72 为其 1.07 倍，略高于估值、未到 70% 安全边际价 $36.38。且该 DCF 已对 26% 的 TTM 增速做外推钳制，若高增长更快回落，估值中枢还会下移。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "核心未知数是品类热度与供给：美国椰子水零售额年内增长 28%，但供应链紧张已造成缺货与出货滞后，需求能否被供给承接、热度能否延续到 2027 年，尚无定论。",
+          "kind": "未知",
+          "sources": [
+            "https://www.fool.com/earnings/call-transcripts/2026/10/22/vita-coco-coco-q3-2026-earnings-call-transcript"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "生意与产品",
+      "summary": "**卖的是椰子水这一个品类，品牌、自有品牌、超高端三条腿走路。**",
+      "claims": [
+        {
+          "text": "旗舰品牌 Vita Coco 是美国椰子水品类龙头，另有 Treats、椰子油/椰奶、Ever & Ever 水、PWR LIFT 等延伸产品，但椰子水仍是绝对主力，收入集中度高，生意本质是单品类品牌商而非多元饮料集团。",
+          "kind": "事实",
+          "sources": [
+            "https://www.nasdaq.com/articles/what-vita-coco-coco-said-its-q3-earnings-call"
+          ]
+        },
+        {
+          "text": "Q3 品牌椰子水销售增长 15%，自有品牌（private label）销售暴增 152%，为零售商代工已成为第二增长引擎；自有品牌毛利较低但利用同一供应链放量，摊薄固定成本。",
+          "kind": "事实",
+          "sources": [
+            "https://www.nasdaq.com/articles/what-vita-coco-coco-said-its-q3-earnings-call"
+          ]
+        },
+        {
+          "text": "2026 年 7 月收购 Copra 进入冷藏超高端泰国 Nam Hom 椰子水细分市场，该细分约占美国椰子水销售额 13%、零售价近常温产品的两倍，补齐了此前缺席的价格带。",
+          "kind": "事实",
+          "sources": [
+            "https://www.nasdaq.com/articles/what-vita-coco-coco-said-its-q3-earnings-call"
+          ]
+        },
+        {
+          "text": "国际业务 Q3 增长 48%，欧洲可测市场品类零售额年内增长 66%，公司椰子水在欧洲增长 54%；家庭渗透率仍明显低于果汁与运动饮料，管理层据此认为渗透空间还长。",
+          "kind": "事实",
+          "sources": [
+            "https://www.fool.com/earnings/call-transcripts/2026/10/22/vita-coco-coco-q3-2026-earnings-call-transcript"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "股价与估值",
+      "summary": "**现价略高于 DCF 中枢，市场已为多年高增长预付了价钱。**",
+      "claims": [
+        {
+          "text": "快照价 $55.72、市值 $3.18B，PE 26.39x、EV/FCF 21.02x（含租赁 21.12x）。对一家无债、FCF 利润率 18.8% 的品牌商不算离谱，但 21 倍 EV/FCF 要求未来数年 FCF 保持双位数复合增长才能消化。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Garden Stage DCF 基准值 $51.97（WACC 8.5%、永续 2%），现价/估值比 1.07，70% 安全边际价为 $36.38。需特别警告：模型对 26% 的 TTM 增速做了外推钳制，当前增速含品类爆发与并购贡献，不宜线性外推。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "三情景区间（假设见表）：保守情景假设增速两三年内回落至个位数、毛利率受运费与关税挤压；基准情景假设品牌维持双位数增长、自有品牌放量但毛利稀释；乐观情景假设品类渗透与国际扩张延续、Copra 协同兑现。区间仅为估值参照，不构成买卖建议。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "估值对增速假设极度敏感：若 2027 年增速落到 10% 以下而利润率同步承压，现价对应的隐含预期将明显落空；反之若品类维持 20% 以上增长数年，现价反而显得克制。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "情景",
+          "关键假设",
+          "每股价值区间"
+        ],
+        "rows": [
+          [
+            "保守",
+            "增速回落至个位数，毛利率承压，WACC 9.5%",
+            "$36–$44"
+          ],
+          [
+            "基准",
+            "品牌双位数增长，毛利率约 38%–40%，WACC 8.5%、永续 2%",
+            "约 $52"
+          ],
+          [
+            "乐观",
+            "品类高增延续，国际与 Copra 超预期，WACC 7.5%",
+            "$62–$70"
+          ],
+          [
+            "现价 / 70% 安全边际价",
+            "快照价 $55.72（比值 1.07）",
+            "$55.72 / $36.38"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "基本面",
+      "summary": "**增长、利润率、现金流、无债，四项同时达标，含金量高。**",
+      "claims": [
+        {
+          "text": "TTM 营收 $767.5M（+26.0%）、营业利润率 19.9%、FCF 利润率 18.8%、FCF $144.0M，扣 SBC 后仍有 $130.0M，股权激励稀释程度在可接受范围，现金转化质量好。",
+          "kind": "事实",
+          "sources": []
+        },
+        {
+          "text": "Q3 毛利率 38%，与上年同期持平：关税负担减轻被国内物流成本上升与 Copra 稀释抵消；年初至今毛利率 42%，其中关税退税贡献约 240 个基点，含一次性成分，读数时需剔除。",
+          "kind": "事实",
+          "sources": [
+            "https://www.fool.com/earnings/call-transcripts/2026/10/22/vita-coco-coco-q3-2026-earnings-call-transcript"
+          ]
+        },
+        {
+          "text": "截至 2026-09-30 现金 $152M、循环信贷无提款，负债/权益为 0。无债意味着下行周期没有再融资压力，也意味着 ROIC 42.7%（含租赁 55.6%）主要来自轻资产模式而非杠杆。",
+          "kind": "事实",
+          "sources": [
+            "https://www.nasdaq.com/articles/what-vita-coco-coco-said-its-q3-earnings-call"
+          ]
+        },
+        {
+          "text": "需留意营运资本：库存年内减少 $33M 既反映出货强劲，也反映供给紧张；Q4 毛利率指引约 33%，受海运峰值成本影响，计划 2027 年初提价，提价能否被消费者接受是待验证项。",
+          "kind": "未知",
+          "sources": [
+            "https://www.fool.com/earnings/call-transcripts/2026/10/22/vita-coco-coco-q3-2026-earnings-call-transcript"
+          ]
+        }
+      ]
+    },
+    {
+      "dimension": "护城河",
+      "summary": "**品牌心智加供应链规模是真护城河，但深度不及可乐级饮料巨头。**",
+      "claims": [
+        {
+          "text": "Vita Coco 在美国椰子水品类市占率约四成、英国约八成，品类开创者的品牌认知与货架位置是核心资产；零售商做自有品牌时也找它代工，说明其供应链规模与品控已被渠道验证。",
+          "kind": "事实",
+          "sources": [
+            "https://www.emergenresearch.com/industry-report/coconut-water-market"
+          ]
+        },
+        {
+          "text": "供应链是第二道墙：多国椰子产区采购、工厂伙伴网络与规模议价，管理层称之为最大竞争优势之一；Q3 缺货时仍能保住主要货架，侧面印证渠道地位。",
+          "kind": "推断",
+          "sources": [
+            "https://www.fool.com/earnings/call-transcripts/2026/10/22/vita-coco-coco-q3-2026-earnings-call-transcript"
+          ]
+        },
+        {
+          "text": "但护城河有边界：椰子水无专利与网络效应，消费者转换成本低，Harmless Harvest（达能旗下）守超高端有机、百事与可口可乐握有分销巨炮，自有品牌更是在蚕食品牌份额——公司自己也承认品牌份额略落后于品类增速。",
+          "kind": "事实",
+          "sources": [
+            "https://www.nasdaq.com/articles/what-vita-coco-coco-said-its-q3-earnings-call"
+          ]
+        },
+        {
+          "text": "判断：这是「品类龙头型」中等护城河，强在先发品牌与供应链，弱在品类本身的可替代性；护城河的价值高度依赖品类继续做大。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "竞争矩阵",
+      "summary": "**品类在扩容、龙头在领跑，但巨头与自有品牌两头挤压。**",
+      "claims": [
+        {
+          "text": "全球椰子水市场规模各机构口径差异大（2025 年约 $3.8B–$7.0B），共识是未来十年保持高个位数至双位数 CAGR；已开发市场以北美与欧洲为主，北美约占四成。TAM 数字只能作量级参照。",
+          "kind": "事实",
+          "sources": [
+            "https://www.emergenresearch.com/industry-report/coconut-water-market"
+          ]
+        },
+        {
+          "text": "竞争者分三层：超高端有机层 Harmless Harvest 与 Copra（已被 COCO 收购）；主流品牌层百事（O.N.E./Kero Coco）、可口可乐系 ZICO、Taste Nirvana、C2O；以及增长最快的零售商自有品牌。",
+          "kind": "事实",
+          "sources": [
+            "https://www.emergenresearch.com/industry-report/coconut-water-market"
+          ]
+        },
+        {
+          "text": "行业 PE 参照：无酒精饮料行业平均 PE 约 30x（2026 年 12 月口径），COCO 快照 PE 26.39x 略低于行业均值，但其增速远高于行业，倍数差异主要由增长预期解释。",
+          "kind": "事实",
+          "sources": [
+            "https://fullratio.com/pe-ratio-by-industry"
+          ]
+        },
+        {
+          "text": "结论：COCO 是品类内位置最好的标的——品牌、自有品牌、超高端全覆盖；竞争风险不在份额被谁夺走，而在品类增速本身与自有品牌对品牌毛利池的长期侵蚀。",
+          "kind": "推断",
+          "sources": []
+        }
+      ],
+      "table": {
+        "headers": [
+          "维度",
+          "情况"
+        ],
+        "rows": [
+          [
+            "TAM",
+            "全球椰子水 2025 年约 $3.8B–$7.0B（口径不一），预计十年 CAGR 高个位数至约 12%"
+          ],
+          [
+            "已开发市场",
+            "北美为最大市场（约四成），欧洲增速最快（可测市场年内 +66%）"
+          ],
+          [
+            "主要竞争者",
+            "Harmless Harvest（达能）、百事、可口可乐系 ZICO、Taste Nirvana、C2O、零售商自有品牌"
+          ],
+          [
+            "行业 PE",
+            "无酒精饮料平均约 30x"
+          ],
+          [
+            "本股 PE 与结论",
+            "26.39x，略低于行业均值；品类龙头位置最优，风险在增速持续性而非份额"
+          ]
+        ]
+      }
+    },
+    {
+      "dimension": "管理层与诚信",
+      "summary": "**创始人仍在场、职业经理人操盘，披露风格偏坦率。**",
+      "claims": [
+        {
+          "text": "公司 2004 年由 Michael Kirban 与 Ira Liran 共同创立，Kirban 现任执行主席，CEO 为 Martin Roper，CFO 为 Corey Baker；创始人保留影响力与职业经理人执行并存，是消费品公司的常见稳健结构。",
+          "kind": "事实",
+          "sources": [
+            "https://www.fool.com/earnings/call-transcripts/2026/10/22/vita-coco-coco-q3-2026-earnings-call-transcript"
+          ]
+        },
+        {
+          "text": "管理层在 Q3 电话会上主动披露不利信息：供应约束导致缺货、出货滞后于零售扫描增速、品牌份额略落后品类、自有品牌在抢份额。愿意自曝短板，是诚信度的正面信号。",
+          "kind": "事实",
+          "sources": [
+            "https://www.fool.com/earnings/call-transcripts/2026/10/22/vita-coco-coco-q3-2026-earnings-call-transcript"
+          ]
+        },
+        {
+          "text": "资本配置以并购补品类（Copra 净现金支出约 $139M）与回购并行，截至 2026 年 10 月已回购约 $94M；无债前提下做并购，杠杆纪律尚可。",
+          "kind": "事实",
+          "sources": [
+            "https://www.fool.com/earnings/call-transcripts/2026/10/22/vita-coco-coco-q3-2026-earnings-call-transcript"
+          ]
+        },
+        {
+          "text": "待观察项：Copra 整合后的毛利稀释何时收敛、自有品牌占比上升对品牌定价权的长期影响，管理层尚未给出量化路径。",
+          "kind": "未知",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dimension": "风险与监控点",
+      "summary": "**最大风险不是生意变坏，而是高增长叙事降温时估值与盈利双杀。**",
+      "claims": [
+        {
+          "text": "增速回落风险：TTM 26% 增速含品类爆发、并购与自有品牌放量三重顺风，任一逆转都会让 21 倍 EV/FCF 显得昂贵；监控品牌椰子水零售扫描增速与家庭渗透率变化。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "供给与成本风险：椰子产区集中于东南亚等地，关税、海运费、国内物流已在 Q3–Q4 毛利率上留下痕迹（Q4 指引约 33%）；2027 年初提价的销量反应是关键验证点。",
+          "kind": "事实",
+          "sources": [
+            "https://www.fool.com/earnings/call-transcripts/2026/10/22/vita-coco-coco-q3-2026-earnings-call-transcript"
+          ]
+        },
+        {
+          "text": "渠道与份额风险：自有品牌增速远超品牌，若零售商持续把货架与促销倾斜自有品牌，品牌毛利池将被侵蚀；监控品牌与自有品牌的收入占比及各自毛利披露。",
+          "kind": "推断",
+          "sources": []
+        },
+        {
+          "text": "监控清单：季度有机增速、品牌份额 vs 品类增速、毛利率（剔除关税退税等一次性项）、库存与缺货情况、国际增速、Copra 贡献与整合进度。",
+          "kind": "推断",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "What Vita Coco (COCO) Said on Its Q3 Earnings Call (Nasdaq)",
+      "url": "https://www.nasdaq.com/articles/what-vita-coco-coco-said-its-q3-earnings-call"
+    },
+    {
+      "title": "Vita Coco (COCO) Q3 2026 Earnings Call Transcript (Motley Fool)",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/vita-coco-coco-q3-2026-earnings-call-transcript"
+    },
+    {
+      "title": "Coconut Water Market Size & Trends (Emergen Research)",
+      "url": "https://www.emergenresearch.com/industry-report/coconut-water-market"
+    },
+    {
+      "title": "PE Ratio by Industry (FullRatio)",
+      "url": "https://fullratio.com/pe-ratio-by-industry"
+    }
+  ],
+  "usage": [
+    {
+      "step": "深度研究撰写（Muse）",
+      "model": "Muse",
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "estimatedCostUsd": 0
+    }
+  ],
+  "totalEstimatedCostUsd": 0
+}
