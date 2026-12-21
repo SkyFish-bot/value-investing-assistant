@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { gardenStageDcf } from "@/lib/dcf";
 
 export const runtime = "nodejs";
 
@@ -93,5 +94,6 @@ export async function GET(req: Request) {
     roic: row?.roic ?? null,
     debtToEquity: row?.debtToEquity ?? null,
     interestCoverage: row?.interestCoverage ?? null,
+    dcf: row ? gardenStageDcf(row) : null,
   });
 }

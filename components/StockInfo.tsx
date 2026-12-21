@@ -24,6 +24,7 @@ interface StockInfoData {
   roic: number | null;
   debtToEquity: number | null;
   interestCoverage: number | null;
+  dcf: { valuePerShare: number; mosPrice: number; priceToValue: number; belowValue: boolean; belowMos: boolean; growthY1to5: number } | null;
 }
 
 function money(v: number | null): string {
@@ -82,6 +83,9 @@ export default function StockInfo({ ticker }: { ticker: string }) {
     [t.infoRoic, pct(info.roic)],
     [t.infoDE, ratio(info.debtToEquity)],
     [t.infoInterestCoverage, ratio(info.interestCoverage)],
+    ["DCF估值 (Garden Stage)", info.dcf ? `$${info.dcf.valuePerShare.toFixed(2)}` : "—"],
+    ["安全边际价 (估值70%)", info.dcf ? `$${info.dcf.mosPrice.toFixed(2)}` : "—"],
+    ["现价/估值", info.dcf ? `${info.dcf.priceToValue.toFixed(2)}x${info.dcf.belowMos ? " · 低于70% ✓" : info.dcf.belowValue ? " · 低于估值 ✓" : ""}` : "—"],
     [
       t.infoSector,
       [info.sector, info.industry].filter(Boolean).join(" / ") || "—",

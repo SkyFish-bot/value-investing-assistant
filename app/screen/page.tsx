@@ -21,6 +21,7 @@ import {
   saveSubscriptions,
 } from "@/lib/subscriptions";
 import { triageTier } from "@/lib/triage";
+import { gardenStageDcf } from "@/lib/dcf";
 
 interface ScreenRow {
   ticker: string;
@@ -29,6 +30,7 @@ interface ScreenRow {
   industry: string;
   price: number;
   marketCap: number;
+  enterpriseValue: number | null;
   evToFcf: number | null;
   evToFcfInclLeases: number | null;
   pe: number | null;
@@ -36,6 +38,7 @@ interface ScreenRow {
   revenueGrowth: number | null;
   operatingMargin: number;
   fcfTtm: number;
+  fcfAfterSbcTtm: number | null;
   fcfMargin: number;
   interestCoverage: number | null;
   debtToEquity: number | null;
@@ -52,18 +55,20 @@ interface Snapshot {
 }
 
 
+// 2026-12-21 Haofeng 要求调松参数扩围：原 EV/FCF<20、ROIC>20%、增速>10%、
+// 利润率>10%、D/E<1、利息覆盖>5 → 下方宽松版（命中约 38 → 101 只）
 const DEFAULTS = {
   marketCapMaxB: 10,
-  evFcfMax: 20,
-  roicMin: 20,
-  revGrowthMin: 10,
-  opMarginMin: 10,
-  debtEquityMax: 1,
-  interestCovMin: 5,
+  evFcfMax: 25,
+  roicMin: 15,
+  revGrowthMin: 5,
+  opMarginMin: 8,
+  debtEquityMax: 1.5,
+  interestCovMin: 3,
   fcfPositive: true,
 };
 
-type SortKey = "triage" | "evToFcf" | "roic" | "revenueGrowth" | "marketCap" | "operatingMargin";
+type SortKey = "triage" | "priceToValue" | "evToFcf" | "roic" | "revenueGrowth" | "marketCap" | "operatingMargin";
 
 function pct(v: number | null): string {
   return v === null ? "—" : `${(v * 100).toFixed(1)}%`;
@@ -172,6 +177,12 @@ export default function ScreenPage() {
           (a.evToFcf ?? Infinity) - (b.evToFcf ?? Infinity)
         );
       });
+    } else if (sortKey === "priceToValue") {
+      rows.sort(
+        (a, b) =>
+          (gardenStageDcf(a)?.priceToValue ?? Infinity) -
+          (gardenStageDcf(b)?.priceToValue ?? Infinity),
+      );
     } else {
       const dir = sortKey === "evToFcf" ? 1 : -1;
       rows.sort((a, b) => {
@@ -391,6 +402,9 @@ export default function ScreenPage() {
                   <th>{t.colInterestCov}</th>
                   <th>{t.colFcfMargin}</th>
                   <th>{t.colPe}</th>
+                  {sortHeader(t.colDcf, "priceToValue")}
+                  <th>{t.colMos}</th>
+                  <th>{t.colPriceToValue}</th>
                   <th>{t.colActions}</th>
                 </tr>
               </thead>
@@ -413,7 +427,7 @@ export default function ScreenPage() {
                     <Fragment key={r.ticker}>
                       {showGroup && (
                         <tr key={`group-${tri.tier}`} className="tier-group-row">
-                          <td colSpan={15}>
+                          <td colSpan={18}>
                             <span
                               className={`tier-pill tier-pill-${tri.tier.toLowerCase()}`}
                             >
@@ -479,6 +493,24 @@ export default function ScreenPage() {
                     <td>{num(r.interestCoverage)}</td>
                     <td>{pct(r.fcfMargin)}</td>
                     <td>{num(r.pe)}</td>
+                    {(() => {
+                      const dcf = gardenStageDcf(r);
+                      if (!dcf) return (<><td>—</td><td>—</td><td>—</td></>);
+                      return (
+                        <>
+                          <td title={`Garden Stage DCF：WACC 8.5%，前5年FCF增速 ${(dcf.growthY1to5*100).toFixed(1)}%，永续 2%`}>${dcf.valuePerShare.toFixed(2)}</td>
+                          <td>${dcf.mosPrice.toFixed(2)}</td>
+                          <td>
+                            {dcf.priceToValue.toFixed(2)}x{" "}
+                            {dcf.belowMos ? (
+                              <span className="badge badge-good">{t.belowMos}</span>
+                            ) : dcf.belowValue ? (
+                              <span className="badge">{t.belowValue}</span>
+                            ) : null}
+                          </td>
+                        </>
+                      );
+                    })()}
                     <td>
                       <div className="screen-actions">
                         <Link

@@ -1391,3 +1391,5 @@ body {
 }
 
 .screen-row-clickable { cursor: pointer; }
+
+.badge-good { color: #34d399; border: 1px solid rgba(52,211,153,.45); background: rgba(52,211,153,.12); }
