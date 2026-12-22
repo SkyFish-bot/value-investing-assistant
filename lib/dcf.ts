@@ -17,6 +17,7 @@ export interface DcfInput {
   debtToEquity?: number | null;
   interestCoverage?: number | null;
   industry?: string;
+  history?: { year: number; revenue: number | null }[];
   sector?: string;
 }
 
@@ -58,10 +59,19 @@ export function gardenStageDcf(r: DcfInput): DcfResult | null {
   wacc = Math.min(0.13, wacc);
   const gPerp = cyclical ? 0.01 : 0.02;
   // g：营收增速/2，钳制 0–10%；周期股 FCF 增速上限压到 3%（峰值不可外推）。
-  let g1 =
-    r.revenueGrowth === null
-      ? 0.05
-      : Math.min(0.1, Math.max(0, r.revenueGrowth / 2));
+  // g 依据：TTM 营收增速与近 3 年营收 CAGR 取平均再减半（单年 TTM 太噪，
+  // 如 TTD TTM 增速 7% 但 3 年 CAGR 22%），钳制 0–10%。
+  const revs = (r.history ?? []).filter((h) => h.revenue && h.revenue > 0);
+  let cagr: number | null = null;
+  if (revs.length >= 3) {
+    const a = revs[revs.length - 3], b = revs[revs.length - 1];
+    const yrs = b.year - a.year;
+    if (yrs > 0) cagr = Math.pow(b.revenue! / a.revenue!, 1 / yrs) - 1;
+  }
+  const growthSignal =
+    r.revenueGrowth !== null && cagr !== null ? (r.revenueGrowth + cagr) / 2
+    : r.revenueGrowth ?? cagr;
+  let g1 = growthSignal === null ? 0.05 : Math.min(0.1, Math.max(0, growthSignal / 2));
   if (cyclical) g1 = Math.min(g1, 0.03);
   const g2 = g1 / 2;
   // 优先用扣 SBC 后的 FCF（更保守）；原模型用 3 年平均平滑，快照只有 TTM
