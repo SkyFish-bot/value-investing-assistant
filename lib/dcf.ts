@@ -23,6 +23,14 @@ export interface DcfResult {
   belowMos: boolean;
   growthY1to5: number;
   wacc: number;
+  baseFcf: number;
+  netDebt: number;
+  shares: number;
+  pvFcf10y: number;
+  pvTerminal: number;
+  enterpriseValueDcf: number;
+  equityValue: number;
+  projection: { year: number; fcf: number; discountFactor: number; pv: number }[];
 }
 
 export function gardenStageDcf(r: DcfInput): DcfResult | null {
@@ -35,14 +43,20 @@ export function gardenStageDcf(r: DcfInput): DcfResult | null {
       : Math.min(0.08, Math.max(0, r.revenueGrowth / 2));
   const g2 = g1 / 2;
   // 优先用扣 SBC 后的 FCF（更保守）；原模型用 3 年平均平滑，快照只有 TTM
-  let fcf = r.fcfAfterSbcTtm && r.fcfAfterSbcTtm > 0 ? Math.min(r.fcfTtm, r.fcfAfterSbcTtm) : r.fcfTtm;
+  const baseFcf = r.fcfAfterSbcTtm && r.fcfAfterSbcTtm > 0 ? Math.min(r.fcfTtm, r.fcfAfterSbcTtm) : r.fcfTtm;
+  let fcf = baseFcf;
   let pv = 0;
+  const projection: DcfResult["projection"] = [];
   for (let year = 1; year <= 10; year++) {
     fcf *= 1 + (year <= 5 ? g1 : g2);
-    pv += fcf / Math.pow(1 + wacc, year);
+    const discountFactor = 1 / Math.pow(1 + wacc, year);
+    pv += fcf * discountFactor;
+    projection.push({ year, fcf, discountFactor, pv: fcf * discountFactor });
   }
+  const pvFcf10y = pv;
   const terminal = (fcf * (1 + gPerp)) / (wacc - gPerp);
-  pv += terminal / Math.pow(1 + wacc, 10);
+  const pvTerminal = terminal / Math.pow(1 + wacc, 10);
+  pv += pvTerminal;
   const netDebt = (r.enterpriseValue ?? r.marketCap) - r.marketCap;
   const equityValue = pv - netDebt;
   const shares = r.marketCap / r.price;
@@ -56,5 +70,13 @@ export function gardenStageDcf(r: DcfInput): DcfResult | null {
     belowMos: r.price < valuePerShare * 0.7,
     growthY1to5: g1,
     wacc,
+    baseFcf,
+    netDebt,
+    shares,
+    pvFcf10y,
+    pvTerminal,
+    enterpriseValueDcf: pv,
+    equityValue,
+    projection,
   };
 }

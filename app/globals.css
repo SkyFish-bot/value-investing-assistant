@@ -1536,3 +1536,9 @@ main { padding: 40px 0 72px; }
   .screen-industry { display: none; }
   .screen-actions { flex-direction: column; align-items: stretch; }
 }
+.dcf-toggle { appearance:none; border:0; background:transparent; color:var(--accent); font:inherit; font-weight:700; cursor:pointer; padding:2px 4px; white-space:nowrap; }
+.dcf-sheet-row td { background: var(--surface-2); }
+.dcf-sheet { display:flex; flex-direction:column; gap:10px; padding:8px 4px; font-size:13px; }
+.dcf-sheet > span { color: var(--muted); }
+.dcf-table { min-width: 900px; font-size:12.5px; }
+.dcf-summary { display:flex; flex-wrap:wrap; gap:8px 18px; color:var(--text-2); }
