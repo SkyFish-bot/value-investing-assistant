@@ -38,6 +38,8 @@ export default function ValuationPage() {
         <div><span>每股内在价值</span><strong>${dcf.valuePerShare.toFixed(2)}</strong></div>
         <div><span>安全边际价（70%）</span><strong>${dcf.mosPrice.toFixed(2)}</strong></div>
         <div><span>当前股价</span><strong>${row.price.toFixed(2)}</strong></div>
+        <div><span>市值</span><strong>{row.marketCap >= 1e9 ? `$${(row.marketCap / 1e9).toFixed(2)}B` : m(row.marketCap)}</strong></div>
+        <div><span>市盈率 PE（TTM）</span><strong>{row.pe ? `${row.pe.toFixed(1)}x` : "—"}</strong></div>
         <div><span>现价 / 估值</span><strong>{dcf.priceToValue.toFixed(2)}x</strong>
           {dcf.belowMos ? <em className="badge badge-good">低于70%</em> : dcf.belowValue ? <em className="badge">低于估值</em> : <em className="badge">高于估值</em>}
         </div>
