@@ -23,6 +23,12 @@ export default function HomePage() {
         <p className="hero-kicker">{t.heroKicker}</p>
         <h1 className="hero-title">{t.heroTitle}</h1>
         <p className="hero-subtitle">{t.heroSubtitle}</p>
+        <div className="hero-stats">
+          <div><strong>101</strong><span>筛选命中</span></div>
+          <div><strong>104</strong><span>深度报告</span></div>
+          <div><strong>DCF</strong><span>安全边际估值</span></div>
+          <div><strong>A–D</strong><span>数据分诊</span></div>
+        </div>
       </section>
 
       <div className="hero-points">
