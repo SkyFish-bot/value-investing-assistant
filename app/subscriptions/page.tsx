@@ -20,6 +20,7 @@ export default function SubscriptionsPage() {
   const [code, setCode] = useState("");
   const [codeDraft, setCodeDraft] = useState("");
   const [notice, setNotice] = useState<string | null>(null);
+  const [noticeIsError, setNoticeIsError] = useState(false);
   const [meta, setMeta] = useState<
     Record<string, { companyName: string; oneLiner: string }>
   >({});
@@ -56,12 +57,18 @@ export default function SubscriptionsPage() {
   async function applyCode(e: React.FormEvent) {
     e.preventDefault();
     const c = codeDraft.trim().toUpperCase();
-    if (!/^[A-Z0-9]{6,16}$/.test(c)) return;
+    if (!/^[A-Z0-9]{6,16}$/.test(c)) {
+      // 格式不对要明说，不能静默无反应（用户会以为已恢复）
+      setNotice(t.userCodeInvalid);
+      setNoticeIsError(true);
+      return;
+    }
     setUserCode(c);
     setCode(c);
     const remote = await pullSubscriptions(c);
     if (remote === undefined) {
       setNotice(t.requestFailed);
+      setNoticeIsError(true);
       return;
     }
     setSubs(remote ?? []);
@@ -70,6 +77,7 @@ export default function SubscriptionsPage() {
       pushSubscriptions(c, []);
     }
     setNotice(t.userCodeApplied);
+    setNoticeIsError(false);
   }
 
   return (
@@ -86,24 +94,44 @@ export default function SubscriptionsPage() {
           <input
             className="input"
             value={codeDraft}
-            onChange={(e) => setCodeDraft(e.target.value)}
+            onChange={(e) => {
+              setCodeDraft(e.target.value);
+              if (noticeIsError) {
+                setNotice(null);
+                setNoticeIsError(false);
+              }
+            }}
             placeholder={t.userCodePlaceholder}
             autoCapitalize="characters"
             autoCorrect="off"
+            aria-invalid={noticeIsError || undefined}
+            aria-describedby={notice ? "user-code-notice" : undefined}
           />
           <button type="submit" className="btn">
             {t.userCodeApply}
           </button>
         </form>
         {notice && (
-          <div className="queued" role="status">
+          <div
+            id="user-code-notice"
+            className="queued"
+            role={noticeIsError ? "alert" : "status"}
+          >
             {notice}
           </div>
         )}
       </section>
       {subs.length === 0 && (
         <div className="queued" role="status">
-          {t.subscriptionsEmpty}
+          <p>{t.subscriptionsEmpty}</p>
+          <p className="add-row" style={{ marginTop: 12, flexWrap: "wrap" }}>
+            <Link href="/screen" className="btn">
+              {t.navScreen}
+            </Link>
+            <Link href="/explore" className="btn">
+              {t.navExplore}
+            </Link>
+          </p>
         </div>
       )}
       <div className="report-library">

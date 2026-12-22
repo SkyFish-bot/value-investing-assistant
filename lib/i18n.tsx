@@ -48,6 +48,7 @@ const zh = {
   userCodePlaceholder: "输入用户码恢复订阅",
   userCodeApply: "恢复",
   userCodeApplied: "已切换到该用户码，订阅列表已同步。",
+  userCodeInvalid: "用户码格式不对：需为 6–16 位字母或数字，请核对后重试。当前订阅未做任何更改。",
   subscriptionsSubtitle: "只盯你选的少数股票。点开看深度报告与论文档案。",
   footer:
     "价值投资助手 · 信息获取与整合工具，非投资建议。投资决策始终在人。",
@@ -257,6 +258,8 @@ const en: Dict = {
   userCodePlaceholder: "Enter a user code to restore",
   userCodeApply: "Restore",
   userCodeApplied: "Switched to that user code; subscriptions synced.",
+  userCodeInvalid:
+    "That code doesn't look right: it should be 6–16 letters or digits. Nothing was changed — check it and try again.",
   subscriptionsSubtitle: "Only the few stocks you pick. Open one for its deep report and thesis file.",
   footer:
     "Value Investing Assistant · An information tool, not investment advice. Decisions stay with the human.",
