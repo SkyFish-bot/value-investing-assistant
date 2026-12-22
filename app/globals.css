@@ -1582,3 +1582,10 @@ main { padding: 40px 0 72px; }
   .valuation-table td,.valuation-table th{padding:9px 6px}
   .valuation-hero strong{font-size:23px}
 }
+.profile-card { padding:24px 26px; margin:14px 0; }
+.profile-card h2 { font-family:var(--serif); font-size:20px; margin:0 0 12px; }
+.profile-card h3 { font-family:var(--serif); font-size:16px; margin:18px 0 8px; }
+.profile-card p { line-height:1.85; color:var(--text-2); margin:0 0 12px; }
+.profile-facts td:first-child { color:var(--muted); width:150px; }
+.profile-facts td:last-child { text-align:left; }
+@media (max-width:640px){ .profile-card{padding:16px} .profile-facts td:first-child{width:104px} }
