@@ -497,7 +497,7 @@ export default function ScreenPage() {
                     <td>{num(r.pe)}</td>
                     {(() => {
                       const dcf = gardenStageDcf(r);
-                      if (!dcf) return (<><td>—</td><td>—</td><td>—</td></>);
+                      if (!dcf) return (<><td title="3年平均FCF为负，估值不适用">不适用</td><td>—</td><td>—</td></>);
                       return (
                         <>
                           <td>${dcf.valuePerShare.toFixed(2)}</td>

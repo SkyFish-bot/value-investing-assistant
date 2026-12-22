@@ -44,6 +44,8 @@ export interface DcfResult {
 
 export function gardenStageDcf(r: DcfInput): DcfResult | null {
   if (!r.price || !r.marketCap || r.fcfTtm <= 0) return null;
+  // 3 年平均 FCF 为负：估值不适用，不回退 TTM（Haofeng 2026-12-22 定）。
+  if (r.fcfAvg3y != null && r.fcfAvg3y <= 0) return null;
   // WACC 按个股风险自动调整（基础 8.5%，Haofeng 样板值）：
   // 小市值流动性、杠杆、利息覆盖、周期行业逐项加风险溢价，上限 13%。
   let wacc = 0.085;

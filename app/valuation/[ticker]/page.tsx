@@ -9,6 +9,7 @@ interface Row extends DcfInput {
   ticker: string; name: string; sector: string; industry: string;
   revenueTtm: number; revenueGrowth: number | null; operatingMargin: number;
   fcfMargin: number; pe: number | null; evToFcf: number | null; periodEnd: string;
+  fcfAvg3y?: number | null;
   history?: { year: number; revenue: number | null; netIncome: number | null; ocf: number | null; capex: number | null; fcf: number | null }[];
 }
 const m = (v: number) => `$${(v / 1e6).toLocaleString("en-US", { maximumFractionDigits: 1 })}M`;
@@ -27,7 +28,29 @@ export default function ValuationPage() {
   if (failed) return <main className="page"><p className="alert">未找到 {ticker} 的筛选数据。</p></main>;
   if (!row) return <main className="page"><p className="subtitle">加载中…</p></main>;
   const dcf = gardenStageDcf(row);
-  if (!dcf) return <main className="page"><p className="alert">{row.ticker} FCF 不为正，DCF 不适用。</p></main>;
+  const capexMissing = (row.history ?? []).slice(-3).some((h) => h.capex == null);
+  if (!dcf) return (
+    <main className="page valuation-page">
+      <Link href="/screen" className="back-link">← 返回选股筛选</Link>
+      <h1 className="page-title">{row.ticker}（{row.name}）DCF 估值</h1>
+      <p className="alert">估值不适用：过去 3 年平均 FCF 为负（{row.fcfAvg3y != null ? m(row.fcfAvg3y) : "无数据"}），按 Garden Stage 口径不以单年 TTM 代替。</p>
+      <section className="card valuation-section">
+        <h2>一、原始财报数据校验区（近五年，百万美元）</h2>
+        <div className="table-wrap"><table className="valuation-table valuation-projection">
+          <thead><tr><th>财报年度 / 项目</th>{(row.history ?? []).map((h) => <th key={h.year}>{h.year}</th>)}</tr></thead>
+          <tbody>
+            {([["营业收入", "revenue"], ["净利润", "netIncome"], ["经营现金流", "ocf"], ["资本支出", "capex"], ["自由现金流 FCF", "fcf"]] as const).map(([label, key]) => (
+              <tr key={key} className={key === "fcf" ? "valuation-total" : undefined}>
+                <td>{label}</td>
+                {(row.history ?? []).map((h) => <td key={h.year}>{h[key] == null ? "—" : (h[key]! / 1e6).toLocaleString("en-US", { maximumFractionDigits: 0 })}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table></div>
+        {capexMissing && <p className="source-note">注：近 3 年资本支出数据缺失（显示「—」），FCF 按经营现金流计，基数偏高，估值需打折看。</p>}
+      </section>
+    </main>
+  );
   const cashMinusDebt = -dcf.netDebt;
   return (
     <main className="page valuation-page">
@@ -58,6 +81,7 @@ export default function ValuationPage() {
             ))}
           </tbody>
         </table></div>
+        {capexMissing && <p className="source-note">注：近 3 年资本支出数据缺失（显示「—」），FCF 按经营现金流计，基数偏高，估值需打折看。</p>}
         <p className="source-note">起跳基数 = 过去 3 年平均 FCF {m(dcf.baseFcf)}（周期股已打八折）；TTM FCF {m(row.fcfTtm)}、市值 {m(row.marketCap)}、EV/FCF {row.evToFcf?.toFixed(1) ?? "—"}x 供对照。</p>
       </section>
 
