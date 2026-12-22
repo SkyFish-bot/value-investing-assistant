@@ -19,7 +19,7 @@ export default function ValuationPage() {
   const [row, setRow] = useState<Row | null>(null);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
-    fetch("/screen-snapshot.json").then((r) => r.json()).then((d) => {
+    fetch("/screen-snapshot.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
       const found = d.rows.find((x: Row) => x.ticker === ticker.toUpperCase());
       if (found) setRow(found); else setFailed(true);
     }).catch(() => setFailed(true));

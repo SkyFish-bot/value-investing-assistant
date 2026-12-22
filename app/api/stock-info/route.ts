@@ -17,11 +17,11 @@ const HEADERS = {
   Accept: "application/json",
 };
 
-async function fetchJson(url: string): Promise<unknown> {
+async function fetchJson(url: string, noCache = false): Promise<unknown> {
   const res = await fetch(url, {
     headers: HEADERS,
     signal: AbortSignal.timeout(10000),
-    next: { revalidate: 900 },
+    ...(noCache ? { cache: "no-store" as const } : { next: { revalidate: 900 } }),
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
@@ -54,7 +54,7 @@ export async function GET(req: Request) {
     fetchJson(
       `https://api.nasdaq.com/api/quote/${ticker}/summary?assetclass=stocks`,
     ),
-    fetchJson(`${origin}/screen-snapshot.json`),
+    fetchJson(`${origin}/screen-snapshot.json`, true),
   ]);
 
   // eslint-disable-next-line @typescript-eslint/no-explicit-any

@@ -44,6 +44,8 @@ interface ScreenRow {
   debtToEquity: number | null;
   roic: number | null;
   excludedFinancial: boolean;
+  fcfAvg3y?: number | null;
+  history?: { year: number; revenue: number | null }[];
 }
 
 interface Snapshot {
@@ -103,7 +105,7 @@ export default function ScreenPage() {
   const syncedRef = useRef(false);
 
   useEffect(() => {
-    fetch("/screen-snapshot.json")
+    fetch("/screen-snapshot.json", { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error("bad"))))
       .then((data: Snapshot) => setSnapshot(data))
       .catch(() => setFailed(true));
