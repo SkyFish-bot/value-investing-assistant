@@ -9,6 +9,7 @@ interface Row extends DcfInput {
   ticker: string; name: string; sector: string; industry: string;
   revenueTtm: number; revenueGrowth: number | null; operatingMargin: number;
   fcfMargin: number; pe: number | null; evToFcf: number | null; periodEnd: string;
+  history?: { year: number; revenue: number | null; netIncome: number | null; ocf: number | null; capex: number | null; fcf: number | null }[];
 }
 const m = (v: number) => `$${(v / 1e6).toLocaleString("en-US", { maximumFractionDigits: 1 })}M`;
 const pct = (v: number | null | undefined) => (v == null ? "—" : `${(v * 100).toFixed(1)}%`);
@@ -43,19 +44,25 @@ export default function ValuationPage() {
       </div>
 
       <section className="card valuation-section">
-        <h2>一、原始数据校验区（TTM）</h2>
-        <table className="valuation-table"><tbody>
-          <tr><td>营业收入</td><td>{m(row.revenueTtm)}</td><td>营收增速</td><td>{pct(row.revenueGrowth)}</td></tr>
-          <tr><td>自由现金流 FCF</td><td>{m(row.fcfTtm)}</td><td>FCF 利润率</td><td>{pct(row.fcfMargin)}</td></tr>
-          <tr><td>FCF（扣 SBC）</td><td>{row.fcfAfterSbcTtm ? m(row.fcfAfterSbcTtm) : "—"}</td><td>营业利润率</td><td>{pct(row.operatingMargin)}</td></tr>
-          <tr><td>市值</td><td>{m(row.marketCap)}</td><td>EV / FCF</td><td>{row.evToFcf?.toFixed(1) ?? "—"}x</td></tr>
-        </tbody></table>
+        <h2>一、原始财报数据校验区（近五年，百万美元）</h2>
+        <div className="table-wrap"><table className="valuation-table valuation-projection">
+          <thead><tr><th>财报年度 / 项目</th>{(row.history ?? []).map((h) => <th key={h.year}>{h.year}</th>)}</tr></thead>
+          <tbody>
+            {([["营业收入", "revenue"], ["净利润", "netIncome"], ["经营现金流", "ocf"], ["资本支出", "capex"], ["自由现金流 FCF", "fcf"]] as const).map(([label, key]) => (
+              <tr key={key} className={key === "fcf" ? "valuation-total" : undefined}>
+                <td>{label}</td>
+                {(row.history ?? []).map((h) => <td key={h.year}>{h[key] == null ? "—" : (h[key]! / 1e6).toLocaleString("en-US", { maximumFractionDigits: 0 })}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table></div>
+        <p className="source-note">起跳基数 = 过去 3 年平均 FCF {m(dcf.baseFcf)}（周期股已打八折）；TTM FCF {m(row.fcfTtm)}、市值 {m(row.marketCap)}、EV/FCF {row.evToFcf?.toFixed(1) ?? "—"}x 供对照。</p>
       </section>
 
       <section className="card valuation-section">
         <h2>二、核心估值假设区</h2>
         <table className="valuation-table"><tbody>
-          <tr><td>起跳基数（TTM FCF，扣 SBC 优先）</td><td>{m(dcf.baseFcf)}</td></tr>
+          <tr><td>起跳基数（过去 3 年平均 FCF）</td><td>{m(dcf.baseFcf)}</td></tr>
           <tr><td>折现率 WACC（按个股风险调整）</td><td>{pct(dcf.wacc)}</td></tr>
           <tr><td>未来 1–5 年 FCF 增速</td><td>{pct(dcf.growthY1to5)}</td></tr>
           <tr><td>未来 6–10 年 FCF 增速</td><td>{pct(dcf.growthY1to5 / 2)}</td></tr>

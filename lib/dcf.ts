@@ -12,6 +12,7 @@ export interface DcfInput {
   enterpriseValue: number | null;
   fcfTtm: number;
   fcfAfterSbcTtm?: number | null;
+  fcfAvg3y?: number | null;
   revenueGrowth: number | null;
   debtToEquity?: number | null;
   interestCoverage?: number | null;
@@ -64,8 +65,10 @@ export function gardenStageDcf(r: DcfInput): DcfResult | null {
   if (cyclical) g1 = Math.min(g1, 0.03);
   const g2 = g1 / 2;
   // 优先用扣 SBC 后的 FCF（更保守）；原模型用 3 年平均平滑，快照只有 TTM
-  // 基数用 TTM FCF（Haofeng 确认更准确），优先扣 SBC；周期股打八折模拟中周期水平。
-  const baseFcfRaw = r.fcfAfterSbcTtm && r.fcfAfterSbcTtm > 0 ? Math.min(r.fcfTtm, r.fcfAfterSbcTtm) : r.fcfTtm;
+  // 基数用过去 3 年平均 FCF 平滑（Haofeng 模版口径，TTM 一年无代表性）；
+  // 无历史数据时回退 TTM 扣 SBC。周期股再打八折模拟中周期水平。
+  const baseFcfRaw = r.fcfAvg3y && r.fcfAvg3y > 0 ? r.fcfAvg3y
+    : r.fcfAfterSbcTtm && r.fcfAfterSbcTtm > 0 ? Math.min(r.fcfTtm, r.fcfAfterSbcTtm) : r.fcfTtm;
   const baseFcf = cyclical ? baseFcfRaw * 0.8 : baseFcfRaw;
   let fcf = baseFcf;
   let pv = 0;

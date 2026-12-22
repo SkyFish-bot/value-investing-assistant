@@ -56,7 +56,7 @@ FLOW_TAGS = {
     "operating_income": ["OperatingIncomeLoss"],
     "interest_expense": ["InterestExpense", "InterestExpenseNonoperating", "InterestExpenseDebt", "InterestAndDebtExpense"],
     "ocf": ["NetCashProvidedByUsedInOperatingActivities"],
-    "capex": ["PaymentsToAcquirePropertyPlantAndEquipment"],
+    "capex": ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets", "PaymentsForCapitalImprovements", "CapitalExpendituresIncurredButNotYetPaid"],
     "sbc": ["ShareBasedCompensation"],
     "net_income": ["NetIncomeLoss"],
     "tax_expense": ["IncomeTaxExpenseBenefit"],
@@ -242,6 +242,25 @@ def get_facts(company: dict, tags: list[str]) -> list[dict]:
     return best
 
 
+def annual_series(facts: list[dict]) -> dict[int, float]:
+    """财年年度值 {财年: val}：时长约一年的 10-K/20-F facts，同年取最新申报。"""
+    by_year: dict[int, tuple[float, str]] = {}
+    for f in facts:
+        if "start" not in f or f.get("form") not in ("10-K", "20-F", "40-F", "10-K/A"):
+            continue
+        try:
+            start, end = parse_date(f["start"]), parse_date(f["end"])
+        except (KeyError, ValueError):
+            continue
+        if not (300 <= (end - start).days <= 400):
+            continue
+        year = end.year
+        filed = f.get("filed", "")
+        if year not in by_year or filed > by_year[year][1]:
+            by_year[year] = (float(f["val"]), filed)
+    return {y: v for y, (v, _) in by_year.items()}
+
+
 def compute_metrics(company: dict, as_of: date) -> dict | None:
     flow = {}
     period_end = None
@@ -359,8 +378,44 @@ def compute_metrics(company: dict, as_of: date) -> dict | None:
         "roic": roic,
         "roicInclLeases": roic_incl_leases,
         "netIncomeTtm": flow.get("net_income"),
+        "history": _history(company),
     }
 
+
+def _history(company: dict) -> list[dict]:
+    """近 5 个财年：营收/净利润/经营现金流/资本支出/FCF（估值页数据校验区）。
+    年度值优先取 10-K 年度 fact；资本支出等缺失时用离散季度拼财年。"""
+    series = {
+        k: annual_series(get_facts(company, FLOW_TAGS[k]))
+        for k in ("revenue", "net_income", "ocf", "capex")
+    }
+    quarters = {
+        k: discrete_quarters(get_facts(company, FLOW_TAGS[k]))
+        for k in ("ocf", "capex")
+    }
+    years = sorted(set().union(*[set(v) for v in series.values()]))[-5:]
+    out = []
+    for y in years:
+        vals = {}
+        for k in ("ocf", "capex"):
+            v = series[k].get(y)
+            if v is None:
+                qs = [(e, val) for e, val in quarters[k] if e.year == y or (e.year == y + 1 and e.month <= 2)]
+                # 取该财年内最后 4 个离散季度
+                qs = qs[-4:]
+                if len(qs) == 4 and (qs[-1][0] - qs[0][0]).days >= 240:
+                    v = sum(val for _, val in qs)
+            vals[k] = v
+        ocf, capex = vals["ocf"], vals["capex"]
+        out.append({
+            "year": y,
+            "revenue": series["revenue"].get(y),
+            "netIncome": series["net_income"].get(y),
+            "ocf": ocf,
+            "capex": (-capex if capex is not None else None),
+            "fcf": (ocf - capex) if ocf is not None and capex is not None else ocf,
+        })
+    return out
 
 def main() -> int:
     ap = argparse.ArgumentParser()
@@ -464,6 +519,15 @@ def main() -> int:
             "roic": _round(m["roic"], 4),
             "roicInclLeases": _round(m["roicInclLeases"], 4),
             "excludedFinancial": excluded,
+            "history": [
+                {k: (round(v) if isinstance(v, float) else v) for k, v in h.items()}
+                for h in m["history"]
+            ],
+            "fcfAvg3y": (
+                round(sum(fcfs[-3:]) / len(fcfs[-3:]))
+                if (fcfs := [h["fcf"] for h in m["history"] if h["fcf"] is not None])
+                else None
+            ),
         })
 
     rows.sort(key=lambda r: r["ticker"])
