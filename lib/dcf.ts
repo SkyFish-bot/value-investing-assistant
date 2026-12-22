@@ -13,7 +13,13 @@ export interface DcfInput {
   fcfTtm: number;
   fcfAfterSbcTtm?: number | null;
   revenueGrowth: number | null;
+  debtToEquity?: number | null;
+  interestCoverage?: number | null;
+  industry?: string;
+  sector?: string;
 }
+
+const CYCLICAL = /oil|gas|energy|coal|mining|steel|aluminum|copper|gold|silver|shipping|marine|chemical|semiconductor equipment|auto|airline|hotel|casino|homebuild|construction material/i;
 
 export interface DcfResult {
   valuePerShare: number;
@@ -23,6 +29,7 @@ export interface DcfResult {
   belowMos: boolean;
   growthY1to5: number;
   wacc: number;
+  gPerp: number;
   baseFcf: number;
   netDebt: number;
   shares: number;
@@ -35,15 +42,31 @@ export interface DcfResult {
 
 export function gardenStageDcf(r: DcfInput): DcfResult | null {
   if (!r.price || !r.marketCap || r.fcfTtm <= 0) return null;
-  const wacc = 0.085;
-  const gPerp = 0.02;
-  const g1 =
+  // WACC 按个股风险自动调整（基础 8.5%，Haofeng 样板值）：
+  // 小市值流动性、杠杆、利息覆盖、周期行业逐项加风险溢价，上限 13%。
+  let wacc = 0.085;
+  if (r.marketCap < 3e8) wacc += 0.015;
+  else if (r.marketCap < 1e9) wacc += 0.01;
+  else if (r.marketCap < 3e9) wacc += 0.005;
+  if (r.debtToEquity != null && r.debtToEquity > 1) wacc += 0.01;
+  else if (r.debtToEquity != null && r.debtToEquity > 0.5) wacc += 0.005;
+  if (r.interestCoverage != null && r.interestCoverage < 5) wacc += 0.01;
+  else if (r.interestCoverage != null && r.interestCoverage < 10) wacc += 0.005;
+  const cyclical = CYCLICAL.test(`${r.industry ?? ""} ${r.sector ?? ""}`);
+  if (cyclical) wacc += 0.01;
+  wacc = Math.min(0.13, wacc);
+  const gPerp = cyclical ? 0.01 : 0.02;
+  // g：营收增速/2，钳制 0–10%；周期股 FCF 增速上限压到 3%（峰值不可外推）。
+  let g1 =
     r.revenueGrowth === null
-      ? 0.08
-      : Math.min(0.08, Math.max(0, r.revenueGrowth / 2));
+      ? 0.05
+      : Math.min(0.1, Math.max(0, r.revenueGrowth / 2));
+  if (cyclical) g1 = Math.min(g1, 0.03);
   const g2 = g1 / 2;
   // 优先用扣 SBC 后的 FCF（更保守）；原模型用 3 年平均平滑，快照只有 TTM
-  const baseFcf = r.fcfAfterSbcTtm && r.fcfAfterSbcTtm > 0 ? Math.min(r.fcfTtm, r.fcfAfterSbcTtm) : r.fcfTtm;
+  // 基数用 TTM FCF（Haofeng 确认更准确），优先扣 SBC；周期股打八折模拟中周期水平。
+  const baseFcfRaw = r.fcfAfterSbcTtm && r.fcfAfterSbcTtm > 0 ? Math.min(r.fcfTtm, r.fcfAfterSbcTtm) : r.fcfTtm;
+  const baseFcf = cyclical ? baseFcfRaw * 0.8 : baseFcfRaw;
   let fcf = baseFcf;
   let pv = 0;
   const projection: DcfResult["projection"] = [];
@@ -70,6 +93,7 @@ export function gardenStageDcf(r: DcfInput): DcfResult | null {
     belowMos: r.price < valuePerShare * 0.7,
     growthY1to5: g1,
     wacc,
+    gPerp,
     baseFcf,
     netDebt,
     shares,

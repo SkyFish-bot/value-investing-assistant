@@ -542,7 +542,7 @@ export default function ScreenPage() {
                         <td colSpan={18}>
                           <div className="dcf-sheet">
                             <strong>{r.ticker} Garden Stage DCF 估值表</strong>
-                            <span>起跳 FCF（TTM，扣SBC优先）{m(dcf.baseFcf)} · 前5年增速 {(dcf.growthY1to5*100).toFixed(1)}% · 后5年 {(dcf.growthY1to5*50).toFixed(1)}% · WACC 8.5% · 永续 2%</span>
+                            <span>起跳 FCF（TTM，扣SBC优先）{m(dcf.baseFcf)} · 前5年增速 {(dcf.growthY1to5*100).toFixed(1)}% · 后5年 {(dcf.growthY1to5*50).toFixed(1)}% · WACC {(dcf.wacc*100).toFixed(1)}%（按风险调整）· 永续 {(dcf.gPerp*100).toFixed(0)}%</span>
                             <div className="table-wrap">
                               <table className="report-table dcf-table">
                                 <thead><tr><th>项目</th>{dcf.projection.map((x) => <th key={x.year}>Year {x.year}</th>)}</tr></thead>
