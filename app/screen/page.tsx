@@ -94,7 +94,6 @@ export default function ScreenPage() {
   const [sortKey, setSortKey] = useState<SortKey>("triage");
   const [newEntrants, setNewEntrants] = useState<string[]>([]);
   const [batchState, setBatchState] = useState<string | null>(null);
-  const [expandedDcf, setExpandedDcf] = useState<string | null>(null);
 
   // 云端同步完成前发生的订阅切换先记下，同步回来后叠加到云端列表上，
   // 避免本机旧列表直接推送、覆盖其他设备上的订阅
@@ -499,7 +498,7 @@ export default function ScreenPage() {
                       if (!dcf) return (<><td>—</td><td>—</td><td>—</td></>);
                       return (
                         <>
-                          <td><button type="button" className="dcf-toggle" title="展开估值表" onClick={() => setExpandedDcf(expandedDcf === r.ticker ? null : r.ticker)}>${dcf.valuePerShare.toFixed(2)} {expandedDcf === r.ticker ? "▾" : "▸"}</button></td>
+                          <td>${dcf.valuePerShare.toFixed(2)}</td>
                           <td>${dcf.mosPrice.toFixed(2)}</td>
                           <td>
                             {dcf.priceToValue.toFixed(2)}x{" "}
@@ -520,6 +519,12 @@ export default function ScreenPage() {
                         >
                           {t.actResearch}
                         </Link>
+                        <Link
+                          className="btn screen-btn"
+                          href={`/valuation/${r.ticker}`}
+                        >
+                          估值
+                        </Link>
                         <button
                           type="button"
                           className="btn screen-btn"
@@ -533,42 +538,6 @@ export default function ScreenPage() {
                       </div>
                     </td>
                   </tr>
-                  {expandedDcf === r.ticker && (() => {
-                    const dcf = gardenStageDcf(r);
-                    if (!dcf) return null;
-                    const m = (v: number) => `$${(v / 1e6).toFixed(1)}M`;
-                    return (
-                      <tr className="dcf-sheet-row">
-                        <td colSpan={18}>
-                          <div className="dcf-sheet">
-                            <strong>{r.ticker} Garden Stage DCF 估值表</strong>
-                            <span>起跳 FCF（TTM，扣SBC优先）{m(dcf.baseFcf)} · 前5年增速 {(dcf.growthY1to5*100).toFixed(1)}% · 后5年 {(dcf.growthY1to5*50).toFixed(1)}% · WACC {(dcf.wacc*100).toFixed(1)}%（按风险调整）· 永续 {(dcf.gPerp*100).toFixed(0)}%</span>
-                            <div className="table-wrap">
-                              <table className="report-table dcf-table">
-                                <thead><tr><th>项目</th>{dcf.projection.map((x) => <th key={x.year}>Year {x.year}</th>)}</tr></thead>
-                                <tbody>
-                                  <tr><td>预测 FCF</td>{dcf.projection.map((x) => <td key={x.year}>{m(x.fcf)}</td>)}</tr>
-                                  <tr><td>折现因子</td>{dcf.projection.map((x) => <td key={x.year}>{x.discountFactor.toFixed(4)}</td>)}</tr>
-                                  <tr><td>FCF 现值</td>{dcf.projection.map((x) => <td key={x.year}>{m(x.pv)}</td>)}</tr>
-                                </tbody>
-                              </table>
-                            </div>
-                            <div className="dcf-summary">
-                              <span>10年FCF现值 {m(dcf.pvFcf10y)}</span>
-                              <span>永续终值现值 {m(dcf.pvTerminal)}（占 {Math.round(dcf.pvTerminal/dcf.enterpriseValueDcf*100)}%）</span>
-                              <span>企业价值 {m(dcf.enterpriseValueDcf)}</span>
-                              <span>净债务 {m(dcf.netDebt)}</span>
-                              <span>股权价值 {m(dcf.equityValue)}</span>
-                              <span>股本 {(dcf.shares/1e6).toFixed(1)}M</span>
-                              <span><strong>每股估值 ${dcf.valuePerShare.toFixed(2)}</strong></span>
-                              <span><strong>安全边际价 ${dcf.mosPrice.toFixed(2)}</strong></span>
-                              <span>现价 ${r.price.toFixed(2)}（{dcf.priceToValue.toFixed(2)}x）</span>
-                            </div>
-                          </div>
-                        </td>
-                      </tr>
-                    );
-                  })()}
                     </Fragment>
                   );
                 })}

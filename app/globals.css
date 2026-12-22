@@ -1560,3 +1560,25 @@ main { padding: 40px 0 72px; }
   .screen-btn { padding: 5px 8px; font-size: 12px; }
   .badge { font-size: 11px; padding: 2px 7px; }
 }
+
+/* 独立估值页 */
+.valuation-page { max-width: 860px; margin: 0 auto; }
+.valuation-hero { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:16px; padding:22px 24px; margin:18px 0; }
+.valuation-hero div { display:flex; flex-direction:column; gap:4px; }
+.valuation-hero span { font-size:12.5px; color:var(--muted); letter-spacing:.04em; }
+.valuation-hero strong { font-family:var(--serif); font-size:28px; font-variant-numeric:tabular-nums; }
+.valuation-hero .badge { align-self:flex-start; font-style:normal; }
+.valuation-section { padding:22px 24px; margin:14px 0; }
+.valuation-section h2 { font-family:var(--serif); font-size:18px; margin:0 0 14px; }
+.valuation-table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:14.5px; }
+.valuation-table td, .valuation-table th { padding:10px 12px; border-bottom:1px solid var(--border); text-align:left; }
+.valuation-table td:nth-child(even), .valuation-projection td:not(:first-child), .valuation-projection th:not(:first-child) { text-align:right; font-weight:600; }
+.valuation-table tr:last-child td { border-bottom:0; }
+.valuation-projection thead th { color:var(--muted); font-size:12.5px; background:var(--surface-2); }
+.valuation-total td { font-weight:800; color:var(--accent); font-size:16px; }
+@media (max-width:640px){
+  .valuation-section{padding:16px}
+  .valuation-table{font-size:13.5px}
+  .valuation-table td,.valuation-table th{padding:9px 6px}
+  .valuation-hero strong{font-size:23px}
+}
