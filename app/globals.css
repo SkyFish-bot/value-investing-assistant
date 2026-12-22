@@ -1542,3 +1542,21 @@ main { padding: 40px 0 72px; }
 .dcf-sheet > span { color: var(--muted); }
 .dcf-table { min-width: 900px; font-size:12.5px; }
 .dcf-summary { display:flex; flex-wrap:wrap; gap:8px 18px; color:var(--text-2); }
+
+/* 手机筛选表修复：取消报告表的最小列宽与首列吸顶，关键列一屏看完 */
+@media (max-width: 760px) {
+  .screen-table { table-layout: auto; }
+  .screen-table th, .screen-table td {
+    min-width: 0 !important;
+    padding: 9px 6px;
+    white-space: nowrap;
+  }
+  .screen-table td:first-child {
+    position: static;
+    box-shadow: none;
+    min-width: 0 !important;
+  }
+  .screen-table th:nth-child(3), .screen-table td:nth-child(3) { display: none; }
+  .screen-btn { padding: 5px 8px; font-size: 12px; }
+  .badge { font-size: 11px; padding: 2px 7px; }
+}
