@@ -22,6 +22,7 @@ import {
 } from "@/lib/subscriptions";
 import { triageTier } from "@/lib/triage";
 import { gardenStageDcf } from "@/lib/dcf";
+import industryTags from "@/lib/industry-tags.json";
 
 interface ScreenRow {
   ticker: string;
@@ -474,6 +475,7 @@ export default function ScreenPage() {
                     </td>
                     <td>
                       {r.ticker}
+                      <div className="screen-industry">{(industryTags as Record<string,string>)[r.ticker] ?? r.industry}</div>
                       {newEntrants.includes(r.ticker) && (
                         <span className="new-entrant-badge">
                           {t.newEntrant}
